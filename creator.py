@@ -77,6 +77,15 @@ class Policy:
         return best[1]
 
 
+def apostrophe_fragment(passage, match):
+    """Reject parts of contractions and joined names, but allow possessive bases."""
+    left, right = passage[:match.start()], passage[match.end():]
+    if re.search(r"[^\W\d_]['’ʼ]$", left):
+        return True
+    suffix = re.match(r"['’ʼ]([^\W\d_]+)", right)
+    return bool(suffix and suffix.group(1).lower() != "s")
+
+
 def candidates(stories):
     bank = defaultdict(list)
     for idx, story in enumerate(stories):
@@ -91,6 +100,7 @@ def candidates(stories):
             for m in TOKEN.finditer(passage):
                 word = m.group()
                 if (not re.fullmatch("[A-Za-z]{3,9}", word) or word.lower() in STOP
+                        or apostrophe_fragment(passage, m)
                         or detail and word.lower() in head):
                     continue
                 clue = (passage[:m.start()] + "___" + passage[m.end():]).strip()

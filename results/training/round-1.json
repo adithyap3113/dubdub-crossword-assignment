@@ -2,15 +2,15 @@
   "puzzle_id": "train-1",
   "news_date": "2026-12-14",
   "grid": [
-    "R#######T",
-    "I#N#####S",
-    "COOK#K##U",
-    "H#R#LEONG",
-    "##M##M##E",
-    "##A##P###",
-    "##NORTH##",
-    "#####O###",
-    "#SPAIN###"
+    "F#CRYSTAL",
+    "A#R####R#",
+    "COOK###T#",
+    "E#S###K##",
+    "B#B###A##",
+    "O#Y#TORY#",
+    "O#####A##",
+    "KEMPTON##",
+    "#########"
   ],
   "words": [
     {
@@ -18,12 +18,26 @@
       "direction": "down",
       "row": 1,
       "col": 1,
-      "answer": "RICH",
-      "clue": "Sir ___ Knighton reveals ‘war-fighting readiness’ plans as it emerges Kremlin hackers had tried to attack British electricity network",
+      "answer": "FACEBOOK",
+      "clue": "Instagram, ___ and WhatsApp access problems fixed, says Meta",
       "topic": "current_affairs",
       "source": {
-        "title": "UK prepares new war plan in event of Russian attack",
-        "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
+        "title": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
+        "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "CRYSTAL",
+      "clue": "The scene played out in front of a gaggle of journalists at Selhurst Park before United’s relegation six-pointer against ___ Palace",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes",
+        "url": "https://www.theguardian.com/football/2026/dec/14/manchester-united-defence-mauricio-pochettino-no-easy-fixes",
         "published_date": "2026-12-14"
       }
     },
@@ -31,27 +45,27 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 9,
-      "answer": "TSUGE",
-      "clue": "Two stories from Yoshiharu ___ are put together to make a delicately layered yet perhaps too metatextual piece of film-making",
+      "col": 3,
+      "answer": "CROSBY",
+      "clue": "As Mariah Carey and Bing ___ rule the holiday playlists once again, Guardian writers have picked their favourite lesser-known seasonal picks",
       "topic": "entertainment",
       "source": {
-        "title": "Two Seasons, Two Strangers review – pair of manga tales become an intriguing, intricate and intelligent character study",
-        "url": "https://www.theguardian.com/film/2026/dec/14/two-seasons-two-strangers-review",
+        "title": "All I want for Christmas is who? Writers on the best festive songs you might not know",
+        "url": "https://www.theguardian.com/music/2026/dec/14/writers-on-the-best-christmas-songs-you-might-not-know",
         "published_date": "2026-12-14"
       }
     },
     {
       "id": "3D",
       "direction": "down",
-      "row": 2,
-      "col": 3,
-      "answer": "NORMAN",
-      "clue": "This revival of David McVicar’s thoughtful staging marks the ROH debut of Dalia Stasevska, and another promising first main-stage appearance from Eyra ___",
+      "row": 1,
+      "col": 8,
+      "answer": "ART",
+      "clue": "Midlands ___ Centre agrees to new date for film to be shown alongside Q&",
       "topic": "entertainment",
       "source": {
-        "title": "The Magic Flute review – the Royal Opera orchestra play beautifully for Stasevska",
-        "url": "https://www.theguardian.com/culture/2026/dec/14/the-magic-flute-review-royal-opera-house-dalia-stasevska-david-mcvicar",
+        "title": "Campaigners welcome UK charity’s apology over cancelled screening of Gaza film",
+        "url": "https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre",
         "published_date": "2026-12-14"
       }
     },
@@ -72,56 +86,42 @@
     {
       "id": "5D",
       "direction": "down",
-      "row": 3,
-      "col": 6,
-      "answer": "KEMPTON",
-      "clue": "Six months of work, six minutes of racing: ___ prepares for King George show",
-      "topic": "sports",
+      "row": 4,
+      "col": 7,
+      "answer": "KARAN",
+      "clue": "‘Glamour, grandeur, glory. We wanted it all’: ___ Johar on Bollywood blockbuster Kabhi Khushi Kabhie Gham at 25",
+      "topic": "entertainment",
       "source": {
-        "title": "Six months of work, six minutes of racing: Kempton prepares for King George show",
-        "url": "https://www.theguardian.com/sport/2026/dec/14/festive-cheer-kempton-six-months-relentless-watering-puts-king-george-on-track-horse-racing",
+        "title": "‘Glamour, grandeur, glory. We wanted it all’: Karan Johar on Bollywood blockbuster Kabhi Khushi Kabhie Gham at 25",
+        "url": "https://www.theguardian.com/film/2026/dec/14/kabhi-khushi-kabhie-gham-at-25-karan-johar-bollywood-blockbuster-",
         "published_date": "2026-12-14"
       }
     },
     {
       "id": "6A",
       "direction": "across",
-      "row": 4,
+      "row": 6,
       "col": 5,
-      "answer": "LEONG",
-      "clue": "Al ___, martial artist and Hollywood stuntman who appeared in Die Hard and Lethal Weapon, dies aged 74",
-      "topic": "entertainment",
+      "answer": "TORY",
+      "clue": "From Labour’s 10-year plan to the BBC, ___ leader says first thing that comes into her head and hopes it lands",
+      "topic": "current_affairs",
       "source": {
-        "title": "Al Leong, martial artist and Hollywood stuntman who appeared in Die Hard and Lethal Weapon, dies aged 74",
-        "url": "https://www.theguardian.com/film/2026/dec/14/al-leong-death-martial-artist-hollywood-stuntman-die-hard-lethal-weapon-films",
+        "title": "How to understand Kemi Badenoch? As an improv comedian – without a punchline",
+        "url": "https://www.theguardian.com/politics/2026/dec/14/kemi-badenoch-an-improv-comedian-without-a-punchline",
         "published_date": "2026-12-14"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 7,
-      "col": 3,
-      "answer": "NORTH",
-      "clue": "BP announces $3.6bn deal to exit ___ Sea after more than 60 years",
-      "topic": "current_affairs",
-      "source": {
-        "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
-        "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
-        "published_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "8A",
-      "direction": "across",
-      "row": 9,
-      "col": 2,
-      "answer": "SPAIN",
-      "clue": "Club’s once-distinctive identity is unravelling and the man who made them ___’s great footballing disruptors is struggling to recognise his own team",
+      "row": 8,
+      "col": 1,
+      "answer": "KEMPTON",
+      "clue": "Six months of work, six minutes of racing: ___ prepares for King George show",
       "topic": "sports",
       "source": {
-        "title": "Getafe’s bad boys have lost their bite – and José Bordalás is losing patience",
-        "url": "https://www.theguardian.com/football/2026/dec/14/jose-bordalas-getafe-crisis-relegation-la-liga",
+        "title": "Six months of work, six minutes of racing: Kempton prepares for King George show",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/festive-cheer-kempton-six-months-relentless-watering-puts-king-george-on-track-horse-racing",
         "published_date": "2026-12-14"
       }
     }
@@ -131,28 +131,24 @@
       "persona": "sports_fan",
       "attempts": [
         {
+          "word": "1D",
+          "guess": "FACEBOOK"
+        },
+        {
           "word": "4A",
           "guess": "COOK"
         },
         {
           "word": "5D",
-          "guess": "KEMPTON"
-        },
-        {
-          "word": "6A",
-          "guess": "LEONG"
+          "guess": "KARAN"
         },
         {
           "word": "7A",
-          "guess": "NORTH"
+          "guess": "KEMPTON"
         },
         {
-          "word": "8A",
-          "guess": "SPAIN"
-        },
-        {
-          "word": "1D",
-          "guess": ""
+          "word": "2A",
+          "guess": "CRYSTAL"
         },
         {
           "word": "2D",
@@ -160,6 +156,10 @@
         },
         {
           "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
           "guess": ""
         }
       ],
@@ -170,35 +170,35 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
+          "word": "1D",
+          "guess": "FACEBOOK"
+        },
+        {
           "word": "4A",
           "guess": "COOK"
         },
         {
           "word": "5D",
-          "guess": "KEMPTON"
-        },
-        {
-          "word": "6A",
-          "guess": "LEONG"
+          "guess": "KARAN"
         },
         {
           "word": "7A",
-          "guess": "NORTH"
-        },
-        {
-          "word": "3D",
-          "guess": "NORMAN"
+          "guess": "KEMPTON"
         },
         {
           "word": "2D",
-          "guess": "TSUGE"
+          "guess": "CROSBY"
         },
         {
-          "word": "1D",
+          "word": "3D",
+          "guess": "ART"
+        },
+        {
+          "word": "2A",
           "guess": ""
         },
         {
-          "word": "8A",
+          "word": "6A",
           "guess": ""
         }
       ],
@@ -209,24 +209,28 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
+          "word": "1D",
+          "guess": "FACEBOOK"
+        },
+        {
           "word": "4A",
           "guess": "COOK"
         },
         {
           "word": "5D",
+          "guess": "KARAN"
+        },
+        {
+          "word": "7A",
           "guess": "KEMPTON"
         },
         {
           "word": "6A",
-          "guess": "LEONG"
+          "guess": "TORY"
         },
         {
-          "word": "7A",
-          "guess": "NORTH"
-        },
-        {
-          "word": "1D",
-          "guess": "RICH"
+          "word": "2A",
+          "guess": ""
         },
         {
           "word": "2D",
@@ -234,10 +238,6 @@
         },
         {
           "word": "3D",
-          "guess": ""
-        },
-        {
-          "word": "8A",
           "guess": ""
         }
       ],

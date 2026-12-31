@@ -7,13 +7,23 @@ import unittest
 from unittest.mock import patch
 
 from check_puzzle import LIMIT, check
-from creator import Policy, positions
+from creator import Policy, candidates, positions
 from news import index_article
 from player import Slot, guess, reading_pack
 from run import FINAL, TRAIN, budgets, build, metrics, play, read_day, run, scores
 
 
 class EngineTests(unittest.TestCase):
+    def test_apostrophes_preserve_whole_words_only(self):
+        for apostrophe in ("'", "’"):
+            with self.subTest(apostrophe=apostrophe):
+                title = "‘Hasn't been off my turntable’: O'Connor's album".replace("'", apostrophe)
+                detail = "They'll play ‘Rivers’ at Dylan's concert tonight".replace("'", apostrophe)
+                bank = candidates([dict(title=title, detail=detail, topic="entertainment")])
+                answers = {word for entries in bank.values() for _, word, _, _ in entries}
+                self.assertFalse({"HASN", "CONNOR", "THEY"} & answers)
+                self.assertTrue({"TURNTABLE", "RIVERS", "DYLAN"} <= answers)
+
     def test_final_evidence_and_training_log(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

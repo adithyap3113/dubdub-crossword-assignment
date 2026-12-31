@@ -2,38 +2,52 @@
   "puzzle_id": "train-4",
   "news_date": "2026-12-17",
   "grid": [
-    "#RADIO###",
-    "#A#######",
-    "#TRUMP###",
-    "#E###A#L#",
-    "#S#CILIA#",
-    "###L#A#G#",
-    "###A#C#O#",
-    "#TURNER##",
-    "###K#####"
+    "CUP######",
+    "##E#C#D##",
+    "#INVITE##",
+    "####T#N##",
+    "BUNNY#I##",
+    "##I###S##",
+    "##T######",
+    "BURNHAM##",
+    "##O######"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 2,
-      "answer": "RADIO",
-      "clue": "Villeneuve was speaking on BBC ___ 4’s This Cultural Life on Thursday to promote his current film, Dune",
-      "topic": "entertainment",
+      "col": 1,
+      "answer": "CUP",
+      "clue": "‘Decisions were made’: Matt Turner on the dream of winning MLS ___ and his USMNT snubs",
+      "topic": "sports",
       "source": {
-        "title": "Robert Pattinson will be a ‘rock star James Bond’, says director Denis Villeneuve",
-        "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
+        "title": "‘Decisions were made’: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
+        "url": "https://www.theguardian.com/football/2026/dec/17/matt-turner-interview-mls-cup-usmnt-new-england-revolution",
         "published_date": "2026-12-17"
       }
     },
     {
-      "id": "1D",
+      "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 2,
-      "answer": "RATES",
-      "clue": "Bank of England leaves interest ___ on hold at 4%",
+      "col": 3,
+      "answer": "PEN",
+      "clue": "Macron condemns Le ___’s father at ceremony for Holocaust survivor",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
+        "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "CITY",
+      "clue": "MPC vote wrongfoots ___ predictions of rise and underlines fears over strength of UK economy",
       "topic": "current_affairs",
       "source": {
         "title": "Bank of England leaves interest rates on hold at 4%",
@@ -42,86 +56,72 @@
       }
     },
     {
-      "id": "2A",
-      "direction": "across",
-      "row": 3,
-      "col": 2,
-      "answer": "TRUMP",
-      "clue": "Egypt to train new police force in Gaza after deal with ___’s Board of Peace",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-        "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-        "published_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 3,
-      "col": 6,
-      "answer": "PALACE",
-      "clue": "Gerwyn Price crashed out of the World Darts Championship as Raymond Smith produced a huge Alexandra ___ shock",
-      "topic": "sports",
-      "source": {
-        "title": "Gerwyn Price crashes out of World Darts in shock defeat to Raymond Smith",
-        "url": "https://www.theguardian.com/sport/2026/dec/17/stephen-bunting-relieved-win-motomu-sakai-gerwyn-price-pdc-world-darts",
-        "published_date": "2026-12-17"
-      }
-    },
-    {
       "id": "4D",
       "direction": "down",
-      "row": 4,
-      "col": 8,
-      "answer": "LAGO",
-      "clue": "Seth Meyers on Mar-a-___ G20: ‘The corruption of Trumpism was on full display’",
+      "row": 2,
+      "col": 7,
+      "answer": "DENIS",
+      "clue": "Robert Pattinson will be a ‘rock star James Bond’, says director ___ Villeneuve",
       "topic": "entertainment",
       "source": {
-        "title": "Seth Meyers on Mar-a-Lago G20: ‘The corruption of Trumpism was on full display’",
-        "url": "https://www.theguardian.com/culture/2026/dec/17/late-night-seth-meyers-trump-g20-mar-a-lago-epstein-files-bill",
+        "title": "Robert Pattinson will be a ‘rock star James Bond’, says director Denis Villeneuve",
+        "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
         "published_date": "2026-12-17"
       }
     },
     {
       "id": "5A",
       "direction": "across",
-      "row": 5,
-      "col": 4,
-      "answer": "CILIA",
-      "clue": "Nicolás Maduro and wife ___ Flores face Manhattan hearing on drug-trafficking and torture charges",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
-        "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-        "published_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 5,
-      "col": 4,
-      "answer": "CLARK",
-      "clue": "‘I think my dad would be honoured’: ___ Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
+      "row": 3,
+      "col": 2,
+      "answer": "INVITE",
+      "clue": "Best films of 2026 in the UK: No 2 – The ___",
       "topic": "entertainment",
       "source": {
-        "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
-        "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+        "title": "Best films of 2026 in the UK: No 2 – The Invite",
+        "url": "https://www.theguardian.com/film/2026/dec/17/best-films-of-2026-in-the-uk-no-2-the-invite",
         "published_date": "2026-12-17"
       }
     },
     {
       "id": "6A",
       "direction": "across",
-      "row": 8,
-      "col": 2,
-      "answer": "TURNER",
-      "clue": "‘Decisions were made’: Matt ___ on the dream of winning MLS Cup and his USMNT snubs",
+      "row": 5,
+      "col": 1,
+      "answer": "BUNNY",
+      "clue": "Olivia Rodrigo, Bad ___ and Billie Eilish spoke out on ICE while Macklemore emerged as the year’s unlikely comrade",
+      "topic": "entertainment",
+      "source": {
+        "title": "Neutrality is a cop-out: why 2026 was the year for politically aware pop music",
+        "url": "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "NITRO",
+      "clue": "I want to see if Jefferson Lerma can leather a Puma Stellar ___ Acceleration into Whitehorse Meadow",
       "topic": "sports",
       "source": {
-        "title": "‘Decisions were made’: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
-        "url": "https://www.theguardian.com/football/2026/dec/17/matt-turner-interview-mls-cup-usmnt-new-england-revolution",
+        "title": "Manchester United playing the right tune to be the Premier League’s Christmas No 20",
+        "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "BURNHAM",
+      "clue": "With his blueprint for Britain, ___ is turning left as Europe veers right",
+      "topic": "current_affairs",
+      "source": {
+        "title": "With his blueprint for Britain, Burnham is turning left as Europe veers right",
+        "url": "https://www.theguardian.com/politics/2026/dec/17/blueprint-for-britain-burnham-turning-left-europe-veers-right-10-year-plan",
         "published_date": "2026-12-17"
       }
     }
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "RATES"
+          "word": "1A",
+          "guess": "CUP"
         },
         {
-          "word": "2A",
-          "guess": "TRUMP"
+          "word": "2D",
+          "guess": "PEN"
         },
         {
           "word": "4D",
-          "guess": "LAGO"
-        },
-        {
-          "word": "5D",
-          "guess": "CLARK"
-        },
-        {
-          "word": "6A",
-          "guess": "TURNER"
-        },
-        {
-          "word": "3D",
-          "guess": "PALACE"
-        },
-        {
-          "word": "1A",
-          "guess": ""
+          "guess": "DENIS"
         },
         {
           "word": "5A",
+          "guess": "INVITE"
+        },
+        {
+          "word": "8A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "7D",
+          "guess": "NITRO"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
           "guess": ""
         }
       ],
@@ -170,35 +170,35 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "RATES"
+          "word": "1A",
+          "guess": "CUP"
         },
         {
-          "word": "2A",
-          "guess": "TRUMP"
+          "word": "2D",
+          "guess": "PEN"
         },
         {
           "word": "4D",
-          "guess": "LAGO"
+          "guess": "DENIS"
         },
         {
-          "word": "5D",
-          "guess": "CLARK"
+          "word": "5A",
+          "guess": "INVITE"
+        },
+        {
+          "word": "8A",
+          "guess": "BURNHAM"
         },
         {
           "word": "6A",
-          "guess": "TURNER"
-        },
-        {
-          "word": "1A",
-          "guess": "RADIO"
+          "guess": "BUNNY"
         },
         {
           "word": "3D",
           "guess": ""
         },
         {
-          "word": "5A",
+          "word": "7D",
           "guess": ""
         }
       ],
@@ -209,35 +209,35 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "RATES"
+          "word": "1A",
+          "guess": "CUP"
         },
         {
-          "word": "2A",
-          "guess": "TRUMP"
+          "word": "2D",
+          "guess": "PEN"
         },
         {
           "word": "4D",
-          "guess": "LAGO"
-        },
-        {
-          "word": "5D",
-          "guess": "CLARK"
-        },
-        {
-          "word": "6A",
-          "guess": "TURNER"
+          "guess": "DENIS"
         },
         {
           "word": "5A",
-          "guess": "CILIA"
+          "guess": "INVITE"
         },
         {
-          "word": "1A",
-          "guess": ""
+          "word": "8A",
+          "guess": "BURNHAM"
         },
         {
           "word": "3D",
+          "guess": "CITY"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
           "guess": ""
         }
       ],

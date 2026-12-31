@@ -2,36 +2,36 @@
   "puzzle_id": "baseline-2",
   "news_date": "2026-12-29",
   "grid": [
-    "#######C#",
-    "G####B#H#",
-    "RING#R#I#",
-    "E#E#HASN#",
-    "E#T##Z#A#",
-    "N#W##I###",
-    "#GOOGLE##",
-    "##R######",
-    "TIKTOK###"
+    "#P#####G#",
+    "URGE#P#R#",
+    "#I###R#E#",
+    "#CHINESE#",
+    "#E###M#N#",
+    "###K#I###",
+    "##KOREAN#",
+    "###N#R###",
+    "#HIGH####"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 8,
-      "answer": "CHINA",
-      "clue": "Europe needs cohesion and courage to tackle ___’s economic threat and avoid further tilt to right",
-      "topic": "current_affairs",
+      "col": 2,
+      "answer": "PRICE",
+      "clue": "The spellbinding soprano who changed the world: Leontyne ___ at 100",
+      "topic": "entertainment",
       "source": {
-        "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right",
-        "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
         "published_date": "2026-12-29"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 2,
-      "col": 1,
+      "row": 1,
+      "col": 8,
       "answer": "GREEN",
       "clue": "Warriors reportedly agree to trade Draymond ___ to Wizards for Anthony Davis in blockbuster deal",
       "topic": "sports",
@@ -42,40 +42,54 @@
       }
     },
     {
-      "id": "3D",
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "URGE",
+      "clue": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers ___ de-escalation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
       "direction": "down",
       "row": 2,
       "col": 6,
-      "answer": "BRAZIL",
-      "clue": "The 2027 hosts, ___, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden",
+      "answer": "PREMIER",
+      "clue": "It secured Burnley’s first league victory at Turf Moor since 18 October 2025, when they beat Leeds 2-0 in the ___ League",
       "topic": "sports",
       "source": {
-        "title": "Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
-        "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
+        "title": "Championship roundup: 10-man Burnley end 437-day wait for home league win",
+        "url": "https://www.theguardian.com/football/2026/dec/29/championship-roundup-10-man-burnley-end-437-day-wait-for-home-league-win",
         "published_date": "2026-12-29"
       }
     },
     {
-      "id": "4A",
+      "id": "5A",
       "direction": "across",
-      "row": 3,
-      "col": 1,
-      "answer": "RING",
-      "clue": "Movies this year have often felt like games, and the trend will continue with Zelda and Elden ___ adaptations",
-      "topic": "entertainment",
+      "row": 4,
+      "col": 2,
+      "answer": "CHINESE",
+      "clue": "Unfair ___ import competition is undermining European businesses and jobs",
+      "topic": "current_affairs",
       "source": {
-        "title": "Why 2026 was the best year for gamer cinema yet",
-        "url": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
+        "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right",
+        "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
         "published_date": "2026-12-29"
       }
     },
     {
-      "id": "5D",
+      "id": "6D",
       "direction": "down",
-      "row": 3,
-      "col": 3,
-      "answer": "NETWORK",
-      "clue": "Godzilla and Kong duke it out, OpenAI gets the Social ___ treatment and there’s murderous evil afoot",
+      "row": 6,
+      "col": 4,
+      "answer": "KONG",
+      "clue": "Godzilla and ___ duke it out, OpenAI gets the Social Network treatment and there’s murderous evil afoot",
       "topic": "entertainment",
       "source": {
         "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
@@ -84,12 +98,12 @@
       }
     },
     {
-      "id": "6A",
+      "id": "7A",
       "direction": "across",
-      "row": 4,
-      "col": 5,
-      "answer": "HASN",
-      "clue": "‘___’t been off my turntable’: readers’ best albums of the year",
+      "row": 7,
+      "col": 3,
+      "answer": "KOREAN",
+      "clue": "From a Minehead dance duo to a ___ mega boyband, music fans share their favourite LPs of 2026",
       "topic": "entertainment",
       "source": {
         "title": "‘Hasn’t been off my turntable’: readers’ best albums of the year",
@@ -98,30 +112,16 @@
       }
     },
     {
-      "id": "7A",
-      "direction": "across",
-      "row": 7,
-      "col": 2,
-      "answer": "GOOGLE",
-      "clue": "Cyber-attackers steal code linked to ___’s Gemini AI models",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
-        "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
       "id": "8A",
       "direction": "across",
       "row": 9,
-      "col": 1,
-      "answer": "TIKTOK",
-      "clue": "Government and Ofcom asked to respond to safety concerns after Adriana Retyte took own life after viewing ___ content about suicide",
+      "col": 2,
+      "answer": "HIGH",
+      "clue": "Record-___ gas prices, AI and inflation: the 2026 US economy in six charts",
       "topic": "current_affairs",
       "source": {
-        "title": "Coroner urges action on ‘harmful algorithms’ after death of girl, 14, by suicide",
-        "url": "https://www.theguardian.com/technology/2026/dec/29/coroner-urges-action-on-harmful-algorithms-after-death-of-girl-14",
+        "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+        "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
         "published_date": "2026-12-29"
       }
     }
@@ -132,73 +132,69 @@
       "attempts": [
         {
           "word": "1D",
-          "guess": "CHINA"
+          "guess": "PRICE"
         },
         {
           "word": "2D",
           "guess": "GREEN"
         },
         {
-          "word": "6A",
-          "guess": "HASN"
-        },
-        {
-          "word": "7A",
-          "guess": "GOOGLE"
-        },
-        {
-          "word": "3D",
-          "guess": "BRAZIL"
-        },
-        {
-          "word": "4A",
-          "guess": ""
-        },
-        {
-          "word": "5D",
-          "guess": ""
+          "word": "3A",
+          "guess": "URGE"
         },
         {
           "word": "8A",
+          "guess": "HIGH"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
           "guess": ""
         }
       ],
       "gave_up": true,
-      "words_solved": 5
+      "words_solved": 4
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "CHINA"
+          "guess": "PRICE"
         },
         {
           "word": "2D",
           "guess": "GREEN"
         },
         {
-          "word": "6A",
-          "guess": "HASN"
-        },
-        {
-          "word": "7A",
-          "guess": "GOOGLE"
-        },
-        {
-          "word": "4A",
-          "guess": "RING"
-        },
-        {
-          "word": "5D",
-          "guess": "NETWORK"
-        },
-        {
-          "word": "3D",
-          "guess": ""
+          "word": "3A",
+          "guess": "URGE"
         },
         {
           "word": "8A",
+          "guess": "HIGH"
+        },
+        {
+          "word": "6D",
+          "guess": "KONG"
+        },
+        {
+          "word": "7A",
+          "guess": "KOREAN"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
           "guess": ""
         }
       ],
@@ -210,39 +206,39 @@
       "attempts": [
         {
           "word": "1D",
-          "guess": "CHINA"
+          "guess": "PRICE"
         },
         {
           "word": "2D",
           "guess": "GREEN"
         },
         {
-          "word": "6A",
-          "guess": "HASN"
-        },
-        {
-          "word": "7A",
-          "guess": "GOOGLE"
+          "word": "3A",
+          "guess": "URGE"
         },
         {
           "word": "8A",
-          "guess": "TIKTOK"
+          "guess": "HIGH"
         },
         {
-          "word": "3D",
+          "word": "4D",
           "guess": ""
         },
         {
-          "word": "4A",
+          "word": "5A",
           "guess": ""
         },
         {
-          "word": "5D",
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 4
     }
   ]
 }

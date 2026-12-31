@@ -2,38 +2,24 @@
   "puzzle_id": "baseline-1",
   "news_date": "2026-12-28",
   "grid": [
-    "#########",
-    "K##B##D##",
-    "Y##R#CEO#",
-    "LATIN#X##",
-    "E##T##Y##",
-    "#SAINTS##",
-    "#P#S#####",
-    "#I#HAYAO#",
-    "#N#######"
+    "#COMEDY##",
+    "##C######",
+    "##E##Q#W#",
+    "##AFRICA#",
+    "##N##S#L#",
+    "###L#H#E#",
+    "##CUBA#S#",
+    "###K#####",
+    "##JENSEN#"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
-      "row": 2,
-      "col": 1,
-      "answer": "KYLE",
-      "clue": "The Chiefs remain ___ Shanahan and the 49ers’ dreaded white whale",
-      "topic": "sports",
-      "source": {
-        "title": "The Chiefs remain Kyle Shanahan and the 49ers’ dreaded white whale",
-        "url": "https://www.theguardian.com/sport/2026/dec/28/kyle-shanahan-san-francisco-49ers-kansas-city-chiefs",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 2,
-      "col": 4,
-      "answer": "BRITISH",
-      "clue": "From a ___ romantic comedy to an existential road trip thriller, Guardian writers pick their favourite lesser-known films of the past 12 months",
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "COMEDY",
+      "clue": "From a British romantic ___ to an existential road trip thriller, Guardian writers pick their favourite lesser-known films of the past 12 months",
       "topic": "entertainment",
       "source": {
         "title": "The best films of 2026 … you might not have seen",
@@ -42,12 +28,26 @@
       }
     },
     {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "OCEAN",
+      "clue": "Frank ___’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
+      "topic": "entertainment",
+      "source": {
+        "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
+        "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
       "id": "3D",
       "direction": "down",
-      "row": 2,
-      "col": 7,
-      "answer": "DEXYS",
-      "clue": "Shoegaze rippers, raw gay anthems – and is this ___’ last stand? Five-star albums you may have missed this year",
+      "row": 3,
+      "col": 6,
+      "answer": "QISHA",
+      "clue": "Twisted Teens release not one but three great albums, Chloe ___ explores destabilising horniness and Mackeeper perfect ingenious indie-pop pastiche",
       "topic": "entertainment",
       "source": {
         "title": "Shoegaze rippers, raw gay anthems – and is this Dexys’ last stand? Five-star albums you may have missed this year",
@@ -56,16 +56,16 @@
       }
     },
     {
-      "id": "4A",
-      "direction": "across",
+      "id": "4D",
+      "direction": "down",
       "row": 3,
-      "col": 6,
-      "answer": "CEO",
-      "clue": "Scrutiny intensifies after revelations Nvidia ___ Jensen Huang had an affair with alleged Chinese spy",
+      "col": 8,
+      "answer": "WALES",
+      "clue": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and ___",
       "topic": "current_affairs",
       "source": {
-        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+        "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
+        "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
         "published_date": "2026-12-28"
       }
     },
@@ -73,27 +73,13 @@
       "id": "5A",
       "direction": "across",
       "row": 4,
-      "col": 1,
-      "answer": "LATIN",
-      "clue": "Brazil leads leftwing ___ America in denouncing Trump’s Cuba attack",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
-        "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 6,
-      "col": 2,
-      "answer": "SAINTS",
-      "clue": "James Pater produced a standout performance as Northampton ___ beat Harlequins in an 11-try epic at Allianz Stadium",
+      "col": 3,
+      "answer": "AFRICA",
+      "clue": "Bullish Trescothick feels England can still do ‘something special’ against South ___",
       "topic": "sports",
       "source": {
-        "title": "Teenager Pater steers Northampton past Harlequins in Twickenham thriller",
-        "url": "https://www.theguardian.com/sport/2026/dec/28/harlequins-northampton-prem-rugby-union-match-report",
+        "title": "Bullish Trescothick feels England can still do ‘something special’ against South Africa",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/marcus-trescothick-england-david-bedingham-south-africa-second-test-day-three-cricket",
         "published_date": "2026-12-28"
       }
     },
@@ -101,27 +87,41 @@
       "id": "6D",
       "direction": "down",
       "row": 6,
-      "col": 2,
-      "answer": "SPIN",
-      "clue": "Iran dismisses leaked US talks proposal as ___ before ‘another attack’",
-      "topic": "current_affairs",
+      "col": 4,
+      "answer": "LUKE",
+      "clue": "Last year’s runner-up Gian van Veen lost 4-3 against Daryl Gurney while ___ Humphries defeated Ritchie Edhouse 4-0",
+      "topic": "sports",
       "source": {
-        "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
-        "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+        "title": "Gurney fights back to stun second seed Van Veen while Humphries sails through",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
         "published_date": "2026-12-28"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 8,
-      "col": 4,
-      "answer": "HAYAO",
-      "clue": "The latest in our series of writers picking their go-to comfort rewatches is a tribute to ___ Miyazaki’s inspiring fantasy",
-      "topic": "entertainment",
+      "row": 7,
+      "col": 3,
+      "answer": "CUBA",
+      "clue": "UK expresses ‘concern’ over US strike on ___ without condemning Trump’s actions",
+      "topic": "current_affairs",
       "source": {
-        "title": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
-        "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+        "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "JENSEN",
+      "clue": "Scrutiny intensifies after revelations Nvidia CEO ___ Huang had an affair with alleged Chinese spy",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
         "published_date": "2026-12-28"
       }
     }
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "KYLE"
+          "word": "2D",
+          "guess": "OCEAN"
         },
         {
-          "word": "3D",
-          "guess": "DEXYS"
+          "word": "4D",
+          "guess": "WALES"
         },
         {
           "word": "5A",
-          "guess": "LATIN"
-        },
-        {
-          "word": "6D",
-          "guess": "SPIN"
-        },
-        {
-          "word": "6A",
-          "guess": "SAINTS"
-        },
-        {
-          "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "4A",
-          "guess": ""
+          "guess": "AFRICA"
         },
         {
           "word": "7A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "6D",
+          "guess": "LUKE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
           "guess": ""
         }
       ],
@@ -170,35 +170,35 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "KYLE"
+          "word": "2D",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "4D",
+          "guess": "WALES"
         },
         {
           "word": "5A",
-          "guess": "LATIN"
-        },
-        {
-          "word": "6D",
-          "guess": "SPIN"
-        },
-        {
-          "word": "3D",
-          "guess": "DEXYS"
-        },
-        {
-          "word": "2D",
-          "guess": "BRITISH"
+          "guess": "AFRICA"
         },
         {
           "word": "7A",
-          "guess": "HAYAO"
+          "guess": "CUBA"
         },
         {
-          "word": "4A",
+          "word": "3D",
+          "guess": "QISHA"
+        },
+        {
+          "word": "1A",
+          "guess": "COMEDY"
+        },
+        {
+          "word": "6D",
           "guess": ""
         },
         {
-          "word": "6A",
+          "word": "8A",
           "guess": ""
         }
       ],
@@ -209,35 +209,35 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "KYLE"
-        },
-        {
-          "word": "3D",
-          "guess": "DEXYS"
+          "word": "2D",
+          "guess": "OCEAN"
         },
         {
           "word": "5A",
-          "guess": "LATIN"
+          "guess": "AFRICA"
         },
         {
-          "word": "6D",
-          "guess": "SPIN"
-        },
-        {
-          "word": "4A",
-          "guess": "CEO"
-        },
-        {
-          "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "6A",
-          "guess": ""
+          "word": "4D",
+          "guess": "WALES"
         },
         {
           "word": "7A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "8A",
+          "guess": "JENSEN"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
           "guess": ""
         }
       ],

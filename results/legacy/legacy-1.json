@@ -3,93 +3,23 @@
   "news_date": "2026-12-28",
   "grid": [
     "#########",
-    "########S",
-    "######S#T",
-    "###L#CUBA",
-    "H#VAN#N#R",
-    "U##B##D##",
-    "A##OCEAN#",
-    "N##U##Y##",
-    "GENRES###"
+    "RITCHIE##",
+    "E#R####W#",
+    "C#U#O#RAW",
+    "E#M#C##L#",
+    "N#PREMIER",
+    "T###A##S#",
+    "#HUANG###",
+    "#########"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
+      "id": "1A",
+      "direction": "across",
       "row": 2,
-      "col": 9,
-      "answer": "STAR",
-      "clue": "Shoegaze rippers, raw gay anthems – and is this Dexys’ last stand? Five-___ albums you may have missed this year",
-      "topic": "entertainment",
-      "source": {
-        "title": "Shoegaze rippers, raw gay anthems – and is this Dexys’ last stand? Five-star albums you may have missed this year",
-        "url": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 3,
-      "col": 7,
-      "answer": "SUNDAY",
-      "clue": "The Miami Marlins are mourning a ‘heartbreaking loss’ after 19-year-old pitching prospect Pedro Montero died on ___",
-      "topic": "sports",
-      "source": {
-        "title": "Marlins mourn ‘heartbreaking loss’ after death of 19-year-old pitcher Pedro Montero",
-        "url": "https://www.theguardian.com/sport/2026/dec/28/pedro-montero-marlins-pitcher-dies-mlb",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 4,
-      "col": 4,
-      "answer": "LABOUR",
-      "clue": "Parliament’s rules on lobbying and second jobs still fail ‘sniff test’, says top ___ MP",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Parliament’s rules on lobbying and second jobs still fail ‘sniff test’, says top Labour MP",
-        "url": "https://www.theguardian.com/politics/2026/dec/28/parliaments-rules-on-lobbying-and-second-jobs-still-fail-sniff-test-says-top-labour-mp",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
-      "row": 4,
-      "col": 6,
-      "answer": "CUBA",
-      "clue": "Brazil leads leftwing Latin America in denouncing Trump’s ___ attack",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
-        "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 5,
       "col": 1,
-      "answer": "HUANG",
-      "clue": "Scrutiny intensifies after revelations Nvidia CEO Jensen ___ had an affair with alleged Chinese spy",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 5,
-      "col": 3,
-      "answer": "VAN",
-      "clue": "Gurney fights back to stun second seed ___ Veen while Humphries sails through",
+      "answer": "RITCHIE",
+      "clue": "Last year’s runner-up Gian van Veen lost 4-3 against Daryl Gurney while Luke Humphries defeated ___ Edhouse 4-0",
       "topic": "sports",
       "source": {
         "title": "Gurney fights back to stun second seed Van Veen while Humphries sails through",
@@ -98,10 +28,52 @@
       }
     },
     {
-      "id": "7A",
-      "direction": "across",
-      "row": 7,
-      "col": 4,
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "RECENT",
+      "clue": "The genres have gone from niche subculture to mainstream entertainment in ___ years, experts say",
+      "topic": "entertainment",
+      "source": {
+        "title": "Popularity of Japanese anime and manga surges among British teenagers",
+        "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "TRUMP",
+      "clue": "UK expresses ‘concern’ over US strike on Cuba without condemning ___’s actions",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "WALES",
+      "clue": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
+        "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
       "answer": "OCEAN",
       "clue": "Frank ___’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
       "topic": "entertainment",
@@ -112,16 +84,44 @@
       }
     },
     {
-      "id": "8A",
+      "id": "5A",
       "direction": "across",
-      "row": 9,
-      "col": 1,
-      "answer": "GENRES",
-      "clue": "The ___ have gone from niche subculture to mainstream entertainment in recent years, experts say",
+      "row": 4,
+      "col": 7,
+      "answer": "RAW",
+      "clue": "Shoegaze rippers, ___ gay anthems – and is this Dexys’ last stand? Five-star albums you may have missed this year",
       "topic": "entertainment",
       "source": {
-        "title": "Popularity of Japanese anime and manga surges among British teenagers",
-        "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+        "title": "Shoegaze rippers, raw gay anthems – and is this Dexys’ last stand? Five-star albums you may have missed this year",
+        "url": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "PREMIER",
+      "clue": "Why does the ___ League season so far feel like a mess?",
+      "topic": "sports",
+      "source": {
+        "title": "Why does the Premier League season so far feel like a mess?",
+        "url": "https://www.theguardian.com/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "HUANG",
+      "clue": "Scrutiny intensifies after revelations Nvidia CEO Jensen ___ had an affair with alleged Chinese spy",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
         "published_date": "2026-12-28"
       }
     }
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "STAR"
+          "word": "2D",
+          "guess": "TRUMP"
         },
         {
           "word": "3D",
-          "guess": "LABOUR"
+          "guess": "WALES"
         },
         {
-          "word": "4A",
-          "guess": "CUBA"
-        },
-        {
-          "word": "6A",
-          "guess": "VAN"
-        },
-        {
-          "word": "7A",
+          "word": "4D",
           "guess": "OCEAN"
         },
         {
-          "word": "2D",
-          "guess": "SUNDAY"
+          "word": "5A",
+          "guess": "RAW"
         },
         {
-          "word": "5D",
+          "word": "6A",
+          "guess": "PREMIER"
+        },
+        {
+          "word": "1A",
+          "guess": "RITCHIE"
+        },
+        {
+          "word": "1D",
           "guess": ""
         },
         {
-          "word": "8A",
+          "word": "7A",
           "guess": ""
         }
       ],
@@ -170,35 +170,35 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
+          "word": "2D",
+          "guess": "TRUMP"
+        },
+        {
           "word": "3D",
-          "guess": "LABOUR"
+          "guess": "WALES"
         },
         {
-          "word": "4A",
-          "guess": "CUBA"
-        },
-        {
-          "word": "1D",
-          "guess": "STAR"
-        },
-        {
-          "word": "6A",
-          "guess": "VAN"
-        },
-        {
-          "word": "7A",
+          "word": "4D",
           "guess": "OCEAN"
         },
         {
-          "word": "2D",
+          "word": "5A",
+          "guess": "RAW"
+        },
+        {
+          "word": "6A",
+          "guess": "PREMIER"
+        },
+        {
+          "word": "1A",
           "guess": ""
         },
         {
-          "word": "5D",
+          "word": "1D",
           "guess": ""
         },
         {
-          "word": "8A",
+          "word": "7A",
           "guess": ""
         }
       ],
@@ -209,35 +209,35 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "STAR"
+          "word": "2D",
+          "guess": "TRUMP"
         },
         {
-          "word": "3D",
-          "guess": "LABOUR"
-        },
-        {
-          "word": "4A",
-          "guess": "CUBA"
-        },
-        {
-          "word": "6A",
-          "guess": "VAN"
-        },
-        {
-          "word": "7A",
+          "word": "4D",
           "guess": "OCEAN"
         },
         {
-          "word": "5D",
+          "word": "5A",
+          "guess": "RAW"
+        },
+        {
+          "word": "3D",
+          "guess": "WALES"
+        },
+        {
+          "word": "6A",
+          "guess": "PREMIER"
+        },
+        {
+          "word": "7A",
           "guess": "HUANG"
         },
         {
-          "word": "2D",
+          "word": "1A",
           "guess": ""
         },
         {
-          "word": "8A",
+          "word": "1D",
           "guess": ""
         }
       ],

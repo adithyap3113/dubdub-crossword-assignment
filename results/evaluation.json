@@ -63,7 +63,7 @@
       }
     }
   },
-  "prediction_attempts": 216,
+  "prediction_attempts": 215,
   "baseline": [
     {
       "sports_fan": 5,
@@ -71,9 +71,9 @@
       "current_affairs_fan": 5
     },
     {
-      "sports_fan": 5,
+      "sports_fan": 4,
       "entertainment_fan": 6,
-      "current_affairs_fan": 5
+      "current_affairs_fan": 4
     },
     {
       "sports_fan": 5,
@@ -90,7 +90,7 @@
     {
       "sports_fan": 6,
       "entertainment_fan": 6,
-      "current_affairs_fan": 6
+      "current_affairs_fan": 5
     },
     {
       "sports_fan": 5,
@@ -107,7 +107,7 @@
     {
       "sports_fan": 6,
       "entertainment_fan": 6,
-      "current_affairs_fan": 6
+      "current_affairs_fan": 5
     },
     {
       "sports_fan": 5,
@@ -116,21 +116,21 @@
     }
   ],
   "baseline_metrics": {
-    "in_band": 9,
+    "in_band": 7,
     "plays": 9,
-    "mean_distance": 0.0,
+    "mean_distance": 0.222,
     "brier": 0.25
   },
   "legacy_metrics": {
     "in_band": 9,
     "plays": 9,
     "mean_distance": 0.0,
-    "brier": 0.025921
+    "brier": 0.038998
   },
   "trained_metrics": {
     "in_band": 9,
     "plays": 9,
     "mean_distance": 0.0,
-    "brier": 0.027837
+    "brier": 0.032969
   }
 }

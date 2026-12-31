@@ -2,28 +2,28 @@
   "puzzle_id": "final-2",
   "news_date": "2026-12-29",
   "grid": [
-    "#######C#",
-    "#####B#H#",
-    "IAN##R#I#",
-    "##E#HASN#",
-    "CITY#Z#A#",
-    "##W##I###",
-    "#GOOGLE##",
-    "##R######",
-    "TIKTOK###"
+    "#########",
+    "####R##G#",
+    "###GUPTA#",
+    "#L##L##Z#",
+    "#P##L#IAN",
+    "#SPAIN###",
+    "#####B###",
+    "HAVANA###",
+    "#########"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
-      "row": 1,
-      "col": 8,
-      "answer": "CHINA",
-      "clue": "Europe needs cohesion and courage to tackle ___’s economic threat and avoid further tilt to right",
-      "topic": "current_affairs",
+      "row": 2,
+      "col": 5,
+      "answer": "RULLI",
+      "clue": "Manchester City drew 0-0 at Everton while Gerónimo ___ produced a fine double save after coming in for Gianluigi Donnarumma",
+      "topic": "sports",
       "source": {
-        "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right",
-        "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+        "title": "Manchester City drop Donnarumma then two points at improved Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
         "published_date": "2026-12-29"
       }
     },
@@ -31,13 +31,13 @@
       "id": "2D",
       "direction": "down",
       "row": 2,
-      "col": 6,
-      "answer": "BRAZIL",
-      "clue": "The 2027 hosts, ___, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden",
-      "topic": "sports",
+      "col": 8,
+      "answer": "GAZA",
+      "clue": "Number of Palestinians killed in ___ passes 75,000 as girl, 10, is latest victim",
+      "topic": "current_affairs",
       "source": {
-        "title": "Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
-        "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
+        "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+        "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
         "published_date": "2026-12-29"
       }
     },
@@ -45,7 +45,35 @@
       "id": "3A",
       "direction": "across",
       "row": 3,
-      "col": 1,
+      "col": 4,
+      "answer": "GUPTA",
+      "clue": "Sanjeev ___ was once seen as steel’s saviour. Now his empire is collapsing",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing",
+        "url": "https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "LPS",
+      "clue": "From a Minehead dance duo to a Korean mega boyband, music fans share their favourite ___ of 2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Hasn’t been off my turntable’: readers’ best albums of the year",
+        "url": "https://www.theguardian.com/music/2026/dec/29/readers-best-albums-of-the-year-music-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 7,
       "answer": "IAN",
       "clue": "Elsinore’s invented reconciliation between ___ Charleson and Derek Jarman is an abuse of artistic licence",
       "topic": "entertainment",
@@ -56,72 +84,44 @@
       }
     },
     {
-      "id": "4D",
-      "direction": "down",
-      "row": 3,
-      "col": 3,
-      "answer": "NETWORK",
-      "clue": "Godzilla and Kong duke it out, OpenAI gets the Social ___ treatment and there’s murderous evil afoot",
-      "topic": "entertainment",
-      "source": {
-        "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
-        "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 4,
-      "col": 5,
-      "answer": "HASN",
-      "clue": "‘___’t been off my turntable’: readers’ best albums of the year",
-      "topic": "entertainment",
-      "source": {
-        "title": "‘Hasn’t been off my turntable’: readers’ best albums of the year",
-        "url": "https://www.theguardian.com/music/2026/dec/29/readers-best-albums-of-the-year-music-2026",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
       "id": "6A",
       "direction": "across",
-      "row": 5,
-      "col": 1,
-      "answer": "CITY",
-      "clue": "Manchester ___ drop Donnarumma then two points at improved Everton",
-      "topic": "sports",
+      "row": 6,
+      "col": 2,
+      "answer": "SPAIN",
+      "clue": "‘Madrid, you’re boring me to death’: the gloriously strange soundtrack of ___’s post-Franco underground",
+      "topic": "entertainment",
       "source": {
-        "title": "Manchester City drop Donnarumma then two points at improved Everton",
-        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+        "title": "‘Madrid, you’re boring me to death’: the gloriously strange soundtrack of Spain’s post-Franco underground",
+        "url": "https://www.theguardian.com/music/2026/dec/29/madrid-youre-boring-me-to-death-the-gloriously-strange-soundtrack-of-spains-post-franco-underground",
         "published_date": "2026-12-29"
       }
     },
     {
-      "id": "7A",
-      "direction": "across",
-      "row": 7,
-      "col": 2,
-      "answer": "GOOGLE",
-      "clue": "Cyber-attackers steal code linked to ___’s Gemini AI models",
-      "topic": "current_affairs",
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "NBA",
+      "clue": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an ___ title?",
+      "topic": "sports",
       "source": {
-        "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
-        "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+        "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
         "published_date": "2026-12-29"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 9,
+      "row": 8,
       "col": 1,
-      "answer": "TIKTOK",
-      "clue": "Government and Ofcom asked to respond to safety concerns after Adriana Retyte took own life after viewing ___ content about suicide",
+      "answer": "HAVANA",
+      "clue": "On the streets of ___ some small entrepreneurs have benefited as state enterprises buckle under US sanctions",
       "topic": "current_affairs",
       "source": {
-        "title": "Coroner urges action on ‘harmful algorithms’ after death of girl, 14, by suicide",
-        "url": "https://www.theguardian.com/technology/2026/dec/29/coroner-urges-action-on-harmful-algorithms-after-death-of-girl-14",
+        "title": "‘Attacking doesn’t mean help’: Cubans fear bombs will make their lives even harder",
+        "url": "https://www.theguardian.com/world/2026/dec/29/cuba-market-traders-fear-bombs-lives-harder",
         "published_date": "2026-12-29"
       }
     }
@@ -131,28 +131,28 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "CHINA"
+          "word": "2D",
+          "guess": "GAZA"
         },
         {
           "word": "3A",
-          "guess": "IAN"
+          "guess": "GUPTA"
         },
         {
           "word": "5A",
-          "guess": "HASN"
+          "guess": "IAN"
         },
         {
           "word": "6A",
-          "guess": "CITY"
+          "guess": "SPAIN"
         },
         {
-          "word": "7A",
-          "guess": "GOOGLE"
+          "word": "7D",
+          "guess": "NBA"
         },
         {
-          "word": "2D",
-          "guess": "BRAZIL"
+          "word": "1D",
+          "guess": "RULLI"
         },
         {
           "word": "4D",
@@ -170,31 +170,31 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "CHINA"
+          "word": "2D",
+          "guess": "GAZA"
         },
         {
           "word": "3A",
-          "guess": "IAN"
+          "guess": "GUPTA"
         },
         {
           "word": "5A",
-          "guess": "HASN"
+          "guess": "IAN"
         },
         {
           "word": "6A",
-          "guess": "CITY"
+          "guess": "SPAIN"
         },
         {
-          "word": "7A",
-          "guess": "GOOGLE"
+          "word": "7D",
+          "guess": "NBA"
         },
         {
           "word": "4D",
-          "guess": "NETWORK"
+          "guess": "LPS"
         },
         {
-          "word": "2D",
+          "word": "1D",
           "guess": ""
         },
         {
@@ -209,40 +209,40 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "CHINA"
+          "word": "2D",
+          "guess": "GAZA"
         },
         {
           "word": "3A",
-          "guess": "IAN"
+          "guess": "GUPTA"
         },
         {
           "word": "5A",
-          "guess": "HASN"
+          "guess": "IAN"
         },
         {
           "word": "6A",
-          "guess": "CITY"
+          "guess": "SPAIN"
         },
         {
-          "word": "7A",
-          "guess": "GOOGLE"
+          "word": "7D",
+          "guess": "NBA"
         },
         {
-          "word": "8A",
-          "guess": "TIKTOK"
-        },
-        {
-          "word": "2D",
+          "word": "1D",
           "guess": ""
         },
         {
           "word": "4D",
           "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 5
     }
   ]
 }

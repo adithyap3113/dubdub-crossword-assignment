@@ -2,42 +2,28 @@
   "puzzle_id": "train-2",
   "news_date": "2026-12-15",
   "grid": [
-    "##W#BIRTH",
-    "##H#U###O",
-    "#LAVROV#R",
-    "##M#N###N",
-    "####H#S#E",
-    "###NATO#R",
-    "####M#U##",
-    "######T##",
-    "#MARIAH##"
+    "ISRAELI##",
+    "#A#######",
+    "#MARIAH##",
+    "##L######",
+    "#JACQUES#",
+    "##S####O#",
+    "##K#S##U#",
+    "#WATER#T#",
+    "####E##H#"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
-      "row": 1,
-      "col": 3,
-      "answer": "WHAM",
-      "clue": "‘Not ___! again!’ Did oldies – or LadBaby – kill the Christmas No 1?",
-      "topic": "entertainment",
-      "source": {
-        "title": "‘Not Wham! again!’ Did oldies – or LadBaby – kill the Christmas No 1?",
-        "url": "https://www.theguardian.com/music/2026/dec/15/not-wham-again-did-oldies-kill-the-christmas-no-1",
-        "published_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "2A",
+      "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 5,
-      "answer": "BIRTH",
-      "clue": "Zero AD: The ___ of Christ review – more life in a child’s nativity play than in this New Testament origins story",
-      "topic": "entertainment",
+      "col": 1,
+      "answer": "ISRAELI",
+      "clue": "New ___ foreign minister promises to crack down on settler violence",
+      "topic": "current_affairs",
       "source": {
-        "title": "Zero AD: The Birth of Christ review – more life in a child’s nativity play than in this New Testament origins story",
-        "url": "https://www.theguardian.com/film/2026/dec/15/zero-ad-the-birth-of-christ-review",
+        "title": "New Israeli foreign minister promises to crack down on settler violence",
+        "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
         "published_date": "2026-12-15"
       }
     },
@@ -45,49 +31,63 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 5,
-      "answer": "BURNHAM",
-      "clue": "Boris rouses himself from the darts to miss the point on ___’s Ukraine stance",
-      "topic": "current_affairs",
+      "col": 2,
+      "answer": "SAM",
+      "clue": "Trees: In Six Parts review – Caroline Shaw’s striking soundtrack surges, circles and entwines ___ Green’s documentary",
+      "topic": "entertainment",
       "source": {
-        "title": "Boris rouses himself from the darts to miss the point on Burnham’s Ukraine stance",
-        "url": "https://www.theguardian.com/politics/2026/dec/15/boris-johnson-emerges-irrelevance-biggest-fear-spout-rubbish-ukraine",
+        "title": "Trees: In Six Parts review – Caroline Shaw’s striking soundtrack surges, circles and entwines Sam Green’s documentary",
+        "url": "https://www.theguardian.com/music/2026/dec/15/trees-in-six-parts-review-caroline-shaw-barbican-sam-green",
         "published_date": "2026-12-15"
       }
     },
     {
-      "id": "3D",
-      "direction": "down",
-      "row": 1,
-      "col": 9,
-      "answer": "HORNER",
-      "clue": "Christian ___ is a likely target for the vacant team principal post",
-      "topic": "sports",
-      "source": {
-        "title": "Ferrari need new direction after Vasseur exit but the way ahead is far from clear",
-        "url": "https://www.theguardian.com/sport/2026/dec/15/ferrari-need-new-direction-fred-vasseur-exit-lewis-hamilton-charles-leclerc-formula-one-f1",
-        "published_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "4A",
+      "id": "3A",
       "direction": "across",
       "row": 3,
       "col": 2,
-      "answer": "LAVROV",
-      "clue": "G20 declaration makes no mention of Ukraine war after ___ controversy",
-      "topic": "current_affairs",
+      "answer": "MARIAH",
+      "clue": "Originally released in 1994, ___ Carey’s festive anthem is in its 24th week at No 1 in the US",
+      "topic": "entertainment",
       "source": {
-        "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-        "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+        "title": "‘I wanted it to be timeless’: how All I Want for Christmas Is You became a holiday classic",
+        "url": "https://www.theguardian.com/music/2026/dec/15/mariah-carey-all-i-want-for-christmas-is-you-holiday-classic",
         "published_date": "2026-12-15"
       }
     },
     {
-      "id": "5D",
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "ALASKA",
+      "clue": "Species once numbered in the hundreds of thousands and found in western Canada and ___ is now globally extinct",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
+        "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "JACQUES",
+      "clue": "It’s December 2013 and ___ Kallis has had enough",
+      "topic": "sports",
+      "source": {
+        "title": "Marco Jansen and Wiaan Mulder prepare to lead South Africa’s revenge act against England",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/marco-jansen-wiaan-south-africa-all-rounders-england-cricket",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "6D",
       "direction": "down",
       "row": 5,
-      "col": 7,
+      "col": 8,
       "answer": "SOUTH",
       "clue": "Jofra Archer can take his England career to next level if used properly in ___ Africa",
       "topic": "sports",
@@ -98,30 +98,30 @@
       }
     },
     {
-      "id": "6A",
-      "direction": "across",
-      "row": 6,
-      "col": 4,
-      "answer": "NATO",
-      "clue": "The PM’s line at the G20 was reassurance on western goals, in terms already used by the head of MI6 and ___",
-      "topic": "current_affairs",
+      "id": "7D",
+      "direction": "down",
+      "row": 7,
+      "col": 5,
+      "answer": "SEE",
+      "clue": "Best films of 2026 in the UK: No 4 – You Can ___ Everything",
+      "topic": "entertainment",
       "source": {
-        "title": "Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new",
-        "url": "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato",
+        "title": "Best films of 2026 in the UK: No 4 – You Can See Everything",
+        "url": "https://www.theguardian.com/film/2026/dec/15/best-films-of-2026-in-the-uk-no-4-you-can-see-everything",
         "published_date": "2026-12-15"
       }
     },
     {
-      "id": "7A",
+      "id": "8A",
       "direction": "across",
-      "row": 9,
+      "row": 8,
       "col": 2,
-      "answer": "MARIAH",
-      "clue": "Originally released in 1994, ___ Carey’s festive anthem is in its 24th week at No 1 in the US",
-      "topic": "entertainment",
+      "answer": "WATER",
+      "clue": "South East ___’s funding flop makes it clear: Burnham must define ‘public control’",
+      "topic": "current_affairs",
       "source": {
-        "title": "‘I wanted it to be timeless’: how All I Want for Christmas Is You became a holiday classic",
-        "url": "https://www.theguardian.com/music/2026/dec/15/mariah-carey-all-i-want-for-christmas-is-you-holiday-classic",
+        "title": "South East Water’s funding flop makes it clear: Burnham must define ‘public control’",
+        "url": "https://www.theguardian.com/business/2026/dec/15/south-east-waters-funding-flop-makes-it-clear-burnham-must-define-public-control",
         "published_date": "2026-12-15"
       }
     }
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "WHAM"
-        },
-        {
-          "word": "2A",
-          "guess": "BIRTH"
+          "word": "1A",
+          "guess": "ISRAELI"
         },
         {
           "word": "2D",
-          "guess": "BURNHAM"
+          "guess": "SAM"
         },
         {
-          "word": "4A",
-          "guess": "LAVROV"
-        },
-        {
-          "word": "5D",
+          "word": "6D",
           "guess": "SOUTH"
         },
         {
-          "word": "3D",
-          "guess": "HORNER"
+          "word": "7D",
+          "guess": "SEE"
         },
         {
-          "word": "6A",
+          "word": "8A",
+          "guess": "WATER"
+        },
+        {
+          "word": "5A",
+          "guess": "JACQUES"
+        },
+        {
+          "word": "3A",
           "guess": ""
         },
         {
-          "word": "7A",
+          "word": "4D",
           "guess": ""
         }
       ],
@@ -170,35 +170,35 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "WHAM"
-        },
-        {
-          "word": "2A",
-          "guess": "BIRTH"
+          "word": "1A",
+          "guess": "ISRAELI"
         },
         {
           "word": "2D",
-          "guess": "BURNHAM"
+          "guess": "SAM"
         },
         {
-          "word": "4A",
-          "guess": "LAVROV"
-        },
-        {
-          "word": "5D",
+          "word": "6D",
           "guess": "SOUTH"
         },
         {
-          "word": "3D",
+          "word": "8A",
+          "guess": "WATER"
+        },
+        {
+          "word": "7D",
+          "guess": "SEE"
+        },
+        {
+          "word": "3A",
           "guess": ""
         },
         {
-          "word": "6A",
+          "word": "4D",
           "guess": ""
         },
         {
-          "word": "7A",
+          "word": "5A",
           "guess": ""
         }
       ],
@@ -209,40 +209,40 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "WHAM"
-        },
-        {
-          "word": "2A",
-          "guess": "BIRTH"
+          "word": "1A",
+          "guess": "ISRAELI"
         },
         {
           "word": "2D",
-          "guess": "BURNHAM"
+          "guess": "SAM"
         },
         {
-          "word": "4A",
-          "guess": "LAVROV"
-        },
-        {
-          "word": "5D",
+          "word": "6D",
           "guess": "SOUTH"
         },
         {
-          "word": "3D",
+          "word": "7D",
+          "guess": "SEE"
+        },
+        {
+          "word": "8A",
+          "guess": "WATER"
+        },
+        {
+          "word": "4D",
+          "guess": "ALASKA"
+        },
+        {
+          "word": "3A",
           "guess": ""
         },
         {
-          "word": "6A",
-          "guess": ""
-        },
-        {
-          "word": "7A",
+          "word": "5A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 6
     }
   ]
 }

@@ -41,13 +41,13 @@ The first round moved the creator from four details to three by replacing one en
 
 | December 28–30, 2026 | Plays scoring 5 or 6 | Mean words outside band | Brier score |
 |---|---:|---:|---:|
-| Neutral, no updates | 9/9 | 0 | 0.250000 |
-| Hand-set, no updates | 9/9 | 0 | 0.025921 |
-| Learned from five rounds | 9/9 | 0 | 0.027837 |
+| Neutral, no updates | 7/9 | 0.222 | 0.250000 |
+| Hand-set, no updates | 9/9 | 0 | 0.038998 |
+| Learned from five rounds | 9/9 | 0 | 0.032969 |
 
-**All three tied on the primary target.** The learned policy reached the same mix and grids as the hand-set control. Feedback improved prediction accuracy over the neutral start, while the hand-set estimates were slightly more accurate. The earlier headline-only comparison overstated the evidence for a learning benefit.
+**Feedback beat the neutral control and tied the hand-set control on the primary target.** The learned and hand-set policies produced the same mix and grids. Feedback predicted individual attempts more accurately than either control in this run. Both neutral misses occurred on December 29. Before the generator excluded contraction fragments such as HASN from hasn’t, all three policies scored 9/9. Changing the candidate pool changes seeded placements, so the margin is sensitive to the grids.
 
-The secondary Brier score averages (predicted probability − actual correctness)² over the same 216 attempted guesses pooled across all policies. Lower is better. Identical puzzles contribute once per policy, so these observations are correlated. The three dates were excluded from training but previously examined during development. The results describe this fixed retrieval player on these dates. They cannot establish a benefit for human solvers or independent future dates.
+The secondary Brier score averages (predicted probability − actual correctness)² over the same 215 attempted guesses pooled across all policies. Lower is better. Identical puzzles contribute once per policy, so these observations are correlated. The three dates were excluded from training but previously examined during development. The results describe this fixed retrieval player on these dates. They cannot establish a benefit for human solvers or independent future dates.
 
 ## Change the submission date
 

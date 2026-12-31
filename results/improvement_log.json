@@ -96,7 +96,7 @@
     "solved": {
       "sports_fan": 6,
       "entertainment_fan": 5,
-      "current_affairs_fan": 5
+      "current_affairs_fan": 6
     },
     "used": {
       "sports": {
@@ -169,9 +169,9 @@
           "estimate": 0.9091
         },
         "own_detail": {
-          "correct": 1,
+          "correct": 2,
           "attempted": 2,
-          "estimate": 0.5
+          "estimate": 0.75
         },
         "other_detail": {
           "correct": 0,
@@ -260,9 +260,9 @@
           "estimate": 0.9375
         },
         "own_detail": {
-          "correct": 2,
+          "correct": 3,
           "attempted": 3,
-          "estimate": 0.6
+          "estimate": 0.8
         },
         "other_detail": {
           "correct": 0,
@@ -351,9 +351,9 @@
           "estimate": 0.9524
         },
         "own_detail": {
-          "correct": 3,
+          "correct": 4,
           "attempted": 4,
-          "estimate": 0.6667
+          "estimate": 0.8333
         },
         "other_detail": {
           "correct": 0,
@@ -442,9 +442,9 @@
           "estimate": 0.9615
         },
         "own_detail": {
-          "correct": 3,
+          "correct": 4,
           "attempted": 5,
-          "estimate": 0.5714
+          "estimate": 0.7143
         },
         "other_detail": {
           "correct": 0,
