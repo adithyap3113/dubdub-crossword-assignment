@@ -10,10 +10,28 @@ from check_puzzle import LIMIT, check
 from creator import Policy, candidates, positions
 from news import index_article
 from player import Slot, guess, reading_pack
-from run import FINAL, TRAIN, budgets, build, metrics, play, read_day, run, scores
+from run import CHECK_DAYS, FINAL, TRAIN, budgets, build, metrics, play, preview_today, read_day, run, scores
 
 
 class EngineTests(unittest.TestCase):
+    def test_preview_obeys_distinct_story_supply(self):
+        available = {(topic, mode):set(range(count))
+                     for topic, count in zip(("sports", "entertainment", "current_affairs"), (2, 2, 10))
+                     for mode in (0, 1)}
+        self.assertEqual([sum(pair) for pair in Policy().plan(available)], [2, 2, 4])
+        available["sports", 0] = available["sports", 1] = {0}
+        with self.assertRaisesRegex(ValueError, "Too few eligible"):
+            Policy().plan(available)
+
+    def test_live_failure_never_replays_cached_finals(self):
+        with tempfile.TemporaryDirectory() as tmp, patch("run.today_ist", return_value=date(2026,12,31)):
+            root = Path(tmp)
+            with patch("run.download", side_effect=ValueError("insufficient coverage")) as fetch:
+                with self.assertRaisesRegex(ValueError, "insufficient coverage"):
+                    preview_today(root)
+                fetch.assert_called_once_with("2026-12-31", root / "news")
+            self.assertFalse(list(root.rglob("*.json")))
+
     def test_apostrophes_preserve_whole_words_only(self):
         for apostrophe in ("'", "’"):
             with self.subTest(apostrophe=apostrophe):
@@ -41,13 +59,20 @@ class EngineTests(unittest.TestCase):
             self.assertEqual(evaluation["budgets"]["legacy"], budgets(Policy(legacy=True).plan()))
             self.assertEqual(evaluation["baseline_metrics"]["brier"], .25)
             attempts = 0
+            distinct = set()
             for name, folder in (("baseline", "baseline"), ("legacy", "legacy"), ("trained", "final")):
                 for i, day in enumerate(FINAL, 1):
                     trace = json.loads((root / folder / f"{folder}-{i}.json").read_text(encoding="utf8"))
                     self.assertEqual(trace["news_date"], day)
                     self.assertEqual(scores(trace), evaluation[name][i-1])
-                    attempts += sum(len(p["attempts"]) for p in trace["plays"])
+                    identity = (day, tuple(trace["grid"]), tuple(w["clue"] for w in trace["words"]))
+                    if identity not in distinct:
+                        attempts += sum(len(p["attempts"]) for p in trace["plays"])
+                        distinct.add(identity)
             self.assertEqual(evaluation["prediction_attempts"], attempts)
+            self.assertTrue(set(CHECK_DAYS).isdisjoint(TRAIN + FINAL))
+            self.assertEqual(evaluation["supplement"]["final_dates"], CHECK_DAYS)
+            self.assertEqual(evaluation["supplement"]["budgets"], evaluation["budgets"])
             history = json.loads((root / "improvement_log.json").read_text(encoding="utf8"))
             self.assertEqual(len(history), 5)
             for i, entry in enumerate(history, 1):

@@ -21,7 +21,7 @@ def export(directory):
                             leftMargin=20*mm, rightMargin=20*mm, topMargin=17*mm, bottomMargin=15*mm,
                             title="Teaching a news crossword to land at five or six")
     flow = []
-    def paragraph(value, size=10.6, leading=15, color="#253536", bold=False, gap=6):
+    def paragraph(value, size=10.4, leading=14, color="#253536", bold=False, gap=5):
         style = ParagraphStyle("text", fontName="Helvetica-Bold" if bold else "Helvetica",
                                fontSize=size, leading=leading, textColor=colors.HexColor(color),
                                alignment=TA_LEFT, spaceAfter=gap)
@@ -29,7 +29,6 @@ def export(directory):
 
     paragraph("DUBDUB  /  AI ENGINEER ASSIGNMENT", 9, 12, "#00695c", True)
     paragraph("Tuning a news crossword for five or six solves", 20, 25, bold=True)
-    paragraph("The target is a narrow band. An eight-word sweep is as far from it as a three-word finish.", gap=10)
     paragraph("How the two agents work", 13, 16, bold=True, gap=2)
     paragraph("The creator masks a word in a dated headline or a short passage from the same story. It prefers names and searches for eight distinct stories that cross legally inside a 9 by 9 grid. I chose fill-in-the-blank clues for verifiable wording. A generative clue writer could paraphrase more naturally, but would need a separate factuality check.")
     paragraph("What the creator learned", 13, 16, bold=True, gap=2)
@@ -69,7 +68,14 @@ def export(directory):
         delta = sign * (measures[2][metric] - measures[reference][metric])
         return "beat" if delta > 0 else "trailed" if delta < 0 else "tied"
 
-    paragraph(f"On the target of five or six solves, feedback {compare('in_band',0,1)} the neutral control and {compare('in_band',1,1)} the hand-set control. For prediction accuracy it {compare('brier',0,-1)} the neutral control and {compare('brier',1,-1)} the hand-set control. Brier is mean squared probability error across the same {evaluation['prediction_attempts']} pooled attempts. Lower is better. Repeated puzzles count once per policy. These three dates were also used in earlier evaluations.")
+    paragraph(f"Feedback {compare('in_band',0,1)} the neutral control and {compare('in_band',1,1)} the hand-set control on the five-to-six target. Brier averages squared probability error on the same {evaluation['prediction_attempts']} attempts, counting identical puzzles once. Lower is better.")
+    if "supplement" in evaluation:
+        extra = evaluation["supplement"]
+        checks = [extra[name + "_metrics"] for name in names]
+        hits = ", ".join(f"{m['in_band']}/{m['plays']}" for m in checks)
+        losses = ", ".join(f"{m['brier']:.4f}" for m in checks)
+        paragraph("Separate check on December 21-23", 13, 16, bold=True, gap=2)
+        paragraph(f"The submission dates above had already been examined. I chose three other dates before fetching them and kept the policies fixed. In the same column order, target counts were {hits}. Brier scores were {losses}. Three more days with one simulated player give limited evidence about future puzzles.")
     paragraph("Where the player differs from a person", 13, 16, bold=True, gap=2)
     paragraph("A specialist indexes the full article and reads headlines from the other desks. The player ranks candidates by matching nearby words, clue overlap and confirmed crossings. It has reliable textual recall, no world knowledge, one attempt per slot and instant correctness feedback. It cannot reason through a pun. Random success probabilities would be simpler, but would hide whether the clues were actually solvable.")
     doc.build(flow)

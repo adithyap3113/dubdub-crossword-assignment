@@ -50,7 +50,7 @@ class Policy:
                 self.tries[key] += 1
                 self.hits[key] += int(attempt["guess"] == w["answer"])
 
-    def plan(self):
+    def plan(self, available=None):
         # Reserve two slots per desk. Enumerate all feasible headline/detail budgets.
         best = None
         for totals in product(range(2, 5), repeat=3):
@@ -58,6 +58,12 @@ class Policy:
                 continue
             for deep in product(*(range(n+1) for n in totals)):
                 plan = tuple((n-d, d) for n, d in zip(totals, deep))
+                if available is not None and any(
+                    h > len(available[t, 0]) or d > len(available[t, 1])
+                    or h + d > len(available[t, 0] | available[t, 1])
+                    for t, (h, d) in zip(TOPICS, plan)
+                ):
+                    continue
                 predicted = []
                 for interest in TOPICS:
                     who = interest + "_fan"
@@ -74,6 +80,8 @@ class Policy:
                     rank = (max(errors), sum(errors), max(totals)-min(totals), plan)
                 if best is None or rank < best[0]:
                     best = rank, plan
+        if best is None:
+            raise ValueError("Too few eligible stories for eight entries across all three topics. Try again later.")
         return best[1]
 
 

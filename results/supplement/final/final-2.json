@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#T##R####",
+    "NURSES##T",
+    "#E##D#BAR",
+    "#S######E",
+    "#DWAYNE#H",
+    "#A##O###O",
+    "#Y##ROYAL",
+    "####K###T",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "TUESDAY",
+      "clue": "University of Memphis football player Xavier Miles has died after a medical emergency at the team’s practice facility, the school announced ___",
+      "topic": "sports",
+      "source": {
+        "title": "Memphis football player Xavier Miles dies after medical emergency at team facility",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/xavier-miles-university-of-memphis-football-dies",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "RED",
+      "clue": "Twickenham magic, Wales’s heroics, ___ Roses beaten: rugby union’s 15 defining moments of 2026",
+      "topic": "sports",
+      "source": {
+        "title": "Twickenham magic, Wales’s heroics, Red Roses beaten: rugby union’s 15 defining moments of 2026",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/rugby-union-15-defining-moments-2026-england-france-ireland-italy-wales-new-zealand-south-africa-prem-champions-cup",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "NURSES",
+      "clue": "US hospitals are pushing AI. ___ say it makes everything worse",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+        "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "TREHOLT",
+      "clue": "In my 80s childhood, every second sentence on the radio seemed to start with “Arne ___”",
+      "topic": "entertainment",
+      "source": {
+        "title": "The best of 2026 in culture seen from across Europe",
+        "url": "https://www.theguardian.com/culture/2026/dec/22/the-best-of-2026-in-culture-seen-from-across-europe",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 7,
+      "answer": "BAR",
+      "clue": "Employers raise the ___ for junior hires, who are taking on higher-level work as AI absorbs routine tasks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
+        "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "DWAYNE",
+      "clue": "Jumanji: Open World review – final time around the block for ___ Johnson’s rumble in the jungle",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
+        "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "YORK",
+      "clue": "New ___ governor pardons 50 Cent for decades-old drug convictions",
+      "topic": "entertainment",
+      "source": {
+        "title": "New York governor pardons 50 Cent for decades-old drug convictions",
+        "url": "https://www.theguardian.com/music/2026/dec/22/50-cent-pardon-kathy-hochul",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "ROYAL",
+      "clue": "MPs call in ___ Mail bosses to address ‘national scandal’ of very late deliveries",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
+        "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RED"
+        },
+        {
+          "word": "3A",
+          "guess": "NURSES"
+        },
+        {
+          "word": "6A",
+          "guess": "DWAYNE"
+        },
+        {
+          "word": "7D",
+          "guess": "YORK"
+        },
+        {
+          "word": "8A",
+          "guess": "ROYAL"
+        },
+        {
+          "word": "1D",
+          "guess": "TUESDAY"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RED"
+        },
+        {
+          "word": "3A",
+          "guess": "NURSES"
+        },
+        {
+          "word": "6A",
+          "guess": "DWAYNE"
+        },
+        {
+          "word": "7D",
+          "guess": "YORK"
+        },
+        {
+          "word": "8A",
+          "guess": "ROYAL"
+        },
+        {
+          "word": "4D",
+          "guess": "TREHOLT"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RED"
+        },
+        {
+          "word": "3A",
+          "guess": "NURSES"
+        },
+        {
+          "word": "6A",
+          "guess": "DWAYNE"
+        },
+        {
+          "word": "7D",
+          "guess": "YORK"
+        },
+        {
+          "word": "8A",
+          "guess": "ROYAL"
+        },
+        {
+          "word": "5A",
+          "guess": "BAR"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -5,13 +5,14 @@ import json
 from pathlib import Path
 
 from check_puzzle import LIMIT, check
-from creator import Policy, layout
-from news import DATA, TOPICS, clean_text
+from creator import Policy, candidates, layout
+from news import DATA, TOPICS, clean_text, download, today_ist
 from player import Slot, choose, reading_pack
 
 ROOT = Path(__file__).resolve().parent
 TRAIN = ["2026-12-" + d for d in ("14", "15", "16", "17", "18")]
 FINAL = ["2026-12-" + d for d in ("28", "29", "30")]
+CHECK_DAYS = ["2026-12-" + d for d in ("21", "22", "23")]
 
 
 def save(path, obj):
@@ -57,8 +58,8 @@ def play(words, stories, persona):
     return dict(persona=persona, attempts=attempts, gave_up=streak >= LIMIT[persona], words_solved=solved)
 
 
-def build(day, ident, policy, stories):
-    grid, words, modes = layout(stories, policy.plan(), day)
+def build(day, ident, policy, stories, *, available=None):
+    grid, words, modes = layout(stories, policy.plan(available), day)
     plays = [play(words, stories, who) for who in LIMIT]
     puzzle = dict(puzzle_id=ident, news_date=day, grid=grid, words=words, plays=plays)
     errors = check(puzzle)
@@ -108,13 +109,7 @@ def rates(policy):
                for g in ("headline", "own_detail", "other_detail")} for p in LIMIT}
 
 
-def run(train, final, out, submission):
-    if len(train) != 5 or len(final) != 3 or len(set(train + final)) != 8:
-        raise ValueError("Supply five training and three final dates, all distinct.")
-    if submission - timedelta(days=1) not in [date.fromisoformat(d) for d in final]:
-        raise ValueError("The final dates must include the day before submission.")
-    if max(map(date.fromisoformat, train + final)) >= submission:
-        raise ValueError("All news must predate submission.")
+def learn(train, out):
     policy, history = Policy(), []
     for i, day in enumerate(train, 1):
         used = budgets(policy.plan())
@@ -127,28 +122,70 @@ def run(train, final, out, submission):
         save(out / "training" / f"round-{i}.json", puzzle)
         print(f"Round {i} {day}  {list(entry['solved'].values())}  {entry['change']}", flush=True)
     save(out / "improvement_log.json", history)
+    return policy
+
+
+def evaluate(policy, final, out):
     policies = {"baseline": Policy(), "legacy": Policy(legacy=True), "trained": policy}
     rows = {name: [] for name in policies}
     errors = {name: [] for name in policies}
     for i, day in enumerate(final, 1):
         stories = read_day(day)
+        seen = set()
         for name, model in policies.items():
             folder = "final" if name == "trained" else name
             puzzle, modes = build(day, f"{folder}-{i}", model, stories)
             save(out / folder / f"{folder}-{i}.json", puzzle)
             rows[name].append(scores(puzzle))
-            # Pool all three arms so every predictor faces identical attempts.
+            # Give identical puzzles a single vote in the common prediction set.
+            signature = json.dumps(puzzle["words"], sort_keys=True)
+            if signature in seen:
+                continue
+            seen.add(signature)
             for predictor, frozen in policies.items():
                 errors[predictor].extend(prediction_errors(frozen, puzzle, modes))
         print(day, {name:list(values[-1].values()) for name, values in rows.items()}, flush=True)
-    evaluation = dict(submission_date=str(submission), final_dates=final, frozen_budget=budgets(policy.plan()),
+    evaluation = dict(final_dates=final, frozen_budget=budgets(policy.plan()),
                       budgets={name:budgets(model.plan()) for name, model in policies.items()},
                       prediction_attempts=len(errors["trained"]), **rows)
     for name, values in rows.items():
         evaluation[name + "_metrics"] = metrics(values)
         evaluation[name + "_metrics"]["brier"] = round(sum(errors[name])/len(errors[name]), 6)
+    return evaluation
+
+
+def run(train, final, out, submission):
+    if len(train) != 5 or len(final) != 3 or len(set(train + final)) != 8:
+        raise ValueError("Supply five training and three final dates, all distinct.")
+    if submission - timedelta(days=1) not in [date.fromisoformat(d) for d in final]:
+        raise ValueError("The final dates must include the day before submission.")
+    if max(map(date.fromisoformat, train + final)) >= submission:
+        raise ValueError("All news must predate submission.")
+    print(f"Offline replay for submission {submission}. Previous day: {submission - timedelta(days=1)}.")
+    policy = learn(train, out)
+    evaluation = evaluate(policy, final, out)
+    evaluation["submission_date"] = str(submission)
+    if train == TRAIN and final == FINAL:
+        print("Separate fixed-date check")
+        evaluation["supplement"] = evaluate(policy, CHECK_DAYS, out / "supplement")
     save(out / "evaluation.json", evaluation)
     return evaluation
+
+
+def preview_today(out):
+    day = today_ist().isoformat()
+    if day <= max(TRAIN):
+        raise ValueError("The preview date must follow training.")
+    print(f"Fetching {day} (IST) for a live preview. Coverage may be incomplete.", flush=True)
+    stories = download(day, out / "news")
+    policy = learn(TRAIN, out)
+    bank = candidates(stories)
+    available = {(topic, mode): {entry[0] for entry in bank[topic, mode]}
+                 for topic in TOPICS for mode in (0, 1)}
+    puzzle, _ = build(day, "preview", policy, stories, available=available)
+    path = out / f"preview-{day}.json"
+    save(path, puzzle)
+    print(path, scores(puzzle))
 
 
 if __name__ == "__main__":
@@ -156,7 +193,19 @@ if __name__ == "__main__":
     cli.add_argument("--train", nargs=5, default=TRAIN)
     cli.add_argument("--final", nargs=3, default=FINAL)
     cli.add_argument("--submission-date", type=date.fromisoformat, default=date(2026, 12, 31))
-    cli.add_argument("--out", type=Path, default=ROOT / "results")
+    cli.add_argument("--today", action="store_true", help="Fetch today's news (IST) for a separate preview")
+    cli.add_argument("--out", type=Path)
     args = cli.parse_args()
-    run(args.train, args.final, args.out, args.submission_date)
+    if args.today:
+        if args.train != TRAIN or args.final != FINAL or args.submission_date != date(2026, 12, 31):
+            cli.error("--today uses the default training dates and a single preview date")
+        destination = args.out or ROOT / "live-preview"
+        if destination.resolve() == (ROOT / "results").resolve():
+            cli.error("Choose a separate preview directory.")
+        try:
+            preview_today(destination)
+        except (ValueError, OSError) as error:
+            cli.error(f"Live preview failed: {error}")
+    else:
+        run(args.train, args.final, args.out or ROOT / "results", args.submission_date)
 

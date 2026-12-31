@@ -4,7 +4,7 @@ Two agents share one day's reporting. The creator builds a connected 9×9 crossw
 
 ## Run the assignment
 
-Use Python 3.10 or newer. From the repository root, run the following command. The eight dated reading packs are included, so the run needs no API key, network connection or package installation.
+Use Python 3.10 or newer. The default command replays the December 31, 2026 submission from 11 included reading packs. It requires no network connection, API key or package installation.
 
 ~~~sh
 python run.py
@@ -18,7 +18,7 @@ This starts with a fresh policy, runs five training rounds, freezes the learned 
 | Five machine-written learning updates | [Improvement log](results/improvement_log.json) |
 | One-page design and results discussion | [Design note](results/design-note.pdf) |
 | Paired final scores and metrics | [Evaluation](results/evaluation.json) |
-| Complete training and comparison traces | [Training](results/training/) · [Neutral](results/baseline/) · [Hand-set](results/legacy/) |
+| Complete training and comparison traces | [Training](results/training/) · [Neutral](results/baseline/) · [Hand-set](results/legacy/) · [Separate check](results/supplement/) |
 
 ~~~sh
 python -m unittest -v
@@ -42,12 +42,24 @@ The first round moved the creator from four details to three by replacing one en
 | December 28–30, 2026 | Plays scoring 5 or 6 | Mean words outside band | Brier score |
 |---|---:|---:|---:|
 | Neutral, no updates | 7/9 | 0.222 | 0.250000 |
-| Hand-set, no updates | 9/9 | 0 | 0.038998 |
-| Learned from five rounds | 9/9 | 0 | 0.032969 |
+| Hand-set, no updates | 9/9 | 0 | 0.037573 |
+| Learned from five rounds | 9/9 | 0 | 0.033485 |
 
 **Feedback beat the neutral control and tied the hand-set control on the primary target.** The learned and hand-set policies produced the same mix and grids. Feedback predicted individual attempts more accurately than either control in this run. Both neutral misses occurred on December 29. Before the generator excluded contraction fragments such as HASN from hasn’t, all three policies scored 9/9. Changing the candidate pool changes seeded placements, so the margin is sensitive to the grids.
 
-The secondary Brier score averages (predicted probability − actual correctness)² over the same 215 attempted guesses pooled across all policies. Lower is better. Identical puzzles contribute once per policy, so these observations are correlated. The three dates were excluded from training but previously examined during development. The results describe this fixed retrieval player on these dates. They cannot establish a benefit for human solvers or independent future dates.
+The secondary Brier score averages (predicted probability − actual correctness)² over the same 143 attempts for each predictor. Lower is better. A repeated puzzle contributes only once per date, so agreement between two policies cannot give their predictions extra weight. Plays within a puzzle remain correlated. December 28–30 were excluded from training but previously examined during development.
+
+### Separate evaluation
+
+Starting from d675683, I selected December 21–23 before fetching those packs. I kept all three dates, the same five training days, player, allocation rules, controls and date seeds. There was no retraining or puzzle selection on those dates. The default run saves the nine traces under `results/supplement` and the measurements under `supplement` in the evaluation JSON. Custom date splits skip this extra check.
+
+All three policies achieved **9/9** with zero distance. On 144 common attempts, Brier scores were 0.250000 neutral, 0.013106 hand-set and 0.015684 learned. The hand-set model predicted slightly better here. The extra sample provides no evidence of improved target attainment over either control. These dates share the same publisher, month and simulator. The check cannot establish human difficulty or future performance.
+
+## Fetch today's news
+
+Run `python run.py --today` to fetch a single live Guardian archive snapshot for today's date in India. It runs the five bundled training rounds, constrains the learned mix to the available distinct stories and writes a validated puzzle with three plays to `live-preview/preview-YYYY-MM-DD.json`. This separate preview uses the publisher's dated archive and original publication metadata. UK and Indian dates can differ near midnight. It does not stream updates. Rerun to refresh.
+
+The December 31 live check found two sports, two entertainment and ten current-affairs stories. The planner fitted 2/2/4 entries and the players scored 6/6/5. Results can vary as coverage changes. Archive errors, too few eligible stories or placement failure stop the preview. Check the exit status before using a file left by an earlier invocation. Today’s partial coverage is separate from the previous-day submission requirement.
 
 ## Change the submission date
 

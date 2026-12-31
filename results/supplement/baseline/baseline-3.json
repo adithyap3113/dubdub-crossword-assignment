@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-3",
+  "news_date": "2026-12-23",
+  "grid": [
+    "##D######",
+    "LORDS####",
+    "##A##J#S#",
+    "##W##O#U#",
+    "SUNDAY#P#",
+    "A####C#P#",
+    "N###WELL#",
+    "T######Y#",
+    "ABBAS####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "DRAWN",
+      "clue": "From Badly ___ Boy to a Yoko Ono B-side, readers share their obscure festive favourites",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Can’t understand why it is ignored’: readers’ favourite lesser-known Christmas songs",
+        "url": "https://www.theguardian.com/music/2026/dec/23/readers-favourite-lesser-known-christmas-songs-rare-obscure-music",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "LORDS",
+      "clue": "More than 80 peers attended fewer than 10% of ___ sittings this year and eight none at all",
+      "topic": "current_affairs",
+      "source": {
+        "title": "More than 80 peers attended fewer than 10% of Lords sittings this year and eight none at all",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "JOYCE",
+      "clue": "Gaia Wilmer reworks Gilberto Gil, Serokolo 7 provides a dancefloor barrage and Brazilian ___ Moreno makes a late-career gem",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 10 best global albums of 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/23/the-10-best-global-albums-of-2026",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "SUPPLY",
+      "clue": "‘___ shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+        "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "SUNDAY",
+      "clue": "Senne Lammens said Manchester United must approach the match against Nottingham Forest on ___ as the ‘most important game of our lives’",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
+        "url": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "SANTA",
+      "clue": "This Christmas, Americans are spending like ___ but feeling like Scrooge",
+      "topic": "current_affairs",
+      "source": {
+        "title": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
+        "url": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "WELL",
+      "clue": "‘Do I feel lucky? ___, do ya, punk?’: six of Clint Eastwood’s best action movie moments",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Do I feel lucky? Well, do ya, punk?’: six of Clint Eastwood’s best action movie moments",
+        "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-best-action-movie-moments",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ABBAS",
+      "clue": "The men’s Test cricket team of the year: from KL Rahul to Mohammad ___",
+      "topic": "sports",
+      "source": {
+        "title": "The men’s Test cricket team of the year: from KL Rahul to Mohammad Abbas",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/mens-test-cricket-team-of-the-year-2026",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "LORDS"
+        },
+        {
+          "word": "6A",
+          "guess": "WELL"
+        },
+        {
+          "word": "7A",
+          "guess": "ABBAS"
+        },
+        {
+          "word": "5D",
+          "guess": "SANTA"
+        },
+        {
+          "word": "5A",
+          "guess": "SUNDAY"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "LORDS"
+        },
+        {
+          "word": "5D",
+          "guess": "SANTA"
+        },
+        {
+          "word": "6A",
+          "guess": "WELL"
+        },
+        {
+          "word": "7A",
+          "guess": "ABBAS"
+        },
+        {
+          "word": "3D",
+          "guess": "JOYCE"
+        },
+        {
+          "word": "1D",
+          "guess": "DRAWN"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "LORDS"
+        },
+        {
+          "word": "5D",
+          "guess": "SANTA"
+        },
+        {
+          "word": "6A",
+          "guess": "WELL"
+        },
+        {
+          "word": "7A",
+          "guess": "ABBAS"
+        },
+        {
+          "word": "4D",
+          "guess": "SUPPLY"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

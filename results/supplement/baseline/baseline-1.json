@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-1",
+  "news_date": "2026-12-21",
+  "grid": [
+    "#####E##F",
+    "INDE#N##R",
+    "##O##GAZA",
+    "##L##L##N",
+    "##LANA##K",
+    "#####N#T#",
+    "##BRIDGE#",
+    "#######S#",
+    "#######T#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "ENGLAND",
+      "clue": "Sonny Baker and Asa Tribe stated their cases for ___",
+      "topic": "sports",
+      "source": {
+        "title": "Root closes on run record plus a series-defining face-off: Test match takeaways",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/cricket-south-africa-england-joe-root-record-sachin-tendulkar-first-test",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "FRANK",
+      "clue": "Lance Henriksen, who played Bishop in the Alien film franchise and ___ Black in the TV series Millennium, has died",
+      "topic": "entertainment",
+      "source": {
+        "title": "Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86",
+        "url": "https://www.theguardian.com/culture/2026/dec/21/lance-henriksen-dies-actor-aliens-terminator-dead-aged-86",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "INDE",
+      "clue": "What happened next: how ___ Navarrette went from obscurity to Obsession – by terrifying everyone",
+      "topic": "entertainment",
+      "source": {
+        "title": "What happened next: how Inde Navarrette went from obscurity to Obsession – by terrifying everyone",
+        "url": "https://www.theguardian.com/film/2026/dec/21/what-happened-next-how-inde-navarrette-went-from-obscurity-to-obsession-by-terrifying-everyone",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "DOLL",
+      "clue": "Lead singer with the Four Seasons hailed for hits such as Sherry, Rag ___ and December 1963 (Oh What a Night)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Frankie Valli obituary",
+        "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-obituary",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "GAZA",
+      "clue": "French foreign minister enters ___ after 38-day-old girl dies of hypothermia",
+      "topic": "current_affairs",
+      "source": {
+        "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+        "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "LANA",
+      "clue": "Catherine Pollard takes up role for two months as supporters of blocked Emirati candidate ___ Nusseibeh round on Britain",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+        "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "TEST",
+      "clue": "New Zealand secure famous last-gasp ___ win over injury-ravaged Australia",
+      "topic": "sports",
+      "source": {
+        "title": "New Zealand secure famous last-gasp Test win over injury-ravaged Australia",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/australia-new-zealand-second-test-day-five-report",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "BRIDGE",
+      "clue": "Russia suspends rail traffic on Kerch ___ after Ukraine’s latest strike",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+        "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "INDE"
+        },
+        {
+          "word": "5A",
+          "guess": "GAZA"
+        },
+        {
+          "word": "8A",
+          "guess": "BRIDGE"
+        },
+        {
+          "word": "7D",
+          "guess": "TEST"
+        },
+        {
+          "word": "1D",
+          "guess": "ENGLAND"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "INDE"
+        },
+        {
+          "word": "5A",
+          "guess": "GAZA"
+        },
+        {
+          "word": "7D",
+          "guess": "TEST"
+        },
+        {
+          "word": "8A",
+          "guess": "BRIDGE"
+        },
+        {
+          "word": "2D",
+          "guess": "FRANK"
+        },
+        {
+          "word": "4D",
+          "guess": "DOLL"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "INDE"
+        },
+        {
+          "word": "5A",
+          "guess": "GAZA"
+        },
+        {
+          "word": "7D",
+          "guess": "TEST"
+        },
+        {
+          "word": "8A",
+          "guess": "BRIDGE"
+        },
+        {
+          "word": "6A",
+          "guess": "LANA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

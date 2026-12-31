@@ -2,7 +2,7 @@
 import argparse
 import base64
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 import html
 from html.parser import HTMLParser
 import json
@@ -123,8 +123,16 @@ def get_story(item):
     return None
 
 
-def download(day):
-    stamp = date.fromisoformat(day).strftime("%Y/%b/%d").lower()
+def today_ist():
+    return datetime.now(timezone(timedelta(hours=5, minutes=30))).date()
+
+
+def download(day, directory=DATA):
+    parsed = date.fromisoformat(day)
+    if parsed > today_ist():
+        raise ValueError(f"{day}: future news is unavailable")
+    month = "jan feb mar apr may jun jul aug sep oct nov dec".split()[parsed.month - 1]
+    stamp = f"{parsed.year}/{month}/{parsed.day:02d}"
     jobs, seen = [], set()
     for topic, sections in zip(TOPICS, SECTIONS):
         by_section = []
@@ -154,12 +162,13 @@ def download(day):
     counts = [sum(s["topic"] == t for s in stories) for t in TOPICS]
     if len(stories) < 8 or min(counts) < 1:
         raise ValueError(f"{day}: insufficient verified coverage {counts}")
-    DATA.mkdir(exist_ok=True)
-    path = DATA / f"{day}.json"
+    directory.mkdir(parents=True, exist_ok=True)
+    path = directory / f"{day}.json"
     temp = path.with_suffix(".tmp")
     temp.write_text(json.dumps(stories, ensure_ascii=False), encoding="utf8")
     temp.replace(path)
     print(day, counts, flush=True)
+    return stories
 
 
 if __name__ == "__main__":

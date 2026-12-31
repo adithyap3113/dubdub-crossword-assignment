@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "legacy-1",
+  "news_date": "2026-12-21",
+  "grid": [
+    "##TEST###",
+    "####E####",
+    "###JERSEY",
+    "#######U#",
+    "###W###R#",
+    "JAPAN##O#",
+    "A##T###P#",
+    "C#LEAGUE#",
+    "K##R#####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "TEST",
+      "clue": "Fielding practice and a hands-on approach from coaches resulted in a dominant victory in the first ___ against South Africa",
+      "topic": "sports",
+      "source": {
+        "title": "England’s Wanderers win shows power of active coaching and an evolution of Bazball",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/cricket-south-africa-england-first-test-wanderers-coaching-cricket",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SEE",
+      "clue": "Artificial, The Altruists and You Can ___ Everything took on big tech this year, processing grim headlines and existential threats to humanity",
+      "topic": "entertainment",
+      "source": {
+        "title": "Why would I deceive you? How the techlash took over screens in 2026",
+        "url": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "JERSEY",
+      "clue": "Frankie Valli, Four Seasons frontman and the inspiration behind ___ Boys, dies aged 92",
+      "topic": "entertainment",
+      "source": {
+        "title": "Frankie Valli, Four Seasons frontman and the inspiration behind Jersey Boys, dies aged 92",
+        "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "EUROPE",
+      "clue": "How a common mineral could help ___’s ski resorts hold off climate crisis",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How a common mineral could help Europe’s ski resorts hold off climate crisis",
+        "url": "https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "WATER",
+      "clue": "Thames ___’s creditors spend more than £100k on social media ads in PR effort",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Thames Water’s creditors spend more than £100k on social media ads in PR effort",
+        "url": "https://www.theguardian.com/business/2026/dec/21/thames-water-creditors-social-media-ads-pr-effort-to-avoid-temporary-nationalisation",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "JAPAN",
+      "clue": "FTSE 100 company that owns Davidoff cigarettes has rejected three offers from Altria and ___ Tobacco",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tobacco firm Imperial Brands rejects fresh £29bn bid from US and Japanese rivals",
+        "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "JACK",
+      "clue": "He mentored Dylan, inspired Kerouac and battled a snowstorm with Johnny Cash – is singing cowboy Ramblin’ ___ Elliott finally having his day?",
+      "topic": "entertainment",
+      "source": {
+        "title": "He mentored Dylan, inspired Kerouac and battled a snowstorm with Johnny Cash – is singing cowboy Ramblin’ Jack Elliott finally having his day?",
+        "url": "https://www.theguardian.com/music/2026/dec/21/ramblin-jack-elliott-rodeo-woody-guthrie-bob-dylan",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "LEAGUE",
+      "clue": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier ___ return",
+      "topic": "sports",
+      "source": {
+        "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+        "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "JERSEY"
+        },
+        {
+          "word": "4D",
+          "guess": "EUROPE"
+        },
+        {
+          "word": "5D",
+          "guess": "WATER"
+        },
+        {
+          "word": "6D",
+          "guess": "JACK"
+        },
+        {
+          "word": "7A",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "1A",
+          "guess": "TEST"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "JERSEY"
+        },
+        {
+          "word": "4D",
+          "guess": "EUROPE"
+        },
+        {
+          "word": "5D",
+          "guess": "WATER"
+        },
+        {
+          "word": "6D",
+          "guess": "JACK"
+        },
+        {
+          "word": "7A",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "2D",
+          "guess": "SEE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "JERSEY"
+        },
+        {
+          "word": "4D",
+          "guess": "EUROPE"
+        },
+        {
+          "word": "5D",
+          "guess": "WATER"
+        },
+        {
+          "word": "6D",
+          "guess": "JACK"
+        },
+        {
+          "word": "7A",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "6A",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

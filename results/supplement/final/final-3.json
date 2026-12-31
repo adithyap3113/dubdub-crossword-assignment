@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-23",
+  "grid": [
+    "#########",
+    "#########",
+    "M##SHUT##",
+    "A##E####M",
+    "ROYAL#BRO",
+    "K##R##A#R",
+    "ENGLAND#R",
+    "T##E##L#I",
+    "######Y#S"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "MARKET",
+      "clue": "Cancelled Nvidia orders spark glut in secondhand AI chip ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+        "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "SHUT",
+      "clue": "‘___ up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory",
+      "topic": "sports",
+      "source": {
+        "title": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory",
+        "url": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "SEARLE",
+      "clue": "Michael van Gerwen overcame Keane Barry 3-1 despite an eye infection but Wessel Nijman, Ryan ___ and Luke Woodhouse were all eliminated",
+      "topic": "sports",
+      "source": {
+        "title": "Michael van Gerwen marches on but more seeds are sent home before Christmas",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "MORRIS",
+      "clue": "Majority of £58m went to billionaire founder Tom ___, who set up first store in Liverpool in 1976",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Home Bargains pays out near £60m dividend to one of Britain’s richest families",
+        "url": "https://www.theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ROYAL",
+      "clue": "The yuletide upside of ___ Mail chaos",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The yuletide upside of Royal Mail chaos",
+        "url": "https://www.theguardian.com/business/2026/dec/23/the-yuletide-upside-of-royal-mail-chaos",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 7,
+      "answer": "BRO",
+      "clue": "‘He certainly doesn’t fit the tech ___ description’: who is the real Sam Altman?",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?",
+        "url": "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "BADLY",
+      "clue": "From ___ Drawn Boy to a Yoko Ono B-side, readers share their obscure festive favourites",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Can’t understand why it is ignored’: readers’ favourite lesser-known Christmas songs",
+        "url": "https://www.theguardian.com/music/2026/dec/23/readers-favourite-lesser-known-christmas-songs-rare-obscure-music",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "ENGLAND",
+      "clue": "Werwulf review – Robert Eggers’ muddy, bloody folk-horror rampages through medieval ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Werwulf review – Robert Eggers’ muddy, bloody folk-horror rampages through medieval England",
+        "url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MARKET"
+        },
+        {
+          "word": "4A",
+          "guess": "ROYAL"
+        },
+        {
+          "word": "5A",
+          "guess": "BRO"
+        },
+        {
+          "word": "6A",
+          "guess": "ENGLAND"
+        },
+        {
+          "word": "2A",
+          "guess": "SHUT"
+        },
+        {
+          "word": "2D",
+          "guess": "SEARLE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MARKET"
+        },
+        {
+          "word": "2A",
+          "guess": "SHUT"
+        },
+        {
+          "word": "4A",
+          "guess": "ROYAL"
+        },
+        {
+          "word": "5A",
+          "guess": "BRO"
+        },
+        {
+          "word": "6A",
+          "guess": "ENGLAND"
+        },
+        {
+          "word": "5D",
+          "guess": "BADLY"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MARKET"
+        },
+        {
+          "word": "2A",
+          "guess": "SHUT"
+        },
+        {
+          "word": "4A",
+          "guess": "ROYAL"
+        },
+        {
+          "word": "5A",
+          "guess": "BRO"
+        },
+        {
+          "word": "6A",
+          "guess": "ENGLAND"
+        },
+        {
+          "word": "3D",
+          "guess": "MORRIS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
