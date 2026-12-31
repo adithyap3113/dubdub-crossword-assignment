@@ -2,24 +2,24 @@
   "puzzle_id": "baseline-1",
   "news_date": "2026-12-28",
   "grid": [
-    "#BRITISH#",
-    "####R####",
-    "LEAGUE###",
-    "#N##M##D#",
-    "#G##PATER",
-    "#L#F###X#",
-    "#A#I###Y#",
-    "#N#FILMS#",
-    "#D#A#####"
+    "##MANGA##",
+    "#P###A##A",
+    "CROSBY##R",
+    "#E######B",
+    "#M#STRIKE",
+    "#I##R###L",
+    "LEAGUE##O",
+    "#R##M###A",
+    "####P####"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 2,
-      "answer": "BRITISH",
-      "clue": "Popularity of Japanese anime and manga surges among ___ teenagers",
+      "col": 3,
+      "answer": "MANGA",
+      "clue": "Popularity of Japanese anime and ___ surges among British teenagers",
       "topic": "entertainment",
       "source": {
         "title": "Popularity of Japanese anime and manga surges among British teenagers",
@@ -31,51 +31,9 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 5,
-      "answer": "TRUMP",
-      "clue": "UK expresses ‘concern’ over US strike on Cuba without condemning ___’s actions",
-      "topic": "current_affairs",
-      "source": {
-        "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "3A",
-      "direction": "across",
-      "row": 3,
-      "col": 1,
-      "answer": "LEAGUE",
-      "clue": "Why does the Premier ___ season so far feel like a mess?",
-      "topic": "sports",
-      "source": {
-        "title": "Why does the Premier League season so far feel like a mess?",
-        "url": "https://www.theguardian.com/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 3,
-      "col": 2,
-      "answer": "ENGLAND",
-      "clue": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in ___ and Wales",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
-        "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "5D",
-      "direction": "down",
-      "row": 4,
-      "col": 8,
-      "answer": "DEXYS",
-      "clue": "Shoegaze rippers, raw gay anthems – and is this ___’ last stand? Five-star albums you may have missed this year",
+      "col": 6,
+      "answer": "GAY",
+      "clue": "Shoegaze rippers, raw ___ anthems – and is this Dexys’ last stand? Five-star albums you may have missed this year",
       "topic": "entertainment",
       "source": {
         "title": "Shoegaze rippers, raw gay anthems – and is this Dexys’ last stand? Five-star albums you may have missed this year",
@@ -84,44 +42,86 @@
       }
     },
     {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "PREMIER",
+      "clue": "David Raya feels ___ League is harder after latest hit to Arsenal’s title defence",
+      "topic": "sports",
+      "source": {
+        "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
+        "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "ARBELOA",
+      "clue": "Fulham eye Vítor Pereira as replacement for under-fire ___",
+      "topic": "sports",
+      "source": {
+        "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
+        "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "CROSBY",
+      "clue": "Bing ___ has US No 1 album for first time in 69 years, breaking chart record",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
+        "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
       "id": "6A",
       "direction": "across",
       "row": 5,
-      "col": 5,
-      "answer": "PATER",
-      "clue": "Teenager ___ steers Northampton past Harlequins in Twickenham thriller",
-      "topic": "sports",
+      "col": 4,
+      "answer": "STRIKE",
+      "clue": "UK expresses ‘concern’ over US ___ on Cuba without condemning Trump’s actions",
+      "topic": "current_affairs",
       "source": {
-        "title": "Teenager Pater steers Northampton past Harlequins in Twickenham thriller",
-        "url": "https://www.theguardian.com/sport/2026/dec/28/harlequins-northampton-prem-rugby-union-match-report",
+        "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
         "published_date": "2026-12-28"
       }
     },
     {
       "id": "7D",
       "direction": "down",
-      "row": 6,
-      "col": 4,
-      "answer": "FIFA",
-      "clue": "Gianni Infantino pledges to detail costs of scrapped ___ Forward Enterprise plans",
-      "topic": "sports",
+      "row": 5,
+      "col": 5,
+      "answer": "TRUMP",
+      "clue": "Brazil leads leftwing Latin America in denouncing ___’s Cuba attack",
+      "topic": "current_affairs",
       "source": {
-        "title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
-        "url": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+        "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
+        "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
         "published_date": "2026-12-28"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 8,
-      "col": 4,
-      "answer": "FILMS",
-      "clue": "The best ___ of 2026 … you might not have seen",
-      "topic": "entertainment",
+      "row": 7,
+      "col": 1,
+      "answer": "LEAGUE",
+      "clue": "Why does the Premier ___ season so far feel like a mess?",
+      "topic": "sports",
       "source": {
-        "title": "The best films of 2026 … you might not have seen",
-        "url": "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
+        "title": "Why does the Premier League season so far feel like a mess?",
+        "url": "https://www.theguardian.com/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess",
         "published_date": "2026-12-28"
       }
     }
@@ -132,35 +132,35 @@
       "attempts": [
         {
           "word": "1A",
-          "guess": "BRITISH"
+          "guess": "MANGA"
         },
         {
           "word": "2D",
-          "guess": "TRUMP"
+          "guess": "GAY"
         },
         {
-          "word": "3A",
-          "guess": "LEAGUE"
+          "word": "3D",
+          "guess": "PREMIER"
         },
         {
           "word": "4D",
-          "guess": "ENGLAND"
+          "guess": "ARBELOA"
         },
         {
-          "word": "5D",
-          "guess": "DEXYS"
+          "word": "5A",
+          "guess": "CROSBY"
         },
         {
           "word": "6A",
-          "guess": "PATER"
+          "guess": "STRIKE"
         },
         {
           "word": "7D",
-          "guess": "FIFA"
+          "guess": "TRUMP"
         },
         {
           "word": "8A",
-          "guess": "FILMS"
+          "guess": "LEAGUE"
         }
       ],
       "gave_up": false,
@@ -170,36 +170,36 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "BRITISH"
-        },
-        {
           "word": "2D",
-          "guess": "TRUMP"
+          "guess": "GAY"
         },
         {
-          "word": "3A",
-          "guess": "LEAGUE"
+          "word": "1A",
+          "guess": "MANGA"
+        },
+        {
+          "word": "3D",
+          "guess": "PREMIER"
         },
         {
           "word": "4D",
-          "guess": "ENGLAND"
+          "guess": "ARBELOA"
+        },
+        {
+          "word": "5A",
+          "guess": "CROSBY"
         },
         {
           "word": "6A",
-          "guess": "PATER"
+          "guess": "STRIKE"
         },
         {
           "word": "7D",
-          "guess": "FIFA"
+          "guess": "TRUMP"
         },
         {
           "word": "8A",
-          "guess": "FILMS"
-        },
-        {
-          "word": "5D",
-          "guess": "DEXYS"
+          "guess": "LEAGUE"
         }
       ],
       "gave_up": false,
@@ -210,35 +210,35 @@
       "attempts": [
         {
           "word": "1A",
-          "guess": "BRITISH"
+          "guess": "MANGA"
         },
         {
           "word": "2D",
-          "guess": "TRUMP"
+          "guess": "GAY"
         },
         {
-          "word": "3A",
-          "guess": "LEAGUE"
+          "word": "3D",
+          "guess": "PREMIER"
         },
         {
           "word": "4D",
-          "guess": "ENGLAND"
+          "guess": "ARBELOA"
         },
         {
-          "word": "5D",
-          "guess": "DEXYS"
+          "word": "5A",
+          "guess": "CROSBY"
         },
         {
           "word": "6A",
-          "guess": "PATER"
+          "guess": "STRIKE"
         },
         {
           "word": "7D",
-          "guess": "FIFA"
+          "guess": "TRUMP"
         },
         {
           "word": "8A",
-          "guess": "FILMS"
+          "guess": "LEAGUE"
         }
       ],
       "gave_up": false,

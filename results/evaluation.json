@@ -7,7 +7,7 @@
   ],
   "frozen_budget": {
     "sports": {
-      "headline": 1,
+      "headline": 2,
       "detail": 1
     },
     "entertainment": {
@@ -15,7 +15,7 @@
       "detail": 1
     },
     "current_affairs": {
-      "headline": 3,
+      "headline": 2,
       "detail": 1
     }
   },

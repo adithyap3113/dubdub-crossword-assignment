@@ -2,98 +2,98 @@
   "puzzle_id": "final-2",
   "news_date": "2026-12-29",
   "grid": [
-    "#########",
-    "####T####",
-    "#R#PRICE#",
-    "#E##U#O##",
-    "#A##M#W##",
-    "#DROP#E#T",
-    "#E###ONCE",
-    "#R######L",
-    "#S#SOCIAL"
+    "#######I#",
+    "#######A#",
+    "#####KONG",
+    "########O",
+    "####C#G#O",
+    "####U#A#G",
+    "#B#BRAZIL",
+    "#B##R#A#E",
+    "#CITY####"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
-      "row": 2,
-      "col": 5,
-      "answer": "TRUMP",
-      "clue": "Burnham avoids risk of retaliation by pulling punches over ___’s Cuba strikes",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes",
-        "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 3,
-      "col": 2,
-      "answer": "READERS",
-      "clue": "</strong>___ respond to a report about campaigners calling on the government to keep its pledge of curbing outside income",
-      "topic": "current_affairs",
-      "source": {
-        "title": "MPs need a proper job description",
-        "url": "https://www.theguardian.com/politics/2026/dec/29/mps-need-a-proper-job-description",
-        "published_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "3A",
-      "direction": "across",
-      "row": 3,
-      "col": 4,
-      "answer": "PRICE",
-      "clue": "The spellbinding soprano who changed the world: Leontyne ___ at 100",
+      "row": 1,
+      "col": 8,
+      "answer": "IAN",
+      "clue": "Elsinore’s invented reconciliation between ___ Charleson and Derek Jarman is an abuse of artistic licence",
       "topic": "entertainment",
       "source": {
-        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
-        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "title": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic licence",
+        "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "KONG",
+      "clue": "Godzilla and ___ duke it out, OpenAI gets the Social Network treatment and there’s murderous evil afoot",
+      "topic": "entertainment",
+      "source": {
+        "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+        "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "GOOGLE",
+      "clue": "Cyber-attackers steal code linked to ___’s Gemini AI models",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
         "published_date": "2026-12-29"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 3,
-      "col": 7,
-      "answer": "COWEN",
-      "clue": "</strong>In golf, rule breaches are rare and ruthlessly policed, writes <strong>Tim ___</strong>",
+      "row": 5,
+      "col": 5,
+      "answer": "CURRY",
+      "clue": "Can Anthony Davis give Steph ___ and the Warriors one last shot at an NBA title?",
       "topic": "sports",
       "source": {
-        "title": "The sport where cheating is never par for the course",
-        "url": "https://www.theguardian.com/sport/2026/dec/29/the-sport-where-cheating-is-never-par-for-the-course",
+        "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
         "published_date": "2026-12-29"
       }
     },
     {
-      "id": "5A",
-      "direction": "across",
-      "row": 6,
-      "col": 2,
-      "answer": "DROP",
-      "clue": "Manchester City ___ Donnarumma then two points at improved Everton",
-      "topic": "sports",
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "GAZA",
+      "clue": "Number of Palestinians killed in ___ passes 75,000 as girl, 10, is latest victim",
+      "topic": "current_affairs",
       "source": {
-        "title": "Manchester City drop Donnarumma then two points at improved Everton",
-        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+        "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+        "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
         "published_date": "2026-12-29"
       }
     },
     {
       "id": "6D",
       "direction": "down",
-      "row": 6,
-      "col": 9,
-      "answer": "TELL",
-      "clue": "Do you work for Poundstretcher? ___ us how you’re affected by the retailer’s uncertain future",
+      "row": 7,
+      "col": 2,
+      "answer": "BBC",
+      "clue": "Founder of Acorn Computers, builder of the ___ Micro system that gave many British school pupils their first taste of computing",
       "topic": "current_affairs",
       "source": {
-        "title": "Do you work for Poundstretcher? Tell us how you’re affected by the retailer’s uncertain future",
-        "url": "https://www.theguardian.com/business/2026/dec/29/do-you-work-for-poundstretcher-tell-us-how-youre-affected",
+        "title": "Chris Curry obituary",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/chris-curry-obituary",
         "published_date": "2026-12-29"
       }
     },
@@ -101,13 +101,13 @@
       "id": "7A",
       "direction": "across",
       "row": 7,
-      "col": 6,
-      "answer": "ONCE",
-      "clue": "Sanjeev Gupta was ___ seen as steel’s saviour. Now his empire is collapsing",
-      "topic": "current_affairs",
+      "col": 4,
+      "answer": "BRAZIL",
+      "clue": "The 2027 hosts, ___, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden",
+      "topic": "sports",
       "source": {
-        "title": "Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing",
-        "url": "https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing",
+        "title": "Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
+        "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
         "published_date": "2026-12-29"
       }
     },
@@ -115,13 +115,13 @@
       "id": "8A",
       "direction": "across",
       "row": 9,
-      "col": 4,
-      "answer": "SOCIAL",
-      "clue": "Godzilla and Kong duke it out, OpenAI gets the ___ Network treatment and there’s murderous evil afoot",
-      "topic": "entertainment",
+      "col": 2,
+      "answer": "CITY",
+      "clue": "Manchester ___ drop Donnarumma then two points at improved Everton",
+      "topic": "sports",
       "source": {
-        "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
-        "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+        "title": "Manchester City drop Donnarumma then two points at improved Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
         "published_date": "2026-12-29"
       }
     }
@@ -132,34 +132,34 @@
       "attempts": [
         {
           "word": "1D",
-          "guess": "TRUMP"
+          "guess": "IAN"
         },
         {
-          "word": "3A",
-          "guess": "PRICE"
-        },
-        {
-          "word": "5A",
-          "guess": "DROP"
-        },
-        {
-          "word": "6D",
-          "guess": "TELL"
-        },
-        {
-          "word": "7A",
-          "guess": "ONCE"
+          "word": "3D",
+          "guess": "GOOGLE"
         },
         {
           "word": "4D",
-          "guess": "COWEN"
+          "guess": "CURRY"
         },
         {
-          "word": "2D",
-          "guess": ""
+          "word": "5D",
+          "guess": "GAZA"
         },
         {
           "word": "8A",
+          "guess": "CITY"
+        },
+        {
+          "word": "7A",
+          "guess": "BRAZIL"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
           "guess": ""
         }
       ],
@@ -171,34 +171,34 @@
       "attempts": [
         {
           "word": "1D",
-          "guess": "TRUMP"
+          "guess": "IAN"
         },
         {
-          "word": "3A",
-          "guess": "PRICE"
-        },
-        {
-          "word": "5A",
-          "guess": "DROP"
-        },
-        {
-          "word": "6D",
-          "guess": "TELL"
-        },
-        {
-          "word": "7A",
-          "guess": "ONCE"
-        },
-        {
-          "word": "8A",
-          "guess": "SOCIAL"
-        },
-        {
-          "word": "2D",
-          "guess": ""
+          "word": "3D",
+          "guess": "GOOGLE"
         },
         {
           "word": "4D",
+          "guess": "CURRY"
+        },
+        {
+          "word": "5D",
+          "guess": "GAZA"
+        },
+        {
+          "word": "8A",
+          "guess": "CITY"
+        },
+        {
+          "word": "2A",
+          "guess": "KONG"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
           "guess": ""
         }
       ],
@@ -210,34 +210,34 @@
       "attempts": [
         {
           "word": "1D",
-          "guess": "TRUMP"
+          "guess": "IAN"
         },
         {
-          "word": "3A",
-          "guess": "PRICE"
-        },
-        {
-          "word": "5A",
-          "guess": "DROP"
-        },
-        {
-          "word": "6D",
-          "guess": "TELL"
-        },
-        {
-          "word": "7A",
-          "guess": "ONCE"
-        },
-        {
-          "word": "2D",
-          "guess": "READERS"
+          "word": "3D",
+          "guess": "GOOGLE"
         },
         {
           "word": "4D",
-          "guess": ""
+          "guess": "CURRY"
+        },
+        {
+          "word": "5D",
+          "guess": "GAZA"
         },
         {
           "word": "8A",
+          "guess": "CITY"
+        },
+        {
+          "word": "6D",
+          "guess": "BBC"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
           "guess": ""
         }
       ],

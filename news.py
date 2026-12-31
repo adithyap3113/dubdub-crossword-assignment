@@ -21,6 +21,11 @@ TOKEN = re.compile(r"[^\W\d_]+|\d+", re.UNICODE)
 BITS = 65536
 
 
+def clean_text(text):
+    text = re.sub(r"</?[a-zA-Z][^>]*>", "", html.unescape(text))
+    return " ".join(re.sub(r"[\u200b\ufeff\u00ad]", "", text).split())
+
+
 def tokens(text):
     return [match.group().lower() for match in TOKEN.finditer(text)]
 
@@ -95,11 +100,12 @@ def get_story(item):
                     continue
                 if record.get("datePublished", "")[:10] != day:
                     continue
-                title = html.unescape(record["headline"]).strip()
+                title = clean_text(record["headline"])
                 parser = StoryHTML()
                 parser.feed(page)
                 if len(" ".join(parser.paragraphs).split()) < 60:
                     continue
+                parser.description = clean_text(parser.description)
                 passages = [parser.description] + parser.paragraphs[:6]
                 # Keep one short, intact clause for the creator. The reader indexes all prose.
                 clauses = [s.strip(" ,;:.–—") for p in passages for s in

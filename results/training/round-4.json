@@ -2,22 +2,50 @@
   "puzzle_id": "train-4",
   "news_date": "2026-12-17",
   "grid": [
-    "TRUMP####",
-    "###U#W###",
-    "#PEN#O###",
-    "###I#R#L#",
-    "###CILIA#",
-    "SETH#D#G#",
-    "A######O#",
-    "D########",
-    "#########"
+    "#RADIO###",
+    "#A#######",
+    "#TRUMP###",
+    "#E###A#L#",
+    "#S#CILIA#",
+    "###L#A#G#",
+    "###A#C#O#",
+    "#TURNER##",
+    "###K#####"
   ],
   "words": [
     {
       "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 1,
+      "col": 2,
+      "answer": "RADIO",
+      "clue": "Villeneuve was speaking on BBC ___ 4’s This Cultural Life on Thursday to promote his current film, Dune",
+      "topic": "entertainment",
+      "source": {
+        "title": "Robert Pattinson will be a ‘rock star James Bond’, says director Denis Villeneuve",
+        "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "RATES",
+      "clue": "Bank of England leaves interest ___ on hold at 4%",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bank of England leaves interest rates on hold at 4%",
+        "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
       "answer": "TRUMP",
       "clue": "Egypt to train new police force in Gaza after deal with ___’s Board of Peace",
       "topic": "current_affairs",
@@ -28,49 +56,21 @@
       }
     },
     {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 4,
-      "answer": "MUNICH",
-      "clue": "Police called after masked man invades Bayern ___’s training ground",
-      "topic": "sports",
-      "source": {
-        "title": "Police called after masked man invades Bayern Munich’s training ground",
-        "url": "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground",
-        "published_date": "2026-12-17"
-      }
-    },
-    {
       "id": "3D",
       "direction": "down",
-      "row": 2,
+      "row": 3,
       "col": 6,
-      "answer": "WORLD",
-      "clue": "Fast and skilful Rangers and West Bromwich footballer sent home from the 1978 ___ Cup for failing a drugs test",
+      "answer": "PALACE",
+      "clue": "Gerwyn Price crashed out of the World Darts Championship as Raymond Smith produced a huge Alexandra ___ shock",
       "topic": "sports",
       "source": {
-        "title": "Willie Johnston obituary",
-        "url": "https://www.theguardian.com/football/2026/dec/17/willie-johnston-obituary",
+        "title": "Gerwyn Price crashes out of World Darts in shock defeat to Raymond Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/17/stephen-bunting-relieved-win-motomu-sakai-gerwyn-price-pdc-world-darts",
         "published_date": "2026-12-17"
       }
     },
     {
-      "id": "4A",
-      "direction": "across",
-      "row": 3,
-      "col": 2,
-      "answer": "PEN",
-      "clue": "Macron condemns Le ___’s father at ceremony for Holocaust survivor",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
-        "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
-        "published_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "5D",
+      "id": "4D",
       "direction": "down",
       "row": 4,
       "col": 8,
@@ -84,7 +84,7 @@
       }
     },
     {
-      "id": "6A",
+      "id": "5A",
       "direction": "across",
       "row": 5,
       "col": 4,
@@ -98,30 +98,30 @@
       }
     },
     {
-      "id": "7A",
-      "direction": "across",
-      "row": 6,
-      "col": 1,
-      "answer": "SETH",
-      "clue": "Director Olivia Wilde joins ___ Rogen, Penélope Cruz and Edward Norton for an uncomfortably relatable, euphorically funny night of jabbing, flirting and arguing",
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "CLARK",
+      "clue": "‘I think my dad would be honoured’: ___ Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
       "topic": "entertainment",
       "source": {
-        "title": "Best films of 2026 in the UK: No 2 – The Invite",
-        "url": "https://www.theguardian.com/film/2026/dec/17/best-films-of-2026-in-the-uk-no-2-the-invite",
+        "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
+        "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
         "published_date": "2026-12-17"
       }
     },
     {
-      "id": "7D",
-      "direction": "down",
-      "row": 6,
-      "col": 1,
-      "answer": "SAD",
-      "clue": "The 50 best albums of 2026: No 2 – Olivia Rodrigo: You Seem Pretty ___ for a Girl So in Love",
-      "topic": "entertainment",
+      "id": "6A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "TURNER",
+      "clue": "‘Decisions were made’: Matt ___ on the dream of winning MLS Cup and his USMNT snubs",
+      "topic": "sports",
       "source": {
-        "title": "The 50 best albums of 2026: No 2 – Olivia Rodrigo: You Seem Pretty Sad for a Girl So in Love",
-        "url": "https://www.theguardian.com/music/2026/dec/17/the-50-best-albums-of-2026-no-2-olivia-rodrigo-you-seem-pretty-sad-for-a-girl-so-in-love",
+        "title": "‘Decisions were made’: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
+        "url": "https://www.theguardian.com/football/2026/dec/17/matt-turner-interview-mls-cup-usmnt-new-england-revolution",
         "published_date": "2026-12-17"
       }
     }
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1A",
+          "word": "1D",
+          "guess": "RATES"
+        },
+        {
+          "word": "2A",
           "guess": "TRUMP"
         },
         {
-          "word": "2D",
-          "guess": "MUNICH"
-        },
-        {
-          "word": "4A",
-          "guess": "PEN"
-        },
-        {
-          "word": "5D",
+          "word": "4D",
           "guess": "LAGO"
         },
         {
-          "word": "7D",
-          "guess": "SAD"
-        },
-        {
-          "word": "3D",
-          "guess": "WORLD"
+          "word": "5D",
+          "guess": "CLARK"
         },
         {
           "word": "6A",
+          "guess": "TURNER"
+        },
+        {
+          "word": "3D",
+          "guess": "PALACE"
+        },
+        {
+          "word": "1A",
           "guess": ""
         },
         {
-          "word": "7A",
+          "word": "5A",
           "guess": ""
         }
       ],
@@ -170,35 +170,35 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1A",
+          "word": "1D",
+          "guess": "RATES"
+        },
+        {
+          "word": "2A",
           "guess": "TRUMP"
         },
         {
-          "word": "2D",
-          "guess": "MUNICH"
-        },
-        {
-          "word": "4A",
-          "guess": "PEN"
-        },
-        {
-          "word": "5D",
+          "word": "4D",
           "guess": "LAGO"
         },
         {
-          "word": "7D",
-          "guess": "SAD"
+          "word": "5D",
+          "guess": "CLARK"
         },
         {
-          "word": "7A",
-          "guess": "SETH"
+          "word": "6A",
+          "guess": "TURNER"
+        },
+        {
+          "word": "1A",
+          "guess": "RADIO"
         },
         {
           "word": "3D",
           "guess": ""
         },
         {
-          "word": "6A",
+          "word": "5A",
           "guess": ""
         }
       ],
@@ -209,35 +209,35 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1A",
+          "word": "1D",
+          "guess": "RATES"
+        },
+        {
+          "word": "2A",
           "guess": "TRUMP"
         },
         {
-          "word": "2D",
-          "guess": "MUNICH"
-        },
-        {
-          "word": "4A",
-          "guess": "PEN"
-        },
-        {
-          "word": "5D",
+          "word": "4D",
           "guess": "LAGO"
         },
         {
-          "word": "7D",
-          "guess": "SAD"
+          "word": "5D",
+          "guess": "CLARK"
         },
         {
           "word": "6A",
+          "guess": "TURNER"
+        },
+        {
+          "word": "5A",
           "guess": "CILIA"
         },
         {
-          "word": "3D",
+          "word": "1A",
           "guess": ""
         },
         {
-          "word": "7A",
+          "word": "3D",
           "guess": ""
         }
       ],

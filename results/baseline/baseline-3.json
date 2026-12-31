@@ -2,50 +2,36 @@
   "puzzle_id": "baseline-3",
   "news_date": "2026-12-30",
   "grid": [
-    "OATES#C##",
-    "####A#A##",
-    "###MUSIC#",
-    "##R#D#C##",
-    "R#UNITED#",
-    "A#S###D##",
-    "TEST##O##",
-    "E########",
-    "#########"
+    "######E##",
+    "######M##",
+    "CAICEDO##",
+    "###U#####",
+    "#O#B#B###",
+    "FARAGE#T#",
+    "#T###A#E#",
+    "#E###RUSS",
+    "#S###S#T#"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
-      "row": 1,
-      "col": 1,
-      "answer": "OATES",
-      "clue": "Joyce Carol ___ apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
-      "topic": "entertainment",
-      "source": {
-        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
-        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 5,
-      "answer": "SAUDI",
-      "clue": "Yemen’s Houthis claim attacks on ___ ports, airport and power station",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
-        "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "3D",
+      "id": "1D",
       "direction": "down",
       "row": 1,
       "col": 7,
+      "answer": "EMO",
+      "clue": "Midwest ___, jazz manouche and innards-wobbling metal: the best old music we discovered in 2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Midwest emo, jazz manouche and innards-wobbling metal: the best old music we discovered in 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/30/the-best-old-music-we-discovered-in-2026",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
       "answer": "CAICEDO",
       "clue": "Moisés ___ double sets Chelsea up for dominant win at leaderless Ipswich",
       "topic": "sports",
@@ -56,72 +42,86 @@
       }
     },
     {
-      "id": "4A",
-      "direction": "across",
+      "id": "3D",
+      "direction": "down",
       "row": 3,
       "col": 4,
-      "answer": "MUSIC",
-      "clue": "Midwest emo, jazz manouche and innards-wobbling metal: the best old ___ we discovered in 2026",
+      "answer": "CUBA",
+      "clue": "‘The focus on the family is intentional’: the Castros who could be key to how ___ crisis plays out",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+        "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "OATES",
+      "clue": "Joyce Carol ___ apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
       "topic": "entertainment",
       "source": {
-        "title": "Midwest emo, jazz manouche and innards-wobbling metal: the best old music we discovered in 2026",
-        "url": "https://www.theguardian.com/music/2026/dec/30/the-best-old-music-we-discovered-in-2026",
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "5D",
       "direction": "down",
-      "row": 4,
-      "col": 3,
-      "answer": "RUSS",
-      "clue": "‘It’s a way of life’: after the death of DJ ___ Winstanley, readers remember the northern soul scene",
-      "topic": "entertainment",
-      "source": {
-        "title": "‘It’s a way of life’: after the death of DJ Russ Winstanley, readers remember the northern soul scene",
-        "url": "https://www.theguardian.com/music/2026/dec/30/readers-wigan-northern-soul-scene",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "6D",
-      "direction": "down",
       "row": 5,
-      "col": 1,
-      "answer": "RATE",
-      "clue": "Fed officials see further ___ hikes amid US inflation concern, minutes show",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-        "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "7A",
-      "direction": "across",
-      "row": 5,
-      "col": 3,
-      "answer": "UNITED",
-      "clue": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester ___",
+      "col": 6,
+      "answer": "BEARS",
+      "clue": "Packers’ Zaire Franklin avoids suspension, fined $18K for leg pull that injured ___’ Monangai",
       "topic": "sports",
       "source": {
-        "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
-        "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+        "title": "Packers’ Zaire Franklin avoids suspension, fined $18K for leg pull that injured Bears’ Monangai",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/packers-zaire-franklin-fine-kyle-monangai-leg-pull",
         "published_date": "2026-12-30"
       }
     },
     {
-      "id": "8A",
+      "id": "6A",
       "direction": "across",
-      "row": 7,
+      "row": 6,
       "col": 1,
+      "answer": "FARAGE",
+      "clue": "Badenoch and ___ criticised for silence over US attack on Cuba",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+        "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
       "answer": "TEST",
       "clue": "Cox-Smith job swap went wrong and Bedingham seized his chance: ___ match takeaways",
       "topic": "sports",
       "source": {
         "title": "Cox-Smith job swap went wrong and Bedingham seized his chance: Test match takeaways",
         "url": "https://www.theguardian.com/sport/2026/dec/30/cox-smith-bedingham-test-match-takeaways-south-africa-england-cricket",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 6,
+      "answer": "RUSS",
+      "clue": "‘It’s a way of life’: after the death of DJ ___ Winstanley, readers remember the northern soul scene",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘It’s a way of life’: after the death of DJ Russ Winstanley, readers remember the northern soul scene",
+        "url": "https://www.theguardian.com/music/2026/dec/30/readers-wigan-northern-soul-scene",
         "published_date": "2026-12-30"
       }
     }
@@ -131,36 +131,36 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "OATES"
+          "word": "1D",
+          "guess": "EMO"
         },
         {
-          "word": "2D",
-          "guess": "SAUDI"
-        },
-        {
-          "word": "3D",
+          "word": "2A",
           "guess": "CAICEDO"
         },
         {
-          "word": "4A",
-          "guess": "MUSIC"
+          "word": "3D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "4D",
+          "guess": "OATES"
         },
         {
           "word": "5D",
-          "guess": "RUSS"
+          "guess": "BEARS"
         },
         {
-          "word": "6D",
-          "guess": "RATE"
+          "word": "6A",
+          "guess": "FARAGE"
         },
         {
-          "word": "7A",
-          "guess": "UNITED"
+          "word": "7D",
+          "guess": "TEST"
         },
         {
           "word": "8A",
-          "guess": "TEST"
+          "guess": "RUSS"
         }
       ],
       "gave_up": false,
@@ -170,36 +170,36 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "OATES"
+          "word": "1D",
+          "guess": "EMO"
         },
         {
-          "word": "2D",
-          "guess": "SAUDI"
-        },
-        {
-          "word": "3D",
+          "word": "2A",
           "guess": "CAICEDO"
         },
         {
-          "word": "4A",
-          "guess": "MUSIC"
+          "word": "3D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "4D",
+          "guess": "OATES"
         },
         {
           "word": "5D",
-          "guess": "RUSS"
+          "guess": "BEARS"
         },
         {
-          "word": "6D",
-          "guess": "RATE"
+          "word": "6A",
+          "guess": "FARAGE"
         },
         {
-          "word": "7A",
-          "guess": "UNITED"
+          "word": "7D",
+          "guess": "TEST"
         },
         {
           "word": "8A",
-          "guess": "TEST"
+          "guess": "RUSS"
         }
       ],
       "gave_up": false,
@@ -209,36 +209,36 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "OATES"
+          "word": "1D",
+          "guess": "EMO"
         },
         {
-          "word": "2D",
-          "guess": "SAUDI"
-        },
-        {
-          "word": "3D",
+          "word": "2A",
           "guess": "CAICEDO"
         },
         {
-          "word": "4A",
-          "guess": "MUSIC"
+          "word": "3D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "4D",
+          "guess": "OATES"
         },
         {
           "word": "5D",
-          "guess": "RUSS"
+          "guess": "BEARS"
         },
         {
-          "word": "6D",
-          "guess": "RATE"
+          "word": "6A",
+          "guess": "FARAGE"
         },
         {
-          "word": "7A",
-          "guess": "UNITED"
+          "word": "7D",
+          "guess": "TEST"
         },
         {
           "word": "8A",
-          "guess": "TEST"
+          "guess": "RUSS"
         }
       ],
       "gave_up": false,

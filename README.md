@@ -42,11 +42,13 @@ The included run assumes submission on **December 31, 2026**, with December 30 a
 ~~~sh
 python news.py 2026-12-31 2027-01-01 2027-01-02
 python run.py --final 2026-12-31 2027-01-01 2027-01-02 --submission-date 2027-01-03 --out january-results
+python check_puzzle.py january-results/final/final-1.json january-results/final/final-2.json january-results/final/final-3.json
+python make_report.py --out january-results
 ~~~
 
 News import requires internet access and sufficient articles on the selected date. A publisher layout change or a sparse section can make a date unavailable. The importer reports coverage and refuses incomplete packs. Original story links are in every puzzle. Dates follow the publisher's original publication timestamp, checked against its UK archive path.
 
-The PDF is already included. To regenerate the one-page note for the default results, install the optional report dependency with `python -m pip install reportlab` and run `python make_report.py`. For another output directory call `python -c "from pathlib import Path; from make_report import export; export(Path('january-results'))"`.
+The default PDF is included. The report command requires `python -m pip install reportlab` once. Run `python make_report.py` for the default results or pass the same `--out` directory used for the new run. Use the three final files, improvement log and PDF from that same directory.
 
 ## Source map
 

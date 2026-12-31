@@ -6,7 +6,7 @@ from pathlib import Path
 
 from check_puzzle import LIMIT, check
 from creator import Policy, layout
-from news import DATA, TOPICS
+from news import DATA, TOPICS, clean_text
 from player import Slot, choose, reading_pack
 
 ROOT = Path(__file__).resolve().parent
@@ -28,6 +28,9 @@ def read_day(day):
     stories = json.loads(path.read_text(encoding="utf8"))
     if not stories or any(s["published_date"] != day for s in stories):
         raise ValueError(f"Publication date mismatch or empty pack for {day}")
+    for story in stories:
+        for field in ("title", "detail"):
+            story[field] = clean_text(story[field])
     return stories
 
 

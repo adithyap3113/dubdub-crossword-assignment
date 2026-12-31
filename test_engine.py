@@ -1,4 +1,5 @@
 import copy
+import json
 from datetime import date
 from pathlib import Path
 import tempfile
@@ -13,6 +14,32 @@ from run import FINAL, TRAIN, build, metrics, play, read_day, run
 
 
 class EngineTests(unittest.TestCase):
+    def test_final_evidence_and_training_log(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            evaluation = run(TRAIN, FINAL, root, date(2026, 12, 31))
+            history = json.loads((root / "improvement_log.json").read_text(encoding="utf8"))
+            self.assertEqual(len(history), 5)
+            for i, entry in enumerate(history, 1):
+                puzzle = json.loads((root / "training" / f"round-{i}.json").read_text(encoding="utf8"))
+                self.assertEqual(entry["news_date"], puzzle["news_date"])
+                self.assertEqual(entry["solved"], {p["persona"]:p["words_solved"] for p in puzzle["plays"]})
+                following = history[i]["used"] if i < 5 else evaluation["frozen_budget"]
+                self.assertEqual(entry["next"], following)
+            for i, day in enumerate(FINAL, 1):
+                puzzle = json.loads((root / "final" / f"final-{i}.json").read_text(encoding="utf8"))
+                articles = {s["url"]: s for s in read_day(day)}
+                self.assertEqual(puzzle["news_date"], day)
+                for word in puzzle["words"]:
+                    source = word["source"]
+                    article = articles[source["url"]]
+                    self.assertEqual(source["title"], article["title"])
+                    self.assertEqual(source["published_date"], day)
+                    self.assertNotRegex(word["clue"], r"<[^>]*>|[\u200b\ufeff\u00ad]")
+                    self.assertEqual(word["clue"].count("___"), 1)
+                    restored = word["clue"].replace("___", word["answer"]).casefold()
+                    self.assertIn(restored, (article["title"].casefold(), article["detail"].casefold()))
+
     def test_readers_only_see_specialist_body(self):
         vocab, pairs = index_article(["Red Falcons recruit Basil from York"])
         article = dict(title="Falcons announce transfer", topic="sports", vocabulary=vocab, pairs=pairs)

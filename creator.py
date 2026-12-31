@@ -16,6 +16,7 @@ one two three four five six seven eight nine ten out off set sets get gets got m
 made take takes took come comes still even never both other another amid latest again
 here there seen since while such like next news live best big too per own way put
 down top time times long look end ends won win wins open thing part need ever told
+same once tell readers writes read really quite old
 former called despite wants us is he me we as be it if on at so by or""".split())
 
 
@@ -75,6 +76,10 @@ class Policy:
 def candidates(stories):
     bank = defaultdict(list)
     for idx, story in enumerate(stories):
+        if re.search(r"\b(tell us|share your|letters? to the editor)\b", story["title"], re.I):
+            continue
+        if re.search(r"^Readers?\b|\bwrites\s+[A-Z]", story["detail"]):
+            continue
         head = set(tokens(story["title"]))
         for detail, passage in enumerate((story["title"], story["detail"])):
             if not 4 <= len(passage.split()) <= 28:

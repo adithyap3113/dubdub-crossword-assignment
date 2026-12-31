@@ -2,22 +2,22 @@
   "puzzle_id": "train-2",
   "news_date": "2026-12-15",
   "grid": [
-    "####F##V#",
-    "####C##A#",
-    "####ALONE",
-    "###G###C#",
-    "##PREMIER",
-    "###E####E",
-    "CARE####A",
-    "###N####L",
-    "##OSCAR##"
+    "#FCA#F#J#",
+    "##A##B#O#",
+    "#BRITISH#",
+    "#######N#",
+    "#JACQUES#",
+    "#######O#",
+    "##ENGLAND",
+    "#####A###",
+    "#####W###"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
+      "id": "1A",
+      "direction": "across",
       "row": 1,
-      "col": 5,
+      "col": 2,
       "answer": "FCA",
       "clue": "‘Total embarrassment’: ___ ditches £9.1bn car finance compensation scheme",
       "topic": "current_affairs",
@@ -31,69 +31,69 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 8,
-      "answer": "VANCE",
-      "clue": "White House publishes document after photo of Rubio and ___ with Russian foreign minister Lavrov sparks criticism",
+      "col": 3,
+      "answer": "CAR",
+      "clue": "£9.1bn ___ finance compensation scheme scrapped: what happens with payouts?",
       "topic": "current_affairs",
       "source": {
-        "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-        "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+        "title": "£9.1bn car finance compensation scheme scrapped: what happens with payouts?",
+        "url": "https://www.theguardian.com/business/2026/dec/15/car-finance-compensation-scheme-payouts-drivers-fca",
         "published_date": "2026-12-15"
       }
     },
     {
-      "id": "3A",
-      "direction": "across",
-      "row": 3,
-      "col": 5,
-      "answer": "ALONE",
-      "clue": "Streaming services are once again flooding viewers with festive movies but true rewatchable staples, like Elf and Home ___, are hard to find",
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "FBI",
+      "clue": "Late-night hosts discussed Trump hosting world leaders at his own resort in Florida and his ‘honorary ___ agent’ award",
       "topic": "entertainment",
       "source": {
-        "title": "Bah humbug! Why are there no great Christmas films any more?",
-        "url": "https://www.theguardian.com/film/2026/dec/15/no-great-christmas-movies",
+        "title": "Seth Meyers on the Mar-a-Lago G20: ‘Perfect encapsulation of everything that’s wrong with Trumpism’",
+        "url": "https://www.theguardian.com/culture/2026/dec/15/seth-meyers-trump-g20-mar-a-lago",
         "published_date": "2026-12-15"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 4,
-      "col": 4,
-      "answer": "GREENS",
-      "clue": "Equality watchdog clears ___ over ‘Zionism is racism’ motion",
+      "row": 1,
+      "col": 8,
+      "answer": "JOHNSON",
+      "clue": "Downing St criticises Boris ___ for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine",
       "topic": "current_affairs",
       "source": {
-        "title": "Equality watchdog clears Greens over ‘Zionism is racism’ motion",
-        "url": "https://www.theguardian.com/politics/2026/dec/15/equality-watchdog-ehrc-to-take-no-action-against-greens-over-zionism-is-racism-policy",
+        "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
+        "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
         "published_date": "2026-12-15"
       }
     },
     {
       "id": "5A",
       "direction": "across",
-      "row": 5,
-      "col": 3,
-      "answer": "PREMIER",
-      "clue": "The ___ League is driving to speed up decision-making but a top VAR says time pressure can contribute to mistakes",
-      "topic": "sports",
+      "row": 3,
+      "col": 2,
+      "answer": "BRITISH",
+      "clue": "The top festive slot is a peculiarly ___ institution, one that has survived the horrors of Simon Cowell",
+      "topic": "entertainment",
       "source": {
-        "title": "Hurry up and wait: need for speed and accuracy puts VAR on the spot",
-        "url": "https://www.theguardian.com/football/2026/dec/15/video-assistant-referees-var-speed-accuracy-football-var",
+        "title": "‘Not Wham! again!’ Did oldies – or LadBaby – kill the Christmas No 1?",
+        "url": "https://www.theguardian.com/music/2026/dec/15/not-wham-again-did-oldies-kill-the-christmas-no-1",
         "published_date": "2026-12-15"
       }
     },
     {
-      "id": "6D",
-      "direction": "down",
+      "id": "6A",
+      "direction": "across",
       "row": 5,
-      "col": 9,
-      "answer": "REAL",
-      "clue": "Barcelona bus attacked by ___ Zaragoza fans on way to Copa del Rey match",
+      "col": 2,
+      "answer": "JACQUES",
+      "clue": "It’s December 2013 and ___ Kallis has had enough",
       "topic": "sports",
       "source": {
-        "title": "Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match",
-        "url": "https://www.theguardian.com/football/2026/dec/15/barcelona-bus-attacked-by-real-zaragoza-fans-on-way-to-copa-del-rey-match",
+        "title": "Marco Jansen and Wiaan Mulder prepare to lead South Africa’s revenge act against England",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/marco-jansen-wiaan-south-africa-all-rounders-england-cricket",
         "published_date": "2026-12-15"
       }
     },
@@ -101,27 +101,27 @@
       "id": "7A",
       "direction": "across",
       "row": 7,
-      "col": 1,
-      "answer": "CARE",
-      "clue": "Best movies of 2026 in the US: No 4 – Tender Loving ___",
-      "topic": "entertainment",
+      "col": 3,
+      "answer": "ENGLAND",
+      "clue": "Jofra Archer can take his ___ career to next level if used properly in South Africa",
+      "topic": "sports",
       "source": {
-        "title": "Best movies of 2026 in the US: No 4 – Tender Loving Care",
-        "url": "https://www.theguardian.com/film/2026/dec/15/best-movies-of-2026-in-the-us-no-4-tender-loving-care",
+        "title": "Jofra Archer can take his England career to next level if used properly in South Africa",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/jofra-archer-england-south-africa-cricket",
         "published_date": "2026-12-15"
       }
     },
     {
-      "id": "8A",
-      "direction": "across",
-      "row": 9,
-      "col": 3,
-      "answer": "OSCAR",
-      "clue": "The world premiere of the ___-nominated film-maker’s loving assemblage of trees was given drama and shape by Shaw’s beguiling treatment<br>",
+      "id": "8D",
+      "direction": "down",
+      "row": 7,
+      "col": 6,
+      "answer": "LAW",
+      "clue": "‘I was like, “Oh my god, is this my Jude ___?”’: the women inspired to house swap by The Holiday",
       "topic": "entertainment",
       "source": {
-        "title": "Trees: In Six Parts review – Caroline Shaw’s striking soundtrack surges, circles and entwines Sam Green’s documentary",
-        "url": "https://www.theguardian.com/music/2026/dec/15/trees-in-six-parts-review-caroline-shaw-barbican-sam-green",
+        "title": "‘I was like, “Oh my god, is this my Jude Law?”’: the women inspired to house swap by The Holiday",
+        "url": "https://www.theguardian.com/film/2026/dec/15/real-women-house-swap-the-holiday-nancy-myers-jude-law-kate-winslet-cameron-diaz",
         "published_date": "2026-12-15"
       }
     }
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
+          "word": "1A",
           "guess": "FCA"
         },
         {
-          "word": "4D",
-          "guess": "GREENS"
-        },
-        {
-          "word": "6D",
-          "guess": "REAL"
+          "word": "2D",
+          "guess": "CAR"
         },
         {
           "word": "7A",
-          "guess": "CARE"
+          "guess": "ENGLAND"
+        },
+        {
+          "word": "8D",
+          "guess": "LAW"
+        },
+        {
+          "word": "6A",
+          "guess": "JACQUES"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
         },
         {
           "word": "5A",
-          "guess": "PREMIER"
-        },
-        {
-          "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "3A",
-          "guess": ""
-        },
-        {
-          "word": "8A",
           "guess": ""
         }
       ],
@@ -170,35 +170,35 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
+          "word": "1A",
           "guess": "FCA"
         },
         {
-          "word": "4D",
-          "guess": "GREENS"
-        },
-        {
-          "word": "6D",
-          "guess": "REAL"
+          "word": "2D",
+          "guess": "CAR"
         },
         {
           "word": "7A",
-          "guess": "CARE"
+          "guess": "ENGLAND"
         },
         {
-          "word": "3A",
-          "guess": "ALONE"
+          "word": "8D",
+          "guess": "LAW"
         },
         {
-          "word": "8A",
-          "guess": "OSCAR"
-        },
-        {
-          "word": "2D",
-          "guess": ""
+          "word": "3D",
+          "guess": "FBI"
         },
         {
           "word": "5A",
+          "guess": "BRITISH"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
           "guess": ""
         }
       ],
@@ -209,27 +209,27 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
+          "word": "1A",
           "guess": "FCA"
         },
         {
-          "word": "4D",
-          "guess": "GREENS"
-        },
-        {
-          "word": "6D",
-          "guess": "REAL"
+          "word": "2D",
+          "guess": "CAR"
         },
         {
           "word": "7A",
-          "guess": "CARE"
+          "guess": "ENGLAND"
         },
         {
-          "word": "2D",
-          "guess": "TALKS"
+          "word": "8D",
+          "guess": "LAW"
         },
         {
-          "word": "3A",
+          "word": "4D",
+          "guess": "JOHNSON"
+        },
+        {
+          "word": "3D",
           "guess": ""
         },
         {
@@ -237,12 +237,12 @@
           "guess": ""
         },
         {
-          "word": "8A",
+          "word": "6A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 5
     }
   ]
 }
