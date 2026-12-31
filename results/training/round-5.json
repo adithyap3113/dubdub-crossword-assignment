@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-5",
+  "news_date": "2026-12-18",
+  "grid": [
+    "#####J###",
+    "#####O###",
+    "#SOUTH###",
+    "###K#N#T#",
+    "S##R###E#",
+    "E#MARCUS#",
+    "R##I###T#",
+    "IRAN#####",
+    "E##EGYPT#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "JOHN",
+      "clue": "Elton ___ breaks Kate Bush’s record for longest path to UK No 1 with Step Into Christmas",
+      "topic": "entertainment",
+      "source": {
+        "title": "Elton John breaks Kate Bush’s record for longest path to UK No 1 with Step Into Christmas",
+        "url": "https://www.theguardian.com/music/2026/dec/18/elton-john-breaks-kate-bushs-record-for-longest-path-to-uk-no-1-with-step-into-christmas",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "SOUTH",
+      "clue": "Dizzying and dynamic England skittle ___ Africa to dominate second day of first Test",
+      "topic": "sports",
+      "source": {
+        "title": "Dizzying and dynamic England skittle South Africa to dominate second day of first Test",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/dizzying-and-dynamic-england-skittle-south-africa-to-dominate-second-day-of-first-test",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "UKRAINE",
+      "clue": "Russia’s war on ___ is now into its fifth year",
+      "topic": "entertainment",
+      "source": {
+        "title": "Best movies of 2026 in the US: No 1 – Minotaur",
+        "url": "https://www.theguardian.com/film/2026/dec/18/best-movies-of-2026-in-the-us-no-1-minotaur",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "TEST",
+      "clue": "A chocolate box of wickets: is this really the world’s No 1 ___ team?",
+      "topic": "sports",
+      "source": {
+        "title": "A chocolate box of wickets: is this really the world’s No 1 Test team?",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-south-africa-england-first-test-day-two-chocolate-box-wickets-is-this-really-worlds-number-one-test-team",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "SERIE",
+      "clue": "European football: Lazio tighten grip on top spot in ___ A after thrashing Frosinone",
+      "topic": "sports",
+      "source": {
+        "title": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
+        "url": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "MARCUS",
+      "clue": "Manchester United’s head coach reveals he called in ___ Rashford to discuss ‘rules and discipline’",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+        "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "IRAN",
+      "clue": "Miliband warns US against renewing hostilities against ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Miliband warns US against renewing hostilities against Iran",
+        "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "EGYPT",
+      "clue": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from ___ to spend her last days with family",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+        "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+        "published_date": "2026-12-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "JOHN"
+        },
+        {
+          "word": "2A",
+          "guess": "SOUTH"
+        },
+        {
+          "word": "4D",
+          "guess": "TEST"
+        },
+        {
+          "word": "5D",
+          "guess": "SERIE"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "JOHN"
+        },
+        {
+          "word": "2A",
+          "guess": "SOUTH"
+        },
+        {
+          "word": "4D",
+          "guess": "TEST"
+        },
+        {
+          "word": "5D",
+          "guess": "SERIE"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "3D",
+          "guess": "UKRAINE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "JOHN"
+        },
+        {
+          "word": "2A",
+          "guess": "SOUTH"
+        },
+        {
+          "word": "4D",
+          "guess": "TEST"
+        },
+        {
+          "word": "5D",
+          "guess": "SERIE"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAN"
+        },
+        {
+          "word": "8A",
+          "guess": "EGYPT"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#P###F#G#",
+    "FRANCO#E#",
+    "#I###F#M#",
+    "#C##DAVIS",
+    "TECH#N#N#",
+    "E#U##A#I#",
+    "S#B######",
+    "T#A######",
+    "##N######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "PRICE",
+      "clue": "The spellbinding soprano who changed the world: Leontyne ___ at 100",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "FOFANA",
+      "clue": "Wesley ___ apologises to Chelsea fans after being booed over interview",
+      "topic": "sports",
+      "source": {
+        "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+        "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "GEMINI",
+      "clue": "Cyber-attackers steal code linked to Google’s ___ AI models",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "FRANCO",
+      "clue": "‘Madrid, you’re boring me to death’: the gloriously strange soundtrack of Spain’s post-___ underground",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Madrid, you’re boring me to death’: the gloriously strange soundtrack of Spain’s post-Franco underground",
+        "url": "https://www.theguardian.com/music/2026/dec/29/madrid-youre-boring-me-to-death-the-gloriously-strange-soundtrack-of-spains-post-franco-underground",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "DAVIS",
+      "clue": "Warriors reportedly agree to trade Draymond Green to Wizards for Anthony ___ in blockbuster deal",
+      "topic": "sports",
+      "source": {
+        "title": "Warriors reportedly agree to trade Draymond Green to Wizards for Anthony Davis in blockbuster deal",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/warriors-reportedly-agree-to-trade-draymond-green-to-wizards-for-anthony-davis-in-blockbuster-deal",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "TECH",
+      "clue": "Duelling monsters, ___ bros and gory possessions: 30 films to look forward to in 2027",
+      "topic": "entertainment",
+      "source": {
+        "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+        "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "TEST",
+      "clue": "‘We’re better than that’: Stephen Fleming ‘annoyed’ by England’s batting in ___ defeat",
+      "topic": "sports",
+      "source": {
+        "title": "‘We’re better than that’: Stephen Fleming ‘annoyed’ by England’s batting in Test defeat",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/were-better-than-that-stephen-fleming-annoyed-by-englands-batting-in-test-defeat",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "CUBAN",
+      "clue": "‘Very basic and pretty old’: images of alleged ___ drones leave experts sceptical over threat to US",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US",
+        "url": "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "2D",
+          "guess": "FOFANA"
+        },
+        {
+          "word": "3D",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "4A",
+          "guess": "FRANCO"
+        },
+        {
+          "word": "5A",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "6A",
+          "guess": "TECH"
+        },
+        {
+          "word": "6D",
+          "guess": "TEST"
+        },
+        {
+          "word": "7D",
+          "guess": "CUBAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "2D",
+          "guess": "FOFANA"
+        },
+        {
+          "word": "3D",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "4A",
+          "guess": "FRANCO"
+        },
+        {
+          "word": "5A",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "6A",
+          "guess": "TECH"
+        },
+        {
+          "word": "6D",
+          "guess": "TEST"
+        },
+        {
+          "word": "7D",
+          "guess": "CUBAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "2D",
+          "guess": "FOFANA"
+        },
+        {
+          "word": "3D",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "4A",
+          "guess": "FRANCO"
+        },
+        {
+          "word": "5A",
+          "guess": "DAVIS"
+        },
+        {
+          "word": "6A",
+          "guess": "TECH"
+        },
+        {
+          "word": "6D",
+          "guess": "TEST"
+        },
+        {
+          "word": "7D",
+          "guess": "CUBAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

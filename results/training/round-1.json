@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-1",
+  "news_date": "2026-12-14",
+  "grid": [
+    "#FSB##F##",
+    "#U####A##",
+    "WRITERS##",
+    "#Y##A#H##",
+    "####SMITH",
+    "####T#O#A",
+    "######N#L",
+    "########E",
+    "####RINGS"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "FSB",
+      "clue": "How ‘___ Centre 16’ has escalated Russian cyber-attacks against the UK",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+        "url": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "FURY",
+      "clue": "Itauma understands boos at Joshua’s win over ___: ‘People want to see someone hurt’",
+      "topic": "sports",
+      "source": {
+        "title": "Itauma understands boos at Joshua’s win over Fury: ‘People want to see someone hurt’",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/moses-itauma-understands-boos-anthony-joshua-tyson-fury-boxing",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "FASHION",
+      "clue": "The 50 best albums of 2026: No 5 – Charli xcx: Music, ___, Film",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 50 best albums of 2026: No 5 – Charli xcx: Music, Fashion, Film",
+        "url": "https://www.theguardian.com/music/2026/dec/14/the-50-best-albums-of-2026-no-5-charli-xcx-music-fashion-film",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "WRITERS",
+      "clue": "All I want for Christmas is who? ___ on the best festive songs you might not know",
+      "topic": "entertainment",
+      "source": {
+        "title": "All I want for Christmas is who? Writers on the best festive songs you might not know",
+        "url": "https://www.theguardian.com/music/2026/dec/14/writers-on-the-best-christmas-songs-you-might-not-know",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "EAST",
+      "clue": "South ___ Water shelves cash plan as investors balk at regulatory uncertainty",
+      "topic": "current_affairs",
+      "source": {
+        "title": "South East Water shelves cash plan as investors balk at regulatory uncertainty",
+        "url": "https://www.theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "SMITH",
+      "clue": "Michael ___ delivers vintage darts display to set up PDC worlds clash with Anderson",
+      "topic": "sports",
+      "source": {
+        "title": "Michael Smith delivers vintage darts display to set up PDC worlds clash with Anderson",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/pdc-world-darts-michael-smith-rob-cross-muramatsu",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "HALES",
+      "clue": "ECB could face legal challenge to franchise commitments from Alex ___",
+      "topic": "sports",
+      "source": {
+        "title": "ECB could face legal challenge to franchise commitments from Alex Hales",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/ecb-legal-challenge-taliban-backed-afghan-t20-league-cricket-alex-hales",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "RINGS",
+      "clue": "The Lord of the ___: The Hunt for Gollum first trailer takes us back to Middle-earth",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Lord of the Rings: The Hunt for Gollum first trailer takes us back to Middle-earth",
+        "url": "https://www.theguardian.com/film/2026/dec/14/lord-of-the-rings-the-hunt-for-gollum-first-movie-trailer",
+        "published_date": "2026-12-14"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FSB"
+        },
+        {
+          "word": "1D",
+          "guess": "FURY"
+        },
+        {
+          "word": "2D",
+          "guess": "FASHION"
+        },
+        {
+          "word": "3A",
+          "guess": "WRITERS"
+        },
+        {
+          "word": "4D",
+          "guess": "EAST"
+        },
+        {
+          "word": "5A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "6D",
+          "guess": "HALES"
+        },
+        {
+          "word": "7A",
+          "guess": "RINGS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FSB"
+        },
+        {
+          "word": "1D",
+          "guess": "FURY"
+        },
+        {
+          "word": "2D",
+          "guess": "FASHION"
+        },
+        {
+          "word": "3A",
+          "guess": "WRITERS"
+        },
+        {
+          "word": "4D",
+          "guess": "EAST"
+        },
+        {
+          "word": "5A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "6D",
+          "guess": "HALES"
+        },
+        {
+          "word": "7A",
+          "guess": "RINGS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FSB"
+        },
+        {
+          "word": "1D",
+          "guess": "FURY"
+        },
+        {
+          "word": "2D",
+          "guess": "FASHION"
+        },
+        {
+          "word": "3A",
+          "guess": "WRITERS"
+        },
+        {
+          "word": "4D",
+          "guess": "EAST"
+        },
+        {
+          "word": "5A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "6D",
+          "guess": "HALES"
+        },
+        {
+          "word": "7A",
+          "guess": "RINGS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

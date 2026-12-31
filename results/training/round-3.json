@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-3",
+  "news_date": "2026-12-16",
+  "grid": [
+    "C###SUPER",
+    "H#E#####U",
+    "I#N#####S",
+    "NIGE#S##S",
+    "A#L##T##I",
+    "##AMERICA",
+    "##N##E###",
+    "##D##E###",
+    "###JAPAN#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "CHINA",
+      "clue": "Late-night hosts discussed Trump sucking up to ___ at the G20 summit hosted at the president’s Florida resorts",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jimmy Kimmel on Trump and Xi Jinping: ‘The last two guys picked for the dodgeball team’",
+        "url": "https://www.theguardian.com/culture/2026/dec/16/jimmy-kimmel-trump-g20-xi-jinping",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "SUPER",
+      "clue": "The 21-year-old will earn his money with the Delhi Capitals and Spencer Johnson joins Lucknow ___ Giants for $337,000",
+      "topic": "sports",
+      "source": {
+        "title": "Young Australian paceman Mahli Beardman bought for $750,000 in IPL auction",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/young-australian-paceman-mahli-beardman-bought-for-750000-in-ipl-auction",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "RUSSIA",
+      "clue": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+        "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "ENGLAND",
+      "clue": "Fast-rising Sonny Baker becomes IPL’s most expensive ___ player",
+      "topic": "sports",
+      "source": {
+        "title": "Fast-rising Sonny Baker becomes IPL’s most expensive England player",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/england-sonny-baker-signed-delhi-capitals-ipl-auction-cricket",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "NIGE",
+      "clue": "New BBC licence fee is really a tax cut – but try telling Kemi and ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "New BBC licence fee is really a tax cut – but try telling Kemi and Nige",
+        "url": "https://www.theguardian.com/politics/2026/dec/16/bbc-licence-fee-is-really-a-tax-cut-but-try-telling-the-politicians",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "STREEP",
+      "clue": "The lion, the witch and the Woodbines: why does Meryl ___’s Aslan sound like she’s on 60 a day?",
+      "topic": "entertainment",
+      "source": {
+        "title": "The lion, the witch and the Woodbines: why does Meryl Streep’s Aslan sound like she’s on 60 a day?",
+        "url": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "AMERICA",
+      "clue": "God’s rainmakers: the Christian tech bros who believe they can reindustrialise ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "God’s rainmakers: the Christian tech bros who believe they can reindustrialise America",
+        "url": "https://www.theguardian.com/technology/2026/dec/16/drones-rainmaking-and-christian-nationalism-inside-las-rightwing-hard-tech-hub",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "JAPAN",
+      "clue": "Bach Collegium ___’s exhilarating, dancing Messiah is small but perfectly formed",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bach Collegium Japan’s exhilarating, dancing Messiah is small but perfectly formed",
+        "url": "https://www.theguardian.com/music/2026/dec/16/bach-collegium-japan-messiah-barbican-review-masaaki-suzuki",
+        "published_date": "2026-12-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "ENGLAND"
+        },
+        {
+          "word": "5A",
+          "guess": "NIGE"
+        },
+        {
+          "word": "6D",
+          "guess": "STREEP"
+        },
+        {
+          "word": "7A",
+          "guess": "AMERICA"
+        },
+        {
+          "word": "8A",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "2A",
+          "guess": "SUPER"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "ENGLAND"
+        },
+        {
+          "word": "5A",
+          "guess": "NIGE"
+        },
+        {
+          "word": "6D",
+          "guess": "STREEP"
+        },
+        {
+          "word": "7A",
+          "guess": "AMERICA"
+        },
+        {
+          "word": "8A",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "1D",
+          "guess": "CHINA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "ENGLAND"
+        },
+        {
+          "word": "5A",
+          "guess": "NIGE"
+        },
+        {
+          "word": "6D",
+          "guess": "STREEP"
+        },
+        {
+          "word": "7A",
+          "guess": "AMERICA"
+        },
+        {
+          "word": "8A",
+          "guess": "JAPAN"
+        },
+        {
+          "word": "3D",
+          "guess": "RUSSIA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

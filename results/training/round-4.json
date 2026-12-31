@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-4",
+  "news_date": "2026-12-17",
+  "grid": [
+    "TRUMP####",
+    "###U#W###",
+    "#PEN#O###",
+    "###I#R#L#",
+    "###CILIA#",
+    "SETH#D#G#",
+    "A######O#",
+    "D########",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "TRUMP",
+      "clue": "Egypt to train new police force in Gaza after deal with ___’s Board of Peace",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+        "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "MUNICH",
+      "clue": "Police called after masked man invades Bayern ___’s training ground",
+      "topic": "sports",
+      "source": {
+        "title": "Police called after masked man invades Bayern Munich’s training ground",
+        "url": "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "WORLD",
+      "clue": "Fast and skilful Rangers and West Bromwich footballer sent home from the 1978 ___ Cup for failing a drugs test",
+      "topic": "sports",
+      "source": {
+        "title": "Willie Johnston obituary",
+        "url": "https://www.theguardian.com/football/2026/dec/17/willie-johnston-obituary",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "PEN",
+      "clue": "Macron condemns Le ___’s father at ceremony for Holocaust survivor",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
+        "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "LAGO",
+      "clue": "Seth Meyers on Mar-a-___ G20: ‘The corruption of Trumpism was on full display’",
+      "topic": "entertainment",
+      "source": {
+        "title": "Seth Meyers on Mar-a-Lago G20: ‘The corruption of Trumpism was on full display’",
+        "url": "https://www.theguardian.com/culture/2026/dec/17/late-night-seth-meyers-trump-g20-mar-a-lago-epstein-files-bill",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "CILIA",
+      "clue": "Nicolás Maduro and wife ___ Flores face Manhattan hearing on drug-trafficking and torture charges",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+        "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "SETH",
+      "clue": "Director Olivia Wilde joins ___ Rogen, Penélope Cruz and Edward Norton for an uncomfortably relatable, euphorically funny night of jabbing, flirting and arguing",
+      "topic": "entertainment",
+      "source": {
+        "title": "Best films of 2026 in the UK: No 2 – The Invite",
+        "url": "https://www.theguardian.com/film/2026/dec/17/best-films-of-2026-in-the-uk-no-2-the-invite",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "SAD",
+      "clue": "The 50 best albums of 2026: No 2 – Olivia Rodrigo: You Seem Pretty ___ for a Girl So in Love",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 50 best albums of 2026: No 2 – Olivia Rodrigo: You Seem Pretty Sad for a Girl So in Love",
+        "url": "https://www.theguardian.com/music/2026/dec/17/the-50-best-albums-of-2026-no-2-olivia-rodrigo-you-seem-pretty-sad-for-a-girl-so-in-love",
+        "published_date": "2026-12-17"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "2D",
+          "guess": "MUNICH"
+        },
+        {
+          "word": "4A",
+          "guess": "PEN"
+        },
+        {
+          "word": "5D",
+          "guess": "LAGO"
+        },
+        {
+          "word": "7D",
+          "guess": "SAD"
+        },
+        {
+          "word": "3D",
+          "guess": "WORLD"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "2D",
+          "guess": "MUNICH"
+        },
+        {
+          "word": "4A",
+          "guess": "PEN"
+        },
+        {
+          "word": "5D",
+          "guess": "LAGO"
+        },
+        {
+          "word": "7D",
+          "guess": "SAD"
+        },
+        {
+          "word": "7A",
+          "guess": "SETH"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "2D",
+          "guess": "MUNICH"
+        },
+        {
+          "word": "4A",
+          "guess": "PEN"
+        },
+        {
+          "word": "5D",
+          "guess": "LAGO"
+        },
+        {
+          "word": "7D",
+          "guess": "SAD"
+        },
+        {
+          "word": "6A",
+          "guess": "CILIA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

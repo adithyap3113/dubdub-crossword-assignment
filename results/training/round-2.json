@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-2",
+  "news_date": "2026-12-15",
+  "grid": [
+    "####F##V#",
+    "####C##A#",
+    "####ALONE",
+    "###G###C#",
+    "##PREMIER",
+    "###E####E",
+    "CARE####A",
+    "###N####L",
+    "##OSCAR##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "FCA",
+      "clue": "‘Total embarrassment’: ___ ditches £9.1bn car finance compensation scheme",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Total embarrassment’: FCA ditches £9.1bn car finance compensation scheme",
+        "url": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "VANCE",
+      "clue": "White House publishes document after photo of Rubio and ___ with Russian foreign minister Lavrov sparks criticism",
+      "topic": "current_affairs",
+      "source": {
+        "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+        "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "ALONE",
+      "clue": "Streaming services are once again flooding viewers with festive movies but true rewatchable staples, like Elf and Home ___, are hard to find",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bah humbug! Why are there no great Christmas films any more?",
+        "url": "https://www.theguardian.com/film/2026/dec/15/no-great-christmas-movies",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "GREENS",
+      "clue": "Equality watchdog clears ___ over ‘Zionism is racism’ motion",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Equality watchdog clears Greens over ‘Zionism is racism’ motion",
+        "url": "https://www.theguardian.com/politics/2026/dec/15/equality-watchdog-ehrc-to-take-no-action-against-greens-over-zionism-is-racism-policy",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "PREMIER",
+      "clue": "The ___ League is driving to speed up decision-making but a top VAR says time pressure can contribute to mistakes",
+      "topic": "sports",
+      "source": {
+        "title": "Hurry up and wait: need for speed and accuracy puts VAR on the spot",
+        "url": "https://www.theguardian.com/football/2026/dec/15/video-assistant-referees-var-speed-accuracy-football-var",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "REAL",
+      "clue": "Barcelona bus attacked by ___ Zaragoza fans on way to Copa del Rey match",
+      "topic": "sports",
+      "source": {
+        "title": "Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match",
+        "url": "https://www.theguardian.com/football/2026/dec/15/barcelona-bus-attacked-by-real-zaragoza-fans-on-way-to-copa-del-rey-match",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "CARE",
+      "clue": "Best movies of 2026 in the US: No 4 – Tender Loving ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Best movies of 2026 in the US: No 4 – Tender Loving Care",
+        "url": "https://www.theguardian.com/film/2026/dec/15/best-movies-of-2026-in-the-us-no-4-tender-loving-care",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "OSCAR",
+      "clue": "The world premiere of the ___-nominated film-maker’s loving assemblage of trees was given drama and shape by Shaw’s beguiling treatment<br>",
+      "topic": "entertainment",
+      "source": {
+        "title": "Trees: In Six Parts review – Caroline Shaw’s striking soundtrack surges, circles and entwines Sam Green’s documentary",
+        "url": "https://www.theguardian.com/music/2026/dec/15/trees-in-six-parts-review-caroline-shaw-barbican-sam-green",
+        "published_date": "2026-12-15"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FCA"
+        },
+        {
+          "word": "4D",
+          "guess": "GREENS"
+        },
+        {
+          "word": "6D",
+          "guess": "REAL"
+        },
+        {
+          "word": "7A",
+          "guess": "CARE"
+        },
+        {
+          "word": "5A",
+          "guess": "PREMIER"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FCA"
+        },
+        {
+          "word": "4D",
+          "guess": "GREENS"
+        },
+        {
+          "word": "6D",
+          "guess": "REAL"
+        },
+        {
+          "word": "7A",
+          "guess": "CARE"
+        },
+        {
+          "word": "3A",
+          "guess": "ALONE"
+        },
+        {
+          "word": "8A",
+          "guess": "OSCAR"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FCA"
+        },
+        {
+          "word": "4D",
+          "guess": "GREENS"
+        },
+        {
+          "word": "6D",
+          "guess": "REAL"
+        },
+        {
+          "word": "7A",
+          "guess": "CARE"
+        },
+        {
+          "word": "2D",
+          "guess": "TALKS"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "I###C####",
+    "D###A#C##",
+    "OATES#H##",
+    "L###T#I#F",
+    "##S#R#E#A",
+    "##A#O#S#R",
+    "##MUSTAFA",
+    "##E#####G",
+    "####ZAIRE"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "IDOL",
+      "clue": "The former presenter of France’s version of Pop ___ and star of fluffy romcoms is now an award-winning actor",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CASTROS",
+      "clue": "‘The focus on the family is intentional’: the ___ who could be key to how Cuba crisis plays out",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+        "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "CHIESA",
+      "clue": "Substitute Federico ___<strong> </strong>led Liverpool’s stunning comeback from 2-0 down to win 5-2 with Tyrone Mings’ first-half red card costing Aston Villa dearly",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "OATES",
+      "clue": "Joyce Carol ___ apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "FARAGE",
+      "clue": "Badenoch and ___ criticised for silence over US attack on Cuba",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+        "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "SAME",
+      "clue": "Humanism isn’t the ___ as human exceptionalism",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Humanism isn’t the same as human exceptionalism",
+        "url": "https://www.theguardian.com/world/2026/dec/30/humanism-isnt-the-same-as-human-exceptionalism",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "MUSTAFA",
+      "clue": "Microsoft AI CEO ___ Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "ZAIRE",
+      "clue": "Packers’ ___ Franklin avoids suspension, fined $18K for leg pull that injured Bears’ Monangai",
+      "topic": "sports",
+      "source": {
+        "title": "Packers’ Zaire Franklin avoids suspension, fined $18K for leg pull that injured Bears’ Monangai",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/packers-zaire-franklin-fine-kyle-monangai-leg-pull",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CASTROS"
+        },
+        {
+          "word": "4A",
+          "guess": "OATES"
+        },
+        {
+          "word": "5D",
+          "guess": "FARAGE"
+        },
+        {
+          "word": "6D",
+          "guess": "SAME"
+        },
+        {
+          "word": "8A",
+          "guess": "ZAIRE"
+        },
+        {
+          "word": "3D",
+          "guess": "CHIESA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CASTROS"
+        },
+        {
+          "word": "4A",
+          "guess": "OATES"
+        },
+        {
+          "word": "5D",
+          "guess": "FARAGE"
+        },
+        {
+          "word": "6D",
+          "guess": "SAME"
+        },
+        {
+          "word": "8A",
+          "guess": "ZAIRE"
+        },
+        {
+          "word": "1D",
+          "guess": "IDOL"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CASTROS"
+        },
+        {
+          "word": "4A",
+          "guess": "OATES"
+        },
+        {
+          "word": "5D",
+          "guess": "FARAGE"
+        },
+        {
+          "word": "6D",
+          "guess": "SAME"
+        },
+        {
+          "word": "8A",
+          "guess": "ZAIRE"
+        },
+        {
+          "word": "7A",
+          "guess": "MUSTAFA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "OATES#C##",
+    "####A#A##",
+    "###MUSIC#",
+    "##R#D#C##",
+    "R#UNITED#",
+    "A#S###D##",
+    "TEST##O##",
+    "E########",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "OATES",
+      "clue": "Joyce Carol ___ apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SAUDI",
+      "clue": "Yemen’s Houthis claim attacks on ___ ports, airport and power station",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+        "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "CAICEDO",
+      "clue": "Moisés ___ double sets Chelsea up for dominant win at leaderless Ipswich",
+      "topic": "sports",
+      "source": {
+        "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
+        "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "MUSIC",
+      "clue": "Midwest emo, jazz manouche and innards-wobbling metal: the best old ___ we discovered in 2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Midwest emo, jazz manouche and innards-wobbling metal: the best old music we discovered in 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/30/the-best-old-music-we-discovered-in-2026",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "RUSS",
+      "clue": "‘It’s a way of life’: after the death of DJ ___ Winstanley, readers remember the northern soul scene",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘It’s a way of life’: after the death of DJ Russ Winstanley, readers remember the northern soul scene",
+        "url": "https://www.theguardian.com/music/2026/dec/30/readers-wigan-northern-soul-scene",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "RATE",
+      "clue": "Fed officials see further ___ hikes amid US inflation concern, minutes show",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+        "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "UNITED",
+      "clue": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester ___",
+      "topic": "sports",
+      "source": {
+        "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+        "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "TEST",
+      "clue": "Cox-Smith job swap went wrong and Bedingham seized his chance: ___ match takeaways",
+      "topic": "sports",
+      "source": {
+        "title": "Cox-Smith job swap went wrong and Bedingham seized his chance: Test match takeaways",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/cox-smith-bedingham-test-match-takeaways-south-africa-england-cricket",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "OATES"
+        },
+        {
+          "word": "2D",
+          "guess": "SAUDI"
+        },
+        {
+          "word": "3D",
+          "guess": "CAICEDO"
+        },
+        {
+          "word": "4A",
+          "guess": "MUSIC"
+        },
+        {
+          "word": "5D",
+          "guess": "RUSS"
+        },
+        {
+          "word": "6D",
+          "guess": "RATE"
+        },
+        {
+          "word": "7A",
+          "guess": "UNITED"
+        },
+        {
+          "word": "8A",
+          "guess": "TEST"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "OATES"
+        },
+        {
+          "word": "2D",
+          "guess": "SAUDI"
+        },
+        {
+          "word": "3D",
+          "guess": "CAICEDO"
+        },
+        {
+          "word": "4A",
+          "guess": "MUSIC"
+        },
+        {
+          "word": "5D",
+          "guess": "RUSS"
+        },
+        {
+          "word": "6D",
+          "guess": "RATE"
+        },
+        {
+          "word": "7A",
+          "guess": "UNITED"
+        },
+        {
+          "word": "8A",
+          "guess": "TEST"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "OATES"
+        },
+        {
+          "word": "2D",
+          "guess": "SAUDI"
+        },
+        {
+          "word": "3D",
+          "guess": "CAICEDO"
+        },
+        {
+          "word": "4A",
+          "guess": "MUSIC"
+        },
+        {
+          "word": "5D",
+          "guess": "RUSS"
+        },
+        {
+          "word": "6D",
+          "guess": "RATE"
+        },
+        {
+          "word": "7A",
+          "guess": "UNITED"
+        },
+        {
+          "word": "8A",
+          "guess": "TEST"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

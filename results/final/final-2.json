@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#########",
+    "####T####",
+    "#R#PRICE#",
+    "#E##U#O##",
+    "#A##M#W##",
+    "#DROP#E#T",
+    "#E###ONCE",
+    "#R######L",
+    "#S#SOCIAL"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "TRUMP",
+      "clue": "Burnham avoids risk of retaliation by pulling punches over ___’s Cuba strikes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "READERS",
+      "clue": "</strong>___ respond to a report about campaigners calling on the government to keep its pledge of curbing outside income",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MPs need a proper job description",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/mps-need-a-proper-job-description",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "PRICE",
+      "clue": "The spellbinding soprano who changed the world: Leontyne ___ at 100",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "COWEN",
+      "clue": "</strong>In golf, rule breaches are rare and ruthlessly policed, writes <strong>Tim ___</strong>",
+      "topic": "sports",
+      "source": {
+        "title": "The sport where cheating is never par for the course",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/the-sport-where-cheating-is-never-par-for-the-course",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "DROP",
+      "clue": "Manchester City ___ Donnarumma then two points at improved Everton",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester City drop Donnarumma then two points at improved Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "answer": "TELL",
+      "clue": "Do you work for Poundstretcher? ___ us how you’re affected by the retailer’s uncertain future",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Do you work for Poundstretcher? Tell us how you’re affected by the retailer’s uncertain future",
+        "url": "https://www.theguardian.com/business/2026/dec/29/do-you-work-for-poundstretcher-tell-us-how-youre-affected",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "ONCE",
+      "clue": "Sanjeev Gupta was ___ seen as steel’s saviour. Now his empire is collapsing",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing",
+        "url": "https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "SOCIAL",
+      "clue": "Godzilla and Kong duke it out, OpenAI gets the ___ Network treatment and there’s murderous evil afoot",
+      "topic": "entertainment",
+      "source": {
+        "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+        "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "3A",
+          "guess": "PRICE"
+        },
+        {
+          "word": "5A",
+          "guess": "DROP"
+        },
+        {
+          "word": "6D",
+          "guess": "TELL"
+        },
+        {
+          "word": "7A",
+          "guess": "ONCE"
+        },
+        {
+          "word": "4D",
+          "guess": "COWEN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "3A",
+          "guess": "PRICE"
+        },
+        {
+          "word": "5A",
+          "guess": "DROP"
+        },
+        {
+          "word": "6D",
+          "guess": "TELL"
+        },
+        {
+          "word": "7A",
+          "guess": "ONCE"
+        },
+        {
+          "word": "8A",
+          "guess": "SOCIAL"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "3A",
+          "guess": "PRICE"
+        },
+        {
+          "word": "5A",
+          "guess": "DROP"
+        },
+        {
+          "word": "6D",
+          "guess": "TELL"
+        },
+        {
+          "word": "7A",
+          "guess": "ONCE"
+        },
+        {
+          "word": "2D",
+          "guess": "READERS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
