@@ -2,52 +2,24 @@
   "puzzle_id": "final-3",
   "news_date": "2026-12-30",
   "grid": [
-    "#######S#",
-    "#####F#E#",
-    "###CAROL#",
-    "##M##A#F#",
-    "##C##N##S",
-    "##CAICEDO",
-    "##O##E##U",
-    "KEY#####T",
-    "####MARCH"
+    "#########",
+    "##O#M####",
+    "S#A#I###C",
+    "PUTIN###A",
+    "I#E#G#R#S",
+    "N#S#SAUDI",
+    "######S#N",
+    "CASTROS#O",
+    "#########"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
-      "row": 1,
-      "col": 8,
-      "answer": "SELF",
-      "clue": "Can Gucci boss stay on after ‘___-damaging’ comments about customers?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
-        "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
       "row": 2,
-      "col": 6,
-      "answer": "FRANCE",
-      "clue": "The former presenter of ___’s version of Pop Idol and star of fluffy romcoms is now an award-winning actor",
-      "topic": "entertainment",
-      "source": {
-        "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
-        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "3A",
-      "direction": "across",
-      "row": 3,
-      "col": 4,
-      "answer": "CAROL",
-      "clue": "Joyce ___ Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+      "col": 3,
+      "answer": "OATES",
+      "clue": "Joyce Carol ___ apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
       "topic": "entertainment",
       "source": {
         "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
@@ -56,72 +28,100 @@
       }
     },
     {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "MINGS",
+      "clue": "Liverpool show no mercy with five-goal fightback as ___ red costs Aston Villa",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "SPIN",
+      "clue": "The ___’s 2026 women’s World XI, covering three formats, seven countries and a heap of captain’s innings (and spells)",
+      "topic": "sports",
+      "source": {
+        "title": "The women’s cricket team of the year",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/the-womens-cricket-team-of-the-year-spin",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
       "id": "4D",
       "direction": "down",
-      "row": 4,
-      "col": 3,
-      "answer": "MCCOY",
-      "clue": "Billy Loughnane blasts past AP ___’s riding record with four-timer at Newcastle",
-      "topic": "sports",
+      "row": 3,
+      "col": 9,
+      "answer": "CASINO",
+      "clue": "‘Mr Wigan ___’ turned nightclub into venue that drew more than 4m visitors before becoming star in his own right",
+      "topic": "entertainment",
       "source": {
-        "title": "Billy Loughnane blasts past AP McCoy’s riding record with four-timer at Newcastle",
-        "url": "https://www.theguardian.com/sport/2026/dec/30/billy-loughnane-blasts-past-ap-mccoy-riding-record-newcastle-horse-racing",
+        "title": "Russ Winstanley, pioneering northern soul DJ, dies aged 74",
+        "url": "https://www.theguardian.com/music/2026/dec/30/russ-winstanley-pioneering-northern-soul-dj-wigan-casino-dies",
         "published_date": "2026-12-30"
       }
     },
     {
-      "id": "5D",
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "PUTIN",
+      "clue": "Russian attacks came as Trump said call with ___ had left him with ‘strong feeling’ that Moscow wanted to end war",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+        "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
       "direction": "down",
       "row": 5,
-      "col": 9,
-      "answer": "SOUTH",
-      "clue": "Stephen Fleming wants to educate players so they can be better selves after old faults were exposed by ___ Africa",
-      "topic": "sports",
+      "col": 7,
+      "answer": "RUSS",
+      "clue": "‘It’s a way of life’: after the death of DJ ___ Winstanley, readers remember the northern soul scene",
+      "topic": "entertainment",
       "source": {
-        "title": "England ready to take action for decider and avoid repeat of Centurion struggles",
-        "url": "https://www.theguardian.com/sport/2026/dec/30/england-south-africa-cricket-series",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 6,
-      "col": 3,
-      "answer": "CAICEDO",
-      "clue": "Moisés ___ double sets Chelsea up for dominant win at leaderless Ipswich",
-      "topic": "sports",
-      "source": {
-        "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
-        "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
+        "title": "‘It’s a way of life’: after the death of DJ Russ Winstanley, readers remember the northern soul scene",
+        "url": "https://www.theguardian.com/music/2026/dec/30/readers-wigan-northern-soul-scene",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "7A",
       "direction": "across",
-      "row": 8,
-      "col": 1,
-      "answer": "KEY",
-      "clue": "‘The focus on the family is intentional’: the Castros who could be ___ to how Cuba crisis plays out",
+      "row": 6,
+      "col": 5,
+      "answer": "SAUDI",
+      "clue": "Yemen’s Houthis claim attacks on ___ ports, airport and power station",
       "topic": "current_affairs",
       "source": {
-        "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
-        "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+        "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+        "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
         "published_date": "2026-12-30"
       }
     },
     {
       "id": "8A",
       "direction": "across",
-      "row": 9,
-      "col": 5,
-      "answer": "MARCH",
-      "clue": "Denise Coates’s gambling firm reports record revenue of just above £4bn in year to end of ___ 2026",
+      "row": 8,
+      "col": 1,
+      "answer": "CASTROS",
+      "clue": "‘The focus on the family is intentional’: the ___ who could be key to how Cuba crisis plays out",
       "topic": "current_affairs",
       "source": {
-        "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
-        "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+        "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+        "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
         "published_date": "2026-12-30"
       }
     }
@@ -132,73 +132,73 @@
       "attempts": [
         {
           "word": "1D",
-          "guess": "SELF"
-        },
-        {
-          "word": "3A",
-          "guess": "CAROL"
-        },
-        {
-          "word": "4D",
-          "guess": "MCCOY"
-        },
-        {
-          "word": "6A",
-          "guess": "CAICEDO"
-        },
-        {
-          "word": "7A",
-          "guess": "KEY"
-        },
-        {
-          "word": "5D",
-          "guess": "SOUTH"
+          "guess": "OATES"
         },
         {
           "word": "2D",
-          "guess": ""
+          "guess": "MINGS"
+        },
+        {
+          "word": "6D",
+          "guess": "RUSS"
+        },
+        {
+          "word": "7A",
+          "guess": "SAUDI"
         },
         {
           "word": "8A",
+          "guess": "CASTROS"
+        },
+        {
+          "word": "3D",
+          "guess": "YEAR"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
           "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 6
+      "gave_up": true,
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
           "word": "1D",
-          "guess": "SELF"
-        },
-        {
-          "word": "3A",
-          "guess": "CAROL"
-        },
-        {
-          "word": "4D",
-          "guess": "MCCOY"
-        },
-        {
-          "word": "6A",
-          "guess": "CAICEDO"
-        },
-        {
-          "word": "7A",
-          "guess": "KEY"
+          "guess": "OATES"
         },
         {
           "word": "2D",
-          "guess": "FRANCE"
+          "guess": "MINGS"
         },
         {
-          "word": "5D",
-          "guess": ""
+          "word": "6D",
+          "guess": "RUSS"
+        },
+        {
+          "word": "7A",
+          "guess": "SAUDI"
         },
         {
           "word": "8A",
+          "guess": "CASTROS"
+        },
+        {
+          "word": "4D",
+          "guess": "CASINO"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
           "guess": ""
         }
       ],
@@ -210,34 +210,34 @@
       "attempts": [
         {
           "word": "1D",
-          "guess": "SELF"
-        },
-        {
-          "word": "3A",
-          "guess": "CAROL"
-        },
-        {
-          "word": "4D",
-          "guess": "MCCOY"
-        },
-        {
-          "word": "6A",
-          "guess": "CAICEDO"
-        },
-        {
-          "word": "7A",
-          "guess": "KEY"
-        },
-        {
-          "word": "8A",
-          "guess": "MARCH"
+          "guess": "OATES"
         },
         {
           "word": "2D",
+          "guess": "MINGS"
+        },
+        {
+          "word": "6D",
+          "guess": "RUSS"
+        },
+        {
+          "word": "7A",
+          "guess": "SAUDI"
+        },
+        {
+          "word": "8A",
+          "guess": "CASTROS"
+        },
+        {
+          "word": "5A",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "3D",
           "guess": ""
         },
         {
-          "word": "5D",
+          "word": "4D",
           "guess": ""
         }
       ],

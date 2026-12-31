@@ -2,80 +2,24 @@
   "puzzle_id": "train-2",
   "news_date": "2026-12-15",
   "grid": [
-    "#FCA#F#J#",
-    "##A##B#O#",
-    "#BRITISH#",
-    "#######N#",
-    "#JACQUES#",
-    "#######O#",
-    "##ENGLAND",
-    "#####A###",
-    "#####W###"
+    "##W#BIRTH",
+    "##H#U###O",
+    "#LAVROV#R",
+    "##M#N###N",
+    "####H#S#E",
+    "###NATO#R",
+    "####M#U##",
+    "######T##",
+    "#MARIAH##"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
-      "row": 1,
-      "col": 2,
-      "answer": "FCA",
-      "clue": "‘Total embarrassment’: ___ ditches £9.1bn car finance compensation scheme",
-      "topic": "current_affairs",
-      "source": {
-        "title": "‘Total embarrassment’: FCA ditches £9.1bn car finance compensation scheme",
-        "url": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca",
-        "published_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "2D",
+      "id": "1D",
       "direction": "down",
       "row": 1,
       "col": 3,
-      "answer": "CAR",
-      "clue": "£9.1bn ___ finance compensation scheme scrapped: what happens with payouts?",
-      "topic": "current_affairs",
-      "source": {
-        "title": "£9.1bn car finance compensation scheme scrapped: what happens with payouts?",
-        "url": "https://www.theguardian.com/business/2026/dec/15/car-finance-compensation-scheme-payouts-drivers-fca",
-        "published_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 1,
-      "col": 6,
-      "answer": "FBI",
-      "clue": "Late-night hosts discussed Trump hosting world leaders at his own resort in Florida and his ‘honorary ___ agent’ award",
-      "topic": "entertainment",
-      "source": {
-        "title": "Seth Meyers on the Mar-a-Lago G20: ‘Perfect encapsulation of everything that’s wrong with Trumpism’",
-        "url": "https://www.theguardian.com/culture/2026/dec/15/seth-meyers-trump-g20-mar-a-lago",
-        "published_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 1,
-      "col": 8,
-      "answer": "JOHNSON",
-      "clue": "Downing St criticises Boris ___ for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
-        "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
-        "published_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 3,
-      "col": 2,
-      "answer": "BRITISH",
-      "clue": "The top festive slot is a peculiarly ___ institution, one that has survived the horrors of Simon Cowell",
+      "answer": "WHAM",
+      "clue": "‘Not ___! again!’ Did oldies – or LadBaby – kill the Christmas No 1?",
       "topic": "entertainment",
       "source": {
         "title": "‘Not Wham! again!’ Did oldies – or LadBaby – kill the Christmas No 1?",
@@ -84,26 +28,68 @@
       }
     },
     {
-      "id": "6A",
+      "id": "2A",
       "direction": "across",
-      "row": 5,
-      "col": 2,
-      "answer": "JACQUES",
-      "clue": "It’s December 2013 and ___ Kallis has had enough",
-      "topic": "sports",
+      "row": 1,
+      "col": 5,
+      "answer": "BIRTH",
+      "clue": "Zero AD: The ___ of Christ review – more life in a child’s nativity play than in this New Testament origins story",
+      "topic": "entertainment",
       "source": {
-        "title": "Marco Jansen and Wiaan Mulder prepare to lead South Africa’s revenge act against England",
-        "url": "https://www.theguardian.com/sport/2026/dec/15/marco-jansen-wiaan-south-africa-all-rounders-england-cricket",
+        "title": "Zero AD: The Birth of Christ review – more life in a child’s nativity play than in this New Testament origins story",
+        "url": "https://www.theguardian.com/film/2026/dec/15/zero-ad-the-birth-of-christ-review",
         "published_date": "2026-12-15"
       }
     },
     {
-      "id": "7A",
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "BURNHAM",
+      "clue": "Boris rouses himself from the darts to miss the point on ___’s Ukraine stance",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Boris rouses himself from the darts to miss the point on Burnham’s Ukraine stance",
+        "url": "https://www.theguardian.com/politics/2026/dec/15/boris-johnson-emerges-irrelevance-biggest-fear-spout-rubbish-ukraine",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "HORNER",
+      "clue": "Christian ___ is a likely target for the vacant team principal post",
+      "topic": "sports",
+      "source": {
+        "title": "Ferrari need new direction after Vasseur exit but the way ahead is far from clear",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/ferrari-need-new-direction-fred-vasseur-exit-lewis-hamilton-charles-leclerc-formula-one-f1",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "4A",
       "direction": "across",
-      "row": 7,
-      "col": 3,
-      "answer": "ENGLAND",
-      "clue": "Jofra Archer can take his ___ career to next level if used properly in South Africa",
+      "row": 3,
+      "col": 2,
+      "answer": "LAVROV",
+      "clue": "G20 declaration makes no mention of Ukraine war after ___ controversy",
+      "topic": "current_affairs",
+      "source": {
+        "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+        "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "SOUTH",
+      "clue": "Jofra Archer can take his England career to next level if used properly in ___ Africa",
       "topic": "sports",
       "source": {
         "title": "Jofra Archer can take his England career to next level if used properly in South Africa",
@@ -112,16 +98,30 @@
       }
     },
     {
-      "id": "8D",
-      "direction": "down",
-      "row": 7,
-      "col": 6,
-      "answer": "LAW",
-      "clue": "‘I was like, “Oh my god, is this my Jude ___?”’: the women inspired to house swap by The Holiday",
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "NATO",
+      "clue": "The PM’s line at the G20 was reassurance on western goals, in terms already used by the head of MI6 and ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new",
+        "url": "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "MARIAH",
+      "clue": "Originally released in 1994, ___ Carey’s festive anthem is in its 24th week at No 1 in the US",
       "topic": "entertainment",
       "source": {
-        "title": "‘I was like, “Oh my god, is this my Jude Law?”’: the women inspired to house swap by The Holiday",
-        "url": "https://www.theguardian.com/film/2026/dec/15/real-women-house-swap-the-holiday-nancy-myers-jude-law-kate-winslet-cameron-diaz",
+        "title": "‘I wanted it to be timeless’: how All I Want for Christmas Is You became a holiday classic",
+        "url": "https://www.theguardian.com/music/2026/dec/15/mariah-carey-all-i-want-for-christmas-is-you-holiday-classic",
         "published_date": "2026-12-15"
       }
     }
@@ -131,74 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "FCA"
+          "word": "1D",
+          "guess": "WHAM"
+        },
+        {
+          "word": "2A",
+          "guess": "BIRTH"
         },
         {
           "word": "2D",
-          "guess": "CAR"
+          "guess": "BURNHAM"
         },
         {
-          "word": "7A",
-          "guess": "ENGLAND"
+          "word": "4A",
+          "guess": "LAVROV"
         },
         {
-          "word": "8D",
-          "guess": "LAW"
-        },
-        {
-          "word": "6A",
-          "guess": "JACQUES"
+          "word": "5D",
+          "guess": "SOUTH"
         },
         {
           "word": "3D",
-          "guess": ""
-        },
-        {
-          "word": "4D",
-          "guess": ""
-        },
-        {
-          "word": "5A",
-          "guess": ""
-        }
-      ],
-      "gave_up": true,
-      "words_solved": 5
-    },
-    {
-      "persona": "entertainment_fan",
-      "attempts": [
-        {
-          "word": "1A",
-          "guess": "FCA"
-        },
-        {
-          "word": "2D",
-          "guess": "CAR"
-        },
-        {
-          "word": "7A",
-          "guess": "ENGLAND"
-        },
-        {
-          "word": "8D",
-          "guess": "LAW"
-        },
-        {
-          "word": "3D",
-          "guess": "FBI"
-        },
-        {
-          "word": "5A",
-          "guess": "BRITISH"
-        },
-        {
-          "word": "4D",
-          "guess": ""
+          "guess": "HORNER"
         },
         {
           "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
           "guess": ""
         }
       ],
@@ -206,38 +167,77 @@
       "words_solved": 6
     },
     {
-      "persona": "current_affairs_fan",
+      "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "FCA"
+          "word": "1D",
+          "guess": "WHAM"
+        },
+        {
+          "word": "2A",
+          "guess": "BIRTH"
         },
         {
           "word": "2D",
-          "guess": "CAR"
+          "guess": "BURNHAM"
         },
         {
-          "word": "7A",
-          "guess": "ENGLAND"
+          "word": "4A",
+          "guess": "LAVROV"
         },
         {
-          "word": "8D",
-          "guess": "LAW"
-        },
-        {
-          "word": "4D",
-          "guess": "JOHNSON"
+          "word": "5D",
+          "guess": "SOUTH"
         },
         {
           "word": "3D",
           "guess": ""
         },
         {
-          "word": "5A",
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "WHAM"
+        },
+        {
+          "word": "2A",
+          "guess": "BIRTH"
+        },
+        {
+          "word": "2D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "4A",
+          "guess": "LAVROV"
+        },
+        {
+          "word": "5D",
+          "guess": "SOUTH"
+        },
+        {
+          "word": "3D",
           "guess": ""
         },
         {
           "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
           "guess": ""
         }
       ],

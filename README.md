@@ -10,7 +10,7 @@ Use Python 3.10 or newer. From the repository root, run the following command. T
 python run.py
 ~~~
 
-This starts with a fresh policy, runs five training rounds, freezes the learned allocation and creates three final puzzles. It also runs the initial policy on the same final dates for comparison. Fixed date-based seeds make the demo repeatable on the same Python version. The reference run used Python 3.14.3. To keep a previous run, pass a different output directory with --out.
+This starts with a fresh policy, runs five training rounds, freezes the learned allocation and creates three final puzzles. Two controls run on the same dates. Fixed date-based seeds make the demo repeatable on the same Python version. The reference run used Python 3.14.3. To keep a previous run, use `python run.py --out results-feedback-replay`. The optional PDF command is `python make_report.py --out results-feedback-replay` after installing ReportLab.
 
 | Deliverable | Location |
 |---|---|
@@ -18,7 +18,7 @@ This starts with a fresh policy, runs five training rounds, freezes the learned 
 | Five machine-written learning updates | [Improvement log](results/improvement_log.json) |
 | One-page design and results discussion | [Design note](results/design-note.pdf) |
 | Paired final scores and metrics | [Evaluation](results/evaluation.json) |
-| Complete training and comparison traces | [Training](results/training/) · [Baseline](results/baseline/) |
+| Complete training and comparison traces | [Training](results/training/) · [Neutral](results/baseline/) · [Hand-set](results/legacy/) |
 
 ~~~sh
 python -m unittest -v
@@ -32,8 +32,22 @@ The starter checker runs inside every build, including baseline and training. Th
 1. **Read the news.** The importer follows dated links in the Guardian's sport, entertainment and current-affairs archives and verifies each story's original publication date in the publisher's structured metadata. Each reading pack contains source URLs, titles, one short clause per story, and a search index built from the article paragraphs, headline and standfirst. The index stores eligible vocabulary and an approximate membership table for adjacent word pairs. This lets the demo use the full article as retrieval evidence offline.
 2. **Write and place clues.** The creator masks a word in an attributed headline or detail. Detail answers must be absent from the headline. It filters common function words and clues that disclose the answer, and gives priority to names. A seeded placement search crosses matching letters, blocks accidental side runs and restarts incomplete grids. A failed search raises an error.
 3. **Play blind.** Each persona starts empty. The player receives clue text, slot coordinates, lengths and its own reading pack. Only the judge holds the grid solution and source mapping. The player guesses the highest-confidence remaining slot first, using clue overlap, neighboring words and confirmed crossings. It makes one attempt per slot. A correct guess resets the miss streak, and the judge stops the play at the persona's limit of 3, 4 or 6. An empty guess counts as a miss.
-4. **Learn from attempts.** After a training puzzle, the creator counts correct and attempted guesses by persona and evidence type. Unattempted words are unknown outcomes. Two prior observations per group smooth sparse counts. Their initial mean success rates are 0.90 for headlines, 0.85 for specialist details and 0.12 for other details. The creator enumerates eight-slot allocations with at least two entries per topic, minimizing the largest predicted deviation from 5.5, then total deviation. The first round uses headline clues throughout. The log records old and new budgets plus the underlying evidence.
-5. **Evaluate once frozen.** Five training dates precede the three held-out dates. The frozen and initial policies use the same dates, articles, player and daily seeds. The primary metric counts persona plays in the target band. A second metric measures average distance to the nearest edge of the band. Different allocations can produce different grids. This evaluates each creator end to end.
+4. **Learn from attempts.** For each persona and clue type (headline, own detail, other detail), a uniform Beta prior gives an initial estimate of 0.5. Each round updates it to (correct + 1) / (attempted + 2). Skipped slots supply no evidence. The creator enumerates eight-slot allocations with at least two entries per topic, minimizing the largest predicted deviation from 5.5, then total deviation. Ties favor balanced topics, equal headline and detail counts, then balance within each topic. The log records cumulative evidence and both allocations. The same optimizer runs from round one onward.
+5. **Evaluate once frozen.** Five training dates precede the three evaluation dates. All policies receive the same articles, fixed player and date seeds. Layouts can differ when the chosen mix differs. The neutral control skips all feedback updates. The hand-set control reproduces the earlier audit's prior-only optimizer, including its original tie order and estimates of 0.90, 0.85 and 0.12. All policies are frozen before loading any final news.
+
+## What feedback changed
+
+The first round moved the creator from four details to three by replacing one entertainment detail with a headline. Later rounds updated the estimates and retained that choice. A regression test reverses feedback for identical clues and checks that the creator changes its preference.
+
+| December 28–30, 2026 | Plays scoring 5 or 6 | Mean words outside band | Brier score |
+|---|---:|---:|---:|
+| Neutral, no updates | 9/9 | 0 | 0.250000 |
+| Hand-set, no updates | 9/9 | 0 | 0.025921 |
+| Learned from five rounds | 9/9 | 0 | 0.027837 |
+
+**All three tied on the primary target.** The learned policy reached the same mix and grids as the hand-set control. Feedback improved prediction accuracy over the neutral start, while the hand-set estimates were slightly more accurate. The earlier headline-only comparison overstated the evidence for a learning benefit.
+
+The secondary Brier score averages (predicted probability − actual correctness)² over the same 216 attempted guesses pooled across all policies. Lower is better. Identical puzzles contribute once per policy, so these observations are correlated. The three dates were excluded from training but previously examined during development. The results describe this fixed retrieval player on these dates. They cannot establish a benefit for human solvers or independent future dates.
 
 ## Change the submission date
 

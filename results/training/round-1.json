@@ -2,22 +2,106 @@
   "puzzle_id": "train-1",
   "news_date": "2026-12-14",
   "grid": [
-    "#N#M##F#U",
-    "#O#E##A#N",
-    "WRITERS#I",
-    "#T#A##H#T",
-    "#H##WHITE",
-    "######O#D",
-    "STEPHEN##",
-    "I########",
-    "R########"
+    "R#######T",
+    "I#N#####S",
+    "COOK#K##U",
+    "H#R#LEONG",
+    "##M##M##E",
+    "##A##P###",
+    "##NORTH##",
+    "#####O###",
+    "#SPAIN###"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 2,
+      "col": 1,
+      "answer": "RICH",
+      "clue": "Sir ___ Knighton reveals ‘war-fighting readiness’ plans as it emerges Kremlin hackers had tried to attack British electricity network",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK prepares new war plan in event of Russian attack",
+        "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "TSUGE",
+      "clue": "Two stories from Yoshiharu ___ are put together to make a delicately layered yet perhaps too metatextual piece of film-making",
+      "topic": "entertainment",
+      "source": {
+        "title": "Two Seasons, Two Strangers review – pair of manga tales become an intriguing, intricate and intelligent character study",
+        "url": "https://www.theguardian.com/film/2026/dec/14/two-seasons-two-strangers-review",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "NORMAN",
+      "clue": "This revival of David McVicar’s thoughtful staging marks the ROH debut of Dalia Stasevska, and another promising first main-stage appearance from Eyra ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Magic Flute review – the Royal Opera orchestra play beautifully for Stasevska",
+        "url": "https://www.theguardian.com/culture/2026/dec/14/the-magic-flute-review-royal-opera-house-dalia-stasevska-david-mcvicar",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "COOK",
+      "clue": "White House holds hearing on Lisa ___ in latest effort to oust Fed governor",
+      "topic": "current_affairs",
+      "source": {
+        "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+        "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "KEMPTON",
+      "clue": "Six months of work, six minutes of racing: ___ prepares for King George show",
+      "topic": "sports",
+      "source": {
+        "title": "Six months of work, six minutes of racing: Kempton prepares for King George show",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/festive-cheer-kempton-six-months-relentless-watering-puts-king-george-on-track-horse-racing",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "LEONG",
+      "clue": "Al ___, martial artist and Hollywood stuntman who appeared in Die Hard and Lethal Weapon, dies aged 74",
+      "topic": "entertainment",
+      "source": {
+        "title": "Al Leong, martial artist and Hollywood stuntman who appeared in Die Hard and Lethal Weapon, dies aged 74",
+        "url": "https://www.theguardian.com/film/2026/dec/14/al-leong-death-martial-artist-hollywood-stuntman-die-hard-lethal-weapon-films",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
       "answer": "NORTH",
       "clue": "BP announces $3.6bn deal to exit ___ Sea after more than 60 years",
       "topic": "current_affairs",
@@ -28,100 +112,16 @@
       }
     },
     {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 4,
-      "answer": "META",
-      "clue": "Instagram, Facebook and WhatsApp access problems fixed, says ___",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
-        "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-        "published_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 1,
-      "col": 7,
-      "answer": "FASHION",
-      "clue": "The 50 best albums of 2026: No 5 – Charli xcx: Music, ___, Film",
-      "topic": "entertainment",
-      "source": {
-        "title": "The 50 best albums of 2026: No 5 – Charli xcx: Music, Fashion, Film",
-        "url": "https://www.theguardian.com/music/2026/dec/14/the-50-best-albums-of-2026-no-5-charli-xcx-music-fashion-film",
-        "published_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 1,
-      "col": 9,
-      "answer": "UNITED",
-      "clue": "Manchester ___’s defensive disasterclass leaves Pochettino with no easy fixes",
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "SPAIN",
+      "clue": "Club’s once-distinctive identity is unravelling and the man who made them ___’s great footballing disruptors is struggling to recognise his own team",
       "topic": "sports",
       "source": {
-        "title": "Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes",
-        "url": "https://www.theguardian.com/football/2026/dec/14/manchester-united-defence-mauricio-pochettino-no-easy-fixes",
-        "published_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 3,
-      "col": 1,
-      "answer": "WRITERS",
-      "clue": "All I want for Christmas is who? ___ on the best festive songs you might not know",
-      "topic": "entertainment",
-      "source": {
-        "title": "All I want for Christmas is who? Writers on the best festive songs you might not know",
-        "url": "https://www.theguardian.com/music/2026/dec/14/writers-on-the-best-christmas-songs-you-might-not-know",
-        "published_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 5,
-      "col": 5,
-      "answer": "WHITE",
-      "clue": "Indiana Fever fire Stephanie ___ as team overhaul after tumultuous season",
-      "topic": "sports",
-      "source": {
-        "title": "Indiana Fever fire Stephanie White as team overhaul after tumultuous season",
-        "url": "https://www.theguardian.com/sport/2026/dec/14/indiana-fever-fire-stephanie-white-after-tumultuous-season",
-        "published_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "7A",
-      "direction": "across",
-      "row": 7,
-      "col": 1,
-      "answer": "STEPHEN",
-      "clue": "‘He’s tougher than people think’: what to expect from ___ Fleming’s England",
-      "topic": "sports",
-      "source": {
-        "title": "‘He’s tougher than people think’: what to expect from Stephen Fleming’s England",
-        "url": "https://www.theguardian.com/sport/2026/dec/14/hes-tougher-than-people-think-what-to-expect-from-stephen-fleming-england",
-        "published_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "7D",
-      "direction": "down",
-      "row": 7,
-      "col": 1,
-      "answer": "SIR",
-      "clue": "Letter: ___ Michael Caine obituary",
-      "topic": "entertainment",
-      "source": {
-        "title": "Letter: Sir Michael Caine obituary",
-        "url": "https://www.theguardian.com/film/2026/dec/14/letter-sir-michael-caine-obituary",
+        "title": "Getafe’s bad boys have lost their bite – and José Bordalás is losing patience",
+        "url": "https://www.theguardian.com/football/2026/dec/14/jose-bordalas-getafe-crisis-relegation-la-liga",
         "published_date": "2026-12-14"
       }
     }
@@ -131,118 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "NORTH"
+          "word": "4A",
+          "guess": "COOK"
         },
         {
-          "word": "2D",
-          "guess": "META"
-        },
-        {
-          "word": "3D",
-          "guess": "FASHION"
-        },
-        {
-          "word": "4D",
-          "guess": "UNITED"
-        },
-        {
-          "word": "5A",
-          "guess": "WRITERS"
+          "word": "5D",
+          "guess": "KEMPTON"
         },
         {
           "word": "6A",
-          "guess": "WHITE"
+          "guess": "LEONG"
         },
         {
           "word": "7A",
-          "guess": "STEPHEN"
+          "guess": "NORTH"
         },
         {
-          "word": "7D",
-          "guess": "SIR"
+          "word": "8A",
+          "guess": "SPAIN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 8
+      "gave_up": true,
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "NORTH"
+          "word": "4A",
+          "guess": "COOK"
         },
         {
-          "word": "2D",
-          "guess": "META"
-        },
-        {
-          "word": "3D",
-          "guess": "FASHION"
-        },
-        {
-          "word": "4D",
-          "guess": "UNITED"
-        },
-        {
-          "word": "5A",
-          "guess": "WRITERS"
+          "word": "5D",
+          "guess": "KEMPTON"
         },
         {
           "word": "6A",
-          "guess": "WHITE"
+          "guess": "LEONG"
         },
         {
           "word": "7A",
-          "guess": "STEPHEN"
+          "guess": "NORTH"
         },
         {
-          "word": "7D",
-          "guess": "SIR"
+          "word": "3D",
+          "guess": "NORMAN"
+        },
+        {
+          "word": "2D",
+          "guess": "TSUGE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "NORTH"
+          "word": "4A",
+          "guess": "COOK"
         },
         {
-          "word": "2D",
-          "guess": "META"
-        },
-        {
-          "word": "3D",
-          "guess": "FASHION"
-        },
-        {
-          "word": "4D",
-          "guess": "UNITED"
-        },
-        {
-          "word": "5A",
-          "guess": "WRITERS"
+          "word": "5D",
+          "guess": "KEMPTON"
         },
         {
           "word": "6A",
-          "guess": "WHITE"
+          "guess": "LEONG"
         },
         {
           "word": "7A",
-          "guess": "STEPHEN"
+          "guess": "NORTH"
         },
         {
-          "word": "7D",
-          "guess": "SIR"
+          "word": "1D",
+          "guess": "RICH"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 5
     }
   ]
 }

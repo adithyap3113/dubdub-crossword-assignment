@@ -10,14 +10,34 @@ from check_puzzle import LIMIT, check
 from creator import Policy, positions
 from news import index_article
 from player import Slot, guess, reading_pack
-from run import FINAL, TRAIN, build, metrics, play, read_day, run
+from run import FINAL, TRAIN, budgets, build, metrics, play, read_day, run, scores
 
 
 class EngineTests(unittest.TestCase):
     def test_final_evidence_and_training_log(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            evaluation = run(TRAIN, FINAL, root, date(2026, 12, 31))
+            observations = []
+            def record_update(model, words, plays, modes):
+                observations.append((id(model), words[0]["source"]["published_date"]))
+                return original(model, words, plays, modes)
+
+            original = Policy.observe
+            with patch.object(Policy, "observe", record_update):
+                evaluation = run(TRAIN, FINAL, root, date(2026, 12, 31))
+            self.assertEqual([day for _, day in observations], TRAIN)
+            self.assertEqual(len({model for model, _ in observations}), 1)
+            self.assertEqual(evaluation["budgets"]["baseline"], budgets(Policy().plan()))
+            self.assertEqual(evaluation["budgets"]["legacy"], budgets(Policy(legacy=True).plan()))
+            self.assertEqual(evaluation["baseline_metrics"]["brier"], .25)
+            attempts = 0
+            for name, folder in (("baseline", "baseline"), ("legacy", "legacy"), ("trained", "final")):
+                for i, day in enumerate(FINAL, 1):
+                    trace = json.loads((root / folder / f"{folder}-{i}.json").read_text(encoding="utf8"))
+                    self.assertEqual(trace["news_date"], day)
+                    self.assertEqual(scores(trace), evaluation[name][i-1])
+                    attempts += sum(len(p["attempts"]) for p in trace["plays"])
+            self.assertEqual(evaluation["prediction_attempts"], attempts)
             history = json.loads((root / "improvement_log.json").read_text(encoding="utf8"))
             self.assertEqual(len(history), 5)
             for i, entry in enumerate(history, 1):
@@ -39,6 +59,18 @@ class EngineTests(unittest.TestCase):
                     self.assertEqual(word["clue"].count("___"), 1)
                     restored = word["clue"].replace("___", word["answer"]).casefold()
                     self.assertIn(restored, (article["title"].casefold(), article["detail"].casefold()))
+
+    def test_feedback_reverses_preference_for_identical_clues(self):
+        words = [dict(id=str(i), topic="sports", answer="CITY") for i in range(8)]
+        modes = {str(i):i % 2 for i in range(8)}
+        plans = []
+        for solved_mode in (0, 1):
+            policy = Policy()
+            attempts = [dict(word=k, guess="CITY" if mode == solved_mode else "")
+                        for k, mode in modes.items()]
+            policy.observe(words, [dict(persona=p, attempts=attempts) for p in LIMIT], modes)
+            plans.append(sum(h for h, d in policy.plan()))
+        self.assertGreater(plans[0], plans[1])
 
     def test_readers_only_see_specialist_body(self):
         vocab, pairs = index_article(["Red Falcons recruit Basil from York"])

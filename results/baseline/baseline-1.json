@@ -2,38 +2,52 @@
   "puzzle_id": "baseline-1",
   "news_date": "2026-12-28",
   "grid": [
-    "##MANGA##",
-    "#P###A##A",
-    "CROSBY##R",
-    "#E######B",
-    "#M#STRIKE",
-    "#I##R###L",
-    "LEAGUE##O",
-    "#R##M###A",
-    "####P####"
+    "#########",
+    "K##B##D##",
+    "Y##R#CEO#",
+    "LATIN#X##",
+    "E##T##Y##",
+    "#SAINTS##",
+    "#P#S#####",
+    "#I#HAYAO#",
+    "#N#######"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
-      "row": 1,
-      "col": 3,
-      "answer": "MANGA",
-      "clue": "Popularity of Japanese anime and ___ surges among British teenagers",
-      "topic": "entertainment",
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "KYLE",
+      "clue": "The Chiefs remain ___ Shanahan and the 49ers’ dreaded white whale",
+      "topic": "sports",
       "source": {
-        "title": "Popularity of Japanese anime and manga surges among British teenagers",
-        "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+        "title": "The Chiefs remain Kyle Shanahan and the 49ers’ dreaded white whale",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/kyle-shanahan-san-francisco-49ers-kansas-city-chiefs",
         "published_date": "2026-12-28"
       }
     },
     {
       "id": "2D",
       "direction": "down",
-      "row": 1,
-      "col": 6,
-      "answer": "GAY",
-      "clue": "Shoegaze rippers, raw ___ anthems – and is this Dexys’ last stand? Five-star albums you may have missed this year",
+      "row": 2,
+      "col": 4,
+      "answer": "BRITISH",
+      "clue": "From a ___ romantic comedy to an existential road trip thriller, Guardian writers pick their favourite lesser-known films of the past 12 months",
+      "topic": "entertainment",
+      "source": {
+        "title": "The best films of 2026 … you might not have seen",
+        "url": "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "DEXYS",
+      "clue": "Shoegaze rippers, raw gay anthems – and is this ___’ last stand? Five-star albums you may have missed this year",
       "topic": "entertainment",
       "source": {
         "title": "Shoegaze rippers, raw gay anthems – and is this Dexys’ last stand? Five-star albums you may have missed this year",
@@ -42,68 +56,26 @@
       }
     },
     {
-      "id": "3D",
-      "direction": "down",
-      "row": 2,
-      "col": 2,
-      "answer": "PREMIER",
-      "clue": "David Raya feels ___ League is harder after latest hit to Arsenal’s title defence",
-      "topic": "sports",
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "CEO",
+      "clue": "Scrutiny intensifies after revelations Nvidia ___ Jensen Huang had an affair with alleged Chinese spy",
+      "topic": "current_affairs",
       "source": {
-        "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
-        "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 2,
-      "col": 9,
-      "answer": "ARBELOA",
-      "clue": "Fulham eye Vítor Pereira as replacement for under-fire ___",
-      "topic": "sports",
-      "source": {
-        "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
-        "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
         "published_date": "2026-12-28"
       }
     },
     {
       "id": "5A",
       "direction": "across",
-      "row": 3,
+      "row": 4,
       "col": 1,
-      "answer": "CROSBY",
-      "clue": "Bing ___ has US No 1 album for first time in 69 years, breaking chart record",
-      "topic": "entertainment",
-      "source": {
-        "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
-        "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 5,
-      "col": 4,
-      "answer": "STRIKE",
-      "clue": "UK expresses ‘concern’ over US ___ on Cuba without condemning Trump’s actions",
-      "topic": "current_affairs",
-      "source": {
-        "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
-        "published_date": "2026-12-28"
-      }
-    },
-    {
-      "id": "7D",
-      "direction": "down",
-      "row": 5,
-      "col": 5,
-      "answer": "TRUMP",
-      "clue": "Brazil leads leftwing Latin America in denouncing ___’s Cuba attack",
+      "answer": "LATIN",
+      "clue": "Brazil leads leftwing ___ America in denouncing Trump’s Cuba attack",
       "topic": "current_affairs",
       "source": {
         "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
@@ -112,16 +84,44 @@
       }
     },
     {
-      "id": "8A",
+      "id": "6A",
       "direction": "across",
-      "row": 7,
-      "col": 1,
-      "answer": "LEAGUE",
-      "clue": "Why does the Premier ___ season so far feel like a mess?",
+      "row": 6,
+      "col": 2,
+      "answer": "SAINTS",
+      "clue": "James Pater produced a standout performance as Northampton ___ beat Harlequins in an 11-try epic at Allianz Stadium",
       "topic": "sports",
       "source": {
-        "title": "Why does the Premier League season so far feel like a mess?",
-        "url": "https://www.theguardian.com/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess",
+        "title": "Teenager Pater steers Northampton past Harlequins in Twickenham thriller",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/harlequins-northampton-prem-rugby-union-match-report",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 2,
+      "answer": "SPIN",
+      "clue": "Iran dismisses leaked US talks proposal as ___ before ‘another attack’",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
+        "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "HAYAO",
+      "clue": "The latest in our series of writers picking their go-to comfort rewatches is a tribute to ___ Miyazaki’s inspiring fantasy",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
+        "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
         "published_date": "2026-12-28"
       }
     }
@@ -131,118 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "MANGA"
-        },
-        {
-          "word": "2D",
-          "guess": "GAY"
+          "word": "1D",
+          "guess": "KYLE"
         },
         {
           "word": "3D",
-          "guess": "PREMIER"
-        },
-        {
-          "word": "4D",
-          "guess": "ARBELOA"
+          "guess": "DEXYS"
         },
         {
           "word": "5A",
-          "guess": "CROSBY"
+          "guess": "LATIN"
+        },
+        {
+          "word": "6D",
+          "guess": "SPIN"
         },
         {
           "word": "6A",
-          "guess": "STRIKE"
+          "guess": "SAINTS"
         },
         {
-          "word": "7D",
-          "guess": "TRUMP"
+          "word": "2D",
+          "guess": ""
         },
         {
-          "word": "8A",
-          "guess": "LEAGUE"
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 8
+      "gave_up": true,
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "GAY"
-        },
-        {
-          "word": "1A",
-          "guess": "MANGA"
-        },
-        {
-          "word": "3D",
-          "guess": "PREMIER"
-        },
-        {
-          "word": "4D",
-          "guess": "ARBELOA"
+          "word": "1D",
+          "guess": "KYLE"
         },
         {
           "word": "5A",
-          "guess": "CROSBY"
+          "guess": "LATIN"
+        },
+        {
+          "word": "6D",
+          "guess": "SPIN"
+        },
+        {
+          "word": "3D",
+          "guess": "DEXYS"
+        },
+        {
+          "word": "2D",
+          "guess": "BRITISH"
+        },
+        {
+          "word": "7A",
+          "guess": "HAYAO"
+        },
+        {
+          "word": "4A",
+          "guess": ""
         },
         {
           "word": "6A",
-          "guess": "STRIKE"
-        },
-        {
-          "word": "7D",
-          "guess": "TRUMP"
-        },
-        {
-          "word": "8A",
-          "guess": "LEAGUE"
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1A",
-          "guess": "MANGA"
-        },
-        {
-          "word": "2D",
-          "guess": "GAY"
+          "word": "1D",
+          "guess": "KYLE"
         },
         {
           "word": "3D",
-          "guess": "PREMIER"
-        },
-        {
-          "word": "4D",
-          "guess": "ARBELOA"
+          "guess": "DEXYS"
         },
         {
           "word": "5A",
-          "guess": "CROSBY"
+          "guess": "LATIN"
+        },
+        {
+          "word": "6D",
+          "guess": "SPIN"
+        },
+        {
+          "word": "4A",
+          "guess": "CEO"
+        },
+        {
+          "word": "2D",
+          "guess": ""
         },
         {
           "word": "6A",
-          "guess": "STRIKE"
+          "guess": ""
         },
         {
-          "word": "7D",
-          "guess": "TRUMP"
-        },
-        {
-          "word": "8A",
-          "guess": "LEAGUE"
+          "word": "7A",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 5
     }
   ]
 }

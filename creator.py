@@ -22,8 +22,10 @@ former called despite wants us is he me we as be it if on at so by or""".split()
 
 class Policy:
     """Beta-smoothed solve rates, conditional on evidence available to a reader."""
-    def __init__(self):
-        self.rounds = 0
+    def __init__(self, *, legacy=False):
+        self.legacy = legacy
+        self.priors = (dict(headline=.9, own_detail=.85, other_detail=.12) if legacy
+                       else dict(headline=.5, own_detail=.5, other_detail=.5))
         self.hits = Counter()
         self.tries = Counter()
 
@@ -34,9 +36,8 @@ class Policy:
         return "own_detail" if persona == topic + "_fan" else "other_detail"
 
     def rate(self, persona, group):
-        prior = {"headline": .9, "own_detail": .85, "other_detail": .12}[group]
         key = (persona, group)
-        return (self.hits[key] + 2 * prior) / (self.tries[key] + 2)
+        return (self.hits[key] + 2 * self.priors[group]) / (self.tries[key] + 2)
 
     def observe(self, words, plays, modes):
         by_id = {w["id"]: w for w in words}
@@ -48,12 +49,9 @@ class Policy:
                 key = (persona, group)
                 self.tries[key] += 1
                 self.hits[key] += int(attempt["guess"] == w["answer"])
-        self.rounds += 1
 
     def plan(self):
         # Reserve two slots per desk. Enumerate all feasible headline/detail budgets.
-        if not self.rounds:
-            return ((3, 0), (3, 0), (2, 0))
         best = None
         for totals in product(range(2, 5), repeat=3):
             if sum(totals) != 8:
@@ -67,7 +65,13 @@ class Policy:
                                          d*self.rate(who, self.group(who, t, True))
                                          for t, (h, d) in zip(TOPICS, plan)))
                 errors = [abs(x-5.5) for x in predicted]
-                rank = (max(errors), sum(errors), max(totals)-min(totals), plan)
+                # When predicted scores tie, sample both evidence types across desks.
+                rank = (round(max(errors), 12), round(sum(errors), 12),
+                        max(totals)-min(totals), abs(sum(deep)-4),
+                        sum(abs(h-d) for h, d in plan), plan)
+                if self.legacy:
+                    # Reproduce the audited prior-only optimizer including tie order.
+                    rank = (max(errors), sum(errors), max(totals)-min(totals), plan)
                 if best is None or rank < best[0]:
                     best = rank, plan
         return best[1]

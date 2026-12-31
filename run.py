@@ -81,6 +81,20 @@ def budgets(plan):
     return {t:dict(headline=h, detail=d) for t, (h, d) in zip(TOPICS, plan)}
 
 
+def prediction_errors(policy, puzzle, modes):
+    """Squared probability errors on a shared set of actual attempts."""
+    words = {w["id"]: w for w in puzzle["words"]}
+    errors = []
+    for play_record in puzzle["plays"]:
+        who = play_record["persona"]
+        for attempt in play_record["attempts"]:
+            word = words[attempt["word"]]
+            group = policy.group(who, word["topic"], modes[word["id"]])
+            correct = int(attempt["guess"] == word["answer"])
+            errors.append((policy.rate(who, group) - correct) ** 2)
+    return errors
+
+
 def describe_update(old, new):
     changes = [f"{topic} {kind} slots {old[topic][kind]} to {new[topic][kind]}"
                for topic in TOPICS for kind in ("headline", "detail")
@@ -113,18 +127,26 @@ def run(train, final, out, submission):
         save(out / "training" / f"round-{i}.json", puzzle)
         print(f"Round {i} {day}  {list(entry['solved'].values())}  {entry['change']}", flush=True)
     save(out / "improvement_log.json", history)
-    trained, baseline = [], []
+    policies = {"baseline": Policy(), "legacy": Policy(legacy=True), "trained": policy}
+    rows = {name: [] for name in policies}
+    errors = {name: [] for name in policies}
     for i, day in enumerate(final, 1):
         stories = read_day(day)
-        puzzle, _ = build(day, f"final-{i}", policy, stories)
-        untouched, _ = build(day, f"baseline-{i}", Policy(), stories)
-        save(out / "final" / f"final-{i}.json", puzzle)
-        save(out / "baseline" / f"baseline-{i}.json", untouched)
-        trained.append(scores(puzzle))
-        baseline.append(scores(untouched))
-        print(f"Final {i} {day}  {list(trained[-1].values())}  baseline {list(baseline[-1].values())}", flush=True)
+        for name, model in policies.items():
+            folder = "final" if name == "trained" else name
+            puzzle, modes = build(day, f"{folder}-{i}", model, stories)
+            save(out / folder / f"{folder}-{i}.json", puzzle)
+            rows[name].append(scores(puzzle))
+            # Pool all three arms so every predictor faces identical attempts.
+            for predictor, frozen in policies.items():
+                errors[predictor].extend(prediction_errors(frozen, puzzle, modes))
+        print(day, {name:list(values[-1].values()) for name, values in rows.items()}, flush=True)
     evaluation = dict(submission_date=str(submission), final_dates=final, frozen_budget=budgets(policy.plan()),
-                      baseline=baseline, trained=trained, baseline_metrics=metrics(baseline), trained_metrics=metrics(trained))
+                      budgets={name:budgets(model.plan()) for name, model in policies.items()},
+                      prediction_attempts=len(errors["trained"]), **rows)
+    for name, values in rows.items():
+        evaluation[name + "_metrics"] = metrics(values)
+        evaluation[name + "_metrics"]["brier"] = round(sum(errors[name])/len(errors[name]), 6)
     save(out / "evaluation.json", evaluation)
     return evaluation
 

@@ -2,66 +2,52 @@
   "puzzle_id": "baseline-3",
   "news_date": "2026-12-30",
   "grid": [
-    "######E##",
-    "######M##",
-    "CAICEDO##",
-    "###U#####",
-    "#O#B#B###",
-    "FARAGE#T#",
-    "#T###A#E#",
-    "#E###RUSS",
-    "#S###S#T#"
+    "###GUCCI#",
+    "###E##A#C",
+    "#F#R##R#A",
+    "#A#M#ROSS",
+    "#R#A##L#I",
+    "BARNES##N",
+    "#G######O",
+    "KERING###",
+    "#########"
   ],
   "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "GUCCI",
+      "clue": "Can ___ boss stay on after ‘self-damaging’ comments about customers?",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+        "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
+        "published_date": "2026-12-30"
+      }
+    },
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 7,
-      "answer": "EMO",
-      "clue": "Midwest ___, jazz manouche and innards-wobbling metal: the best old music we discovered in 2026",
+      "col": 4,
+      "answer": "GERMAN",
+      "clue": "___ electronic music | Pet project | Seasonal hope | A year in letters",
       "topic": "entertainment",
       "source": {
-        "title": "Midwest emo, jazz manouche and innards-wobbling metal: the best old music we discovered in 2026",
-        "url": "https://www.theguardian.com/music/2026/dec/30/the-best-old-music-we-discovered-in-2026",
+        "title": "Cosmic rockin’ around the Christmas tree",
+        "url": "https://www.theguardian.com/music/2026/dec/30/cosmic-rockin-around-the-christmas-tree",
         "published_date": "2026-12-30"
       }
     },
     {
-      "id": "2A",
-      "direction": "across",
-      "row": 3,
-      "col": 1,
-      "answer": "CAICEDO",
-      "clue": "Moisés ___ double sets Chelsea up for dominant win at leaderless Ipswich",
-      "topic": "sports",
-      "source": {
-        "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
-        "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "3D",
+      "id": "2D",
       "direction": "down",
-      "row": 3,
-      "col": 4,
-      "answer": "CUBA",
-      "clue": "‘The focus on the family is intentional’: the Castros who could be key to how ___ crisis plays out",
-      "topic": "current_affairs",
-      "source": {
-        "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
-        "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
-        "published_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 5,
-      "col": 2,
-      "answer": "OATES",
-      "clue": "Joyce Carol ___ apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+      "row": 1,
+      "col": 7,
+      "answer": "CAROL",
+      "clue": "Joyce ___ Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
       "topic": "entertainment",
       "source": {
         "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
@@ -70,24 +56,24 @@
       }
     },
     {
-      "id": "5D",
+      "id": "3D",
       "direction": "down",
-      "row": 5,
-      "col": 6,
-      "answer": "BEARS",
-      "clue": "Packers’ Zaire Franklin avoids suspension, fined $18K for leg pull that injured ___’ Monangai",
-      "topic": "sports",
+      "row": 2,
+      "col": 9,
+      "answer": "CASINO",
+      "clue": "He founded the renowned Wigan ___ all-nighters in his home town in 1973",
+      "topic": "entertainment",
       "source": {
-        "title": "Packers’ Zaire Franklin avoids suspension, fined $18K for leg pull that injured Bears’ Monangai",
-        "url": "https://www.theguardian.com/sport/2026/dec/30/packers-zaire-franklin-fine-kyle-monangai-leg-pull",
+        "title": "‘It’s a way of life’: after the death of DJ Russ Winstanley, readers remember the northern soul scene",
+        "url": "https://www.theguardian.com/music/2026/dec/30/readers-wigan-northern-soul-scene",
         "published_date": "2026-12-30"
       }
     },
     {
-      "id": "6A",
-      "direction": "across",
-      "row": 6,
-      "col": 1,
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
       "answer": "FARAGE",
       "clue": "Badenoch and ___ criticised for silence over US attack on Cuba",
       "topic": "current_affairs",
@@ -98,30 +84,44 @@
       }
     },
     {
-      "id": "7D",
-      "direction": "down",
-      "row": 6,
-      "col": 8,
-      "answer": "TEST",
-      "clue": "Cox-Smith job swap went wrong and Bedingham seized his chance: ___ match takeaways",
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "answer": "ROSS",
+      "clue": "Gary Anderson’s vintage display sets up blockbuster clash with ___ Smith",
       "topic": "sports",
       "source": {
-        "title": "Cox-Smith job swap went wrong and Bedingham seized his chance: Test match takeaways",
-        "url": "https://www.theguardian.com/sport/2026/dec/30/cox-smith-bedingham-test-match-takeaways-south-africa-england-cricket",
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
         "published_date": "2026-12-30"
       }
     },
     {
-      "id": "8A",
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "BARNES",
+      "clue": "Leading after two first-half goals from the impressive Harvey ___, too many home players permitted their minds to wander",
+      "topic": "sports",
+      "source": {
+        "title": "Gibbs-White inspires Forest fightback before Burn’s reckless red for Newcastle",
+        "url": "https://www.theguardian.com/football/2026/dec/30/newcastle-united-nottingham-forest-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
       "direction": "across",
       "row": 8,
-      "col": 6,
-      "answer": "RUSS",
-      "clue": "‘It’s a way of life’: after the death of DJ ___ Winstanley, readers remember the northern soul scene",
-      "topic": "entertainment",
+      "col": 1,
+      "answer": "KERING",
+      "clue": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner ___ sliding",
+      "topic": "current_affairs",
       "source": {
-        "title": "‘It’s a way of life’: after the death of DJ Russ Winstanley, readers remember the northern soul scene",
-        "url": "https://www.theguardian.com/music/2026/dec/30/readers-wigan-northern-soul-scene",
+        "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+        "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
         "published_date": "2026-12-30"
       }
     }
@@ -131,118 +131,118 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "EMO"
+          "word": "1A",
+          "guess": "GUCCI"
         },
         {
-          "word": "2A",
-          "guess": "CAICEDO"
-        },
-        {
-          "word": "3D",
-          "guess": "CUBA"
+          "word": "2D",
+          "guess": "CAROL"
         },
         {
           "word": "4D",
-          "guess": "OATES"
-        },
-        {
-          "word": "5D",
-          "guess": "BEARS"
-        },
-        {
-          "word": "6A",
           "guess": "FARAGE"
         },
         {
-          "word": "7D",
-          "guess": "TEST"
+          "word": "5A",
+          "guess": "ROSS"
         },
         {
-          "word": "8A",
-          "guess": "RUSS"
+          "word": "6A",
+          "guess": "BARNES"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 8
+      "gave_up": true,
+      "words_solved": 5
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "EMO"
+          "word": "1A",
+          "guess": "GUCCI"
         },
         {
-          "word": "2A",
-          "guess": "CAICEDO"
-        },
-        {
-          "word": "3D",
-          "guess": "CUBA"
+          "word": "2D",
+          "guess": "CAROL"
         },
         {
           "word": "4D",
-          "guess": "OATES"
-        },
-        {
-          "word": "5D",
-          "guess": "BEARS"
-        },
-        {
-          "word": "6A",
           "guess": "FARAGE"
         },
         {
-          "word": "7D",
-          "guess": "TEST"
+          "word": "5A",
+          "guess": "ROSS"
         },
         {
-          "word": "8A",
-          "guess": "RUSS"
+          "word": "3D",
+          "guess": "CASINO"
+        },
+        {
+          "word": "1D",
+          "guess": "GERMAN"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "EMO"
+          "word": "1A",
+          "guess": "GUCCI"
         },
         {
-          "word": "2A",
-          "guess": "CAICEDO"
-        },
-        {
-          "word": "3D",
-          "guess": "CUBA"
+          "word": "2D",
+          "guess": "CAROL"
         },
         {
           "word": "4D",
-          "guess": "OATES"
-        },
-        {
-          "word": "5D",
-          "guess": "BEARS"
-        },
-        {
-          "word": "6A",
           "guess": "FARAGE"
         },
         {
-          "word": "7D",
-          "guess": "TEST"
+          "word": "5A",
+          "guess": "ROSS"
         },
         {
-          "word": "8A",
-          "guess": "RUSS"
+          "word": "7A",
+          "guess": "KERING"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 5
     }
   ]
 }
